@@ -63,7 +63,7 @@ internal static class DefenseModel
 
         _log = log;
 
-        hooks.Patch(typeof(DefenseModel), typeof(BattleResource), "LoadPrefabWithFallback", new[] { typeof(string) }, prefix: nameof(GiveOurModel), consequence: ifMissed);
+        hooks.Patch(typeof(DefenseModel), typeof(BattleResource), "LoadOfficialPrefab", new[] { typeof(string) }, prefix: nameof(GiveOurModel), consequence: ifMissed);
         hooks.Patch(typeof(DefenseModel), typeof(PreLoaderDataExtension), "AddChild", prefix: nameof(SkipPreloadingOurModel), consequence: ifMissed);
     }
 

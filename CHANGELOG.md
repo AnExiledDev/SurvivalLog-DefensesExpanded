@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.8
+
+- Made for Survival Log 1.2.24311.
+- These defenses can't be upgraded. The new tower upgrade would have swapped them for a stock defense.
+- Upgrade parts on these defenses keep their bonus when you change a setting.
+
 ## 0.2.7
 
 - Fixed: UninstallPrep stopped working on Survival Log 1.1.22650.

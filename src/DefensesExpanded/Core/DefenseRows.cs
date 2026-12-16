@@ -286,6 +286,10 @@ public static class DefenseRows
                 new RowField("HitSlowRatio", settings.SlowPercent / 100f),
                 new RowField("HitSlowSeconds", settings.SlowSeconds),
                 new RowField("PowerCostPerHit", settings.PowerPerHit),
+                // Since game 1.2.24311 a tower row names the tower it upgrades into. The stock row's link would turn
+                // ours into the game's next tier, so ours have none.
+                new RowField("UpgradeToId", 0),
+                new RowField("UpgradeMaterials", Array.Empty<int>()),
             }),
         };
 

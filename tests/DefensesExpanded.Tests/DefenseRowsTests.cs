@@ -50,6 +50,18 @@ public class DefenseRowsTests
         Assert.All(plan.Rows, row => Assert.NotEqual(row.CopyFrom, row.Id));
     }
 
+    // Since game 1.2.24311 a tower row names the tower it upgrades into. Ours copy a stock row, so without this an
+    // upgrade would turn one of ours into the stock tier 2 defense and the player would lose it.
+    [Theory]
+    [MemberData(nameof(Keys))]
+    public void NoDefenseUpgradesIntoAStockOne(string key)
+    {
+        var plan = Plan(Kind(key));
+
+        Assert.Equal(0, Field(plan, Table.Tower, "UpgradeToId"));
+        Assert.Empty((int[])Field(plan, Table.Tower, "UpgradeMaterials"));
+    }
+
     // Every id must be clear of the game's and of the other defenses', or one row would replace another.
     [Fact]
     public void NoTwoDefensesShareAnIdAndNoneUsesAStockId()

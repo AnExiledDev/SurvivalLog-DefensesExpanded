@@ -249,6 +249,11 @@ internal sealed class DefenseTables
                 var timer = device.AttackTimerSeconds;
 
                 device.OnInit(id);
+
+                // OnInit sets the stats from the row alone. Since game 1.2.24311 a tower can carry upgrade parts,
+                // and the game adds their bonuses back the same way when a save loads.
+                if (device.HasAnyMod) device.ApplyModStats();
+
                 device.AttackTimerSeconds = timer;
             }
 
