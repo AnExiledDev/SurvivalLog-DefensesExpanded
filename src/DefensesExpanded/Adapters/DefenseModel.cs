@@ -47,7 +47,8 @@ internal static class DefenseModel
 
     private static readonly IReadOnlyDictionary<string, Numerics.Vector3> Movers = States.Concat(States.Select(name => name + HeadSuffix)).ToDictionary(name => name, _ => Numerics.Vector3.UnitY);
 
-    private static readonly Look[] Looks = DefenseRows.All.Select(kind => new Look(kind.Name, kind.ResName, kind.StockPrefab, kind.ModelFile, kind.ModelYaw)).ToArray();
+    // Level II and III use the Level I model, so the five Level I defenses cover every model.
+    private static readonly Look[] Looks = DefenseRows.LevelOne.Select(kind => new Look(kind.Name, kind.ResName, kind.StockPrefab, kind.ModelFile, kind.ModelYaw)).ToArray();
 
     private const float PrewarmAfterSeconds = 3f;
     private const float PrewarmEverySeconds = 1f;

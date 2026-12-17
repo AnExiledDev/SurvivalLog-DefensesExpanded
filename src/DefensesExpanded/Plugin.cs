@@ -21,10 +21,16 @@ public sealed class Plugin : BasePlugin
     public override void Load()
     {
         var uninstallPrep = Config.Bind("Uninstall", "UninstallPrep", false,
-            "Turn this on before you remove Defenses Expanded, then load your save. Every Concrete Barrier, Coiled Wire, Spike Plate, Nail Gun Turret and Tesla Coil Package turns into the package of the game defense it is based on (Sandbags, Spike Barrier, Mechanical Chainsaw or Electric Trap). That covers your bags, storage, the floor and every other place in the save. Placed defenses are always saved as those game defenses, so they need nothing. Then save the game, quit, and delete DefensesExpanded.dll. LogOutput.log lists what was changed. Turning this off again does not change the packages back.\n" +
-            "移除防御扩展模组之前请先打开此项，然后读取存档。每个混凝土路障、蛇腹刺网、钉板、射钉炮塔和特斯拉线圈包裹都会变成它所仿照的游戏防御设施（沙包、尖刺障碍、机械电锯或电网）的包裹，背包、储物、地上和存档里的其他地点都包括在内。已摆放的防御设施本来就按这些游戏防御设施保存，不用处理。然后存档、退出游戏，再删除 DefensesExpanded.dll。改了哪些东西写在 LogOutput.log 里。之后再关掉此项，包裹也不会变回来。");
+            "Turn this on before you remove Defenses Expanded, then load your save. Every Concrete Barrier, Heavy Coiled Wire, Spike Plate, Nail Gun Turret and Tesla Coil Package, at every level, turns into the package of the game defense it is based on (Sandbags, Spike Barrier, Mechanical Chainsaw or Electric Trap, or the game's Level II or III defense of the same kind). That covers your bags, storage, the floor and every other place in the save. Placed defenses are always saved as those game defenses, so they need nothing. Then save the game, quit, and delete DefensesExpanded.dll. LogOutput.log lists what was changed. Turning this off again does not change the packages back.\n" +
+            "移除防御扩展模组之前请先打开此项，然后读取存档。每个混凝土路障、重型蛇腹刺网、钉板、射钉炮塔和特斯拉线圈包裹（每个等级都算）都会变成它所仿照的游戏防御设施（沙包、尖刺障碍、机械电锯或电网，或同类的游戏二级、三级防御设施）的包裹，背包、储物、地上和存档里的其他地点都包括在内。已摆放的防御设施本来就按这些游戏防御设施保存，不用处理。然后存档、退出游戏，再删除 DefensesExpanded.dll。改了哪些东西写在 LogOutput.log 里。之后再关掉此项，包裹也不会变回来。");
+
+        var upgrades = Config.Bind("Upgrades", "Enabled", true,
+            "Lets a placed Concrete Barrier, Heavy Coiled Wire, Spike Plate, Nail Gun Turret or Tesla Coil be upgraded to Level II and then Level III, the same way as the game's defenses, and lets you craft Level II and III at the workbench. When off, they can't be upgraded and only Level I can be crafted. Level II and III defenses you already have stay as they are. Like the game's upgrades, this only works in a save started on Survival Log 1.2 or later.\n" +
+            "可以像游戏里的防御设施一样，把已摆放的混凝土路障、重型蛇腹刺网、钉板、射钉炮塔或特斯拉线圈升到二级，再升到三级，也可以在工作台直接制作二级和三级。关闭后不能升级，只能制作一级。已经有的二级、三级防御设施保持不变。和游戏的升级一样，只在 Survival Log 1.2 及以后开始的存档里有效。");
 
         foreach (var kind in DefenseRows.All) BindSettings(kind);
+
+        LiveSettings.Watch(upgrades, CurrentSettings.SetUpgrades);
 
         LiveSettings.Watch(uninstallPrep, isOn =>
         {
@@ -89,12 +95,12 @@ public sealed class Plugin : BasePlugin
         }
 
         var health = Bind("Health", d.Health,
-            $"How much damage a {name} takes before it breaks. The game's Sandbags have 600 and its other defenses 200.",
-            $"{zh}被打坏前能承受多少伤害。游戏里的沙包是 600，其他防御设施是 200。",
+            $"How much damage a {name} takes before it breaks. The game's Sandbags have 600 and its Spike Barrier 200.",
+            $"{zh}被打坏前能承受多少伤害。游戏里的沙包是 600，尖刺障碍是 200。",
             new AcceptableValueRange<int>(1, 20000));
         var materials = Bind("Materials", d.Materials,
-            $"What it takes to craft a {name} Package, written as item id:count pairs separated by commas. 20004 is Scrap Metal, 20104 Wire, 20210 Electronic Components, 20361 Iron Rod and 20362 Iron Parts. Up to {MaterialList.MostKinds} different items and up to {MaterialList.MostOfOne} of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
-            $"制作{zh}包裹所需的材料，写成「物品id:数量」，用逗号隔开。20004 是铁皮，20104 是铁丝，20210 是电器元件，20361 是铁棍，20362 是铁制零件。最多 {MaterialList.MostKinds} 种物品，每种最多 {MaterialList.MostOfOne} 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
+            $"What it takes to craft a {name} Package, written as item id:count pairs separated by commas. {ItemNames.English(d.Materials)} Up to {MaterialList.MostKinds} different items and up to {MaterialList.MostOfOne} of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
+            $"制作{zh}包裹所需的材料，写成「物品id:数量」，用逗号隔开。{ItemNames.Chinese(d.Materials)}最多 {MaterialList.MostKinds} 种物品，每种最多 {MaterialList.MostOfOne} 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
             null, "ModManager.Control=ItemCounts", $"ModManager.MaxKinds={MaterialList.MostKinds}", $"ModManager.MaxCount={MaterialList.MostOfOne}", $"ModManager.Makes={kind.Ids.Item}");
         var repairPerPart = Bind("RepairPerPart", d.RepairPerPart,
             $"How much health one Repair Parts puts back on a {name}. The game's Sandbags get 200 and its Spike Barrier 50.",
@@ -108,9 +114,14 @@ public sealed class Plugin : BasePlugin
             $"How much each {name} adds to the size of the next siege: the more defenses you build, the more zombies come. The game counts its Sandbags as 1 and its Mechanical Chainsaw as 6.",
             $"每个{zh}让下一次围攻增加多少规模：防御设施越多，来的丧尸越多。游戏里的沙包算 1，机械电锯算 6。",
             new AcceptableValueRange<int>(0, 50));
+        // The game checks the level of the recipe it upgrades into, so for Level II and III the same level also allows the upgrade.
         var unlockLevel = Bind("UnlockLevel", d.UnlockLevel,
-            $"The Defense skill level you need before you can craft a {name}. 0 needs no level. The game's Electric Trap needs level 3 and its Mechanical Chainsaw level 4.",
-            $"需要防御技能达到几级才能制作{zh}。0 表示不需要等级。游戏里的电网需要 3 级，机械电锯需要 4 级。",
+            kind.Level == 1
+                ? $"The Defense skill level you need before you can craft a {name}. 0 needs no level. The game's Electric Trap needs level 3 and its Mechanical Chainsaw level 4."
+                : $"The Defense skill level you need before you can craft a {name} or upgrade a defense into one. 0 needs no level. The game's Level {(kind.Level == 2 ? "II" : "III")} defenses need level {(kind.Level == 2 ? "4 to 6" : "6 to 8")}.",
+            kind.Level == 1
+                ? $"需要防御技能达到几级才能制作{zh}。0 表示不需要等级。游戏里的电网需要 3 级，机械电锯需要 4 级。"
+                : $"需要防御技能达到几级才能制作{zh}，或把防御设施升级成{zh}。0 表示不需要等级。游戏里的{(kind.Level == 2 ? "二" : "三")}级防御设施需要 {(kind.Level == 2 ? "4 到 6" : "6 到 8")} 级。",
             new AcceptableValueRange<int>(0, DefenseRows.TopLevel));
 
         ConfigEntry<int>? damage = null, maxTargets = null, slowPercent = null, powerCost = null;
@@ -139,8 +150,8 @@ public sealed class Plugin : BasePlugin
         if (kind.Slows)
         {
             slowPercent = Bind("SlowPercent", d.SlowPercent,
-                $"How much a {name} slows each zombie it strikes, in percent. 0 means no slowing. The game's Electric Trap slows by 50.",
-                $"被{zh}击中的丧尸走路慢多少，单位是百分比。0 表示不减速。游戏里的电网是 50。",
+                $"How much a {name} slows each zombie it strikes, both its walking and its attacks, in percent. 0 means no slowing. The game's Electric Trap slows walking by 30 and attacks by 50.",
+                $"被{zh}击中的丧尸走路和攻击都慢多少，单位是百分比。0 表示不减速。游戏里的电网让走路慢 30，攻击慢 50。",
                 new AcceptableValueRange<int>(0, 90));
             slowSeconds = Bind("SlowSeconds", d.SlowSeconds,
                 $"How many seconds the slow from a {name} lasts.",
@@ -164,6 +175,18 @@ public sealed class Plugin : BasePlugin
                 new AcceptableValueRange<float>(0f, 0.95f));
         }
 
+        ConfigEntry<string>? upgradeMaterials = null;
+
+        if (kind.UpgradesTo > 0 && DefenseRows.ByFurniture(kind.UpgradesTo) is { } next)
+        {
+            var nextZh = next.Texts.First(text => text.Key == next.TextKey("Name")).Zh;
+
+            upgradeMaterials = Bind("UpgradeMaterials", d.UpgradeMaterials,
+                $"What it takes to upgrade a placed {name} into a {next.Name}, written as item id:count pairs separated by commas. {ItemNames.English(d.UpgradeMaterials)} Up to {MaterialList.MostKinds} different items and up to {MaterialList.MostOfOne} of each. The game takes no Repair Parts for an upgrade. A list the game cannot use (an unknown item, or Repair Parts) falls back to the default, and LogOutput.log says why.",
+                $"把已摆放的{zh}升级成{nextZh}所需的材料，写成「物品id:数量」，用逗号隔开。{ItemNames.Chinese(d.UpgradeMaterials)}最多 {MaterialList.MostKinds} 种物品，每种最多 {MaterialList.MostOfOne} 个。游戏升级不收维修零件。游戏用不了的清单（物品不存在，或含有维修零件）会改用默认值，原因写在 LogOutput.log 里。",
+                null, "ModManager.Control=ItemCounts", $"ModManager.MaxKinds={MaterialList.MostKinds}", $"ModManager.MaxCount={MaterialList.MostOfOne}");
+        }
+
         LiveSettings.Watch(() => CurrentSettings.Set(kind, new DefenseSettings
         {
             Health = health.Value,
@@ -181,6 +204,7 @@ public sealed class Plugin : BasePlugin
             PowerCost = powerCost?.Value ?? 0,
             PowerPerHit = powerPerHit?.Value ?? 0f,
             ShutsDownBelow = shutsDown?.Value ?? 0f,
+            UpgradeMaterials = upgradeMaterials?.Value ?? "",
         }), entries.ToArray());
     }
 }

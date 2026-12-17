@@ -19,7 +19,7 @@ internal static class DefenseIcon
         var folder = Path.Combine(Application.streamingAssetsPath, "WebUI", DefenseRows.WebIconFolder);
         var notes = new List<string>();
 
-        foreach (var kind in DefenseRows.All) notes.Add(Place(folder, kind.Name, kind.IconFile));
+        foreach (var kind in DefenseRows.LevelOne) notes.Add(Place(folder, kind.Name, kind.IconFile));
 
         return string.Join("; ", notes);
     }

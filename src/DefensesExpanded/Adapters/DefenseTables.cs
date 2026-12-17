@@ -42,7 +42,7 @@ internal sealed class DefenseTables
     /// marker until a later load can add it.
     /// </summary>
     public static IReadOnlyList<DefenseKind> Written { get; private set; } = Array.Empty<DefenseKind>();
-    private IReadOnlyList<DefenseSettings>? _appliedSettings;
+    private SettingsNow? _appliedSettings;
     private float _nextCheckAt;
 
     public DefenseTables(Action<string> log)
@@ -95,11 +95,12 @@ internal sealed class DefenseTables
         _seen.CopyTo(_applied, 0);
         _appliedSettings = settings;
 
-        // A defense placed in this run took its numbers when it was built; a change brings it up to the new ones.
-        if (isChange && written.Count > 0) Step("defenses already placed", () => RefreshPlaced(config, written, previous!, settings));
+        // A defense placed in this run took its numbers when it was built; a change brings it up to the new ones. The
+        // upgrade switch alone changes no placed defense: the game reads the upgrade from the row when asked.
+        if (isChange && written.Count > 0 && !ReferenceEquals(previous!.Defenses, settings.Defenses)) Step("defenses already placed", () => RefreshPlaced(config, written, previous.Defenses, settings.Defenses));
     }
 
-    private List<DefenseKind> Write(ConfigManager config, Tables tables, Il2CppDictionary.Dictionary<string, string> english, Il2CppDictionary.Dictionary<string, string> chinese, IReadOnlyList<DefenseSettings> settings)
+    private List<DefenseKind> Write(ConfigManager config, Tables tables, Il2CppDictionary.Dictionary<string, string> english, Il2CppDictionary.Dictionary<string, string> chinese, SettingsNow settings)
     {
         var views = new Dictionary<Table, ITableView>
         {
@@ -120,14 +121,14 @@ internal sealed class DefenseTables
         foreach (var (table, id) in RowsOf(kind.Ids))
             views[table].Keep(id, before, _ours);
 
-        var written = new List<(DefenseKind Kind, DefenseSettings Settings, int[] Materials, IReadOnlyList<GlobalEntry> Globals)>();
+        var written = new List<(DefenseKind Kind, DefenseSettings Settings, int[] Materials, int[] UpgradeMaterials, IReadOnlyList<GlobalEntry> Globals)>();
         var items = tables.Items!;
         var recipes = tables.Recipes!;
 
         for (var i = 0; i < DefenseRows.All.Count; i++)
         {
             var kind = DefenseRows.All[i];
-            var wanted = settings[i];
+            var wanted = settings.Defenses[i];
 
             // The earlier defenses' materials as written, and the later ones' defaults, which each may fall back to.
             var taken = written.Select(done => (IReadOnlyList<int>)done.Materials).Concat(DefenseRows.All.Skip(i + 1).Select(later => (IReadOnlyList<int>)MaterialList.Standard(later.Defaults.Materials))).ToList();
@@ -135,7 +136,11 @@ internal sealed class DefenseTables
 
             if (problem != null) _log($"{kind.Name}: {problem}, so it takes its default materials");
 
-            var plan = DefenseRows.Plan(kind, materials, wanted);
+            var (upgradeMaterials, upgradeProblem) = kind.UpgradesTo > 0 ? MaterialList.ChooseUpgrade(wanted.UpgradeMaterials, kind.Defaults.UpgradeMaterials, items.ContainsKey) : (Array.Empty<int>(), null);
+
+            if (upgradeProblem != null) _log($"{kind.Name}: {upgradeProblem}, so it takes its default upgrade materials");
+
+            var plan = DefenseRows.Plan(kind, materials, wanted, upgradeMaterials, settings.AreUpgradesOn);
             var problems = DefenseRows.Problems(plan, (table, id) => views[table].SlotAt(id, _ours), list => RecipeUsing(recipes, list));
 
             if (problems.Count > 0)
@@ -153,12 +158,15 @@ internal sealed class DefenseTables
 
             foreach (var reason in refused) _log($"{kind.Name} field not set: {reason}");
 
-            written.Add((kind, wanted, materials, plan.Globals));
+            written.Add((kind, wanted, materials, upgradeMaterials, plan.Globals));
         }
+
+        var craftable = written.Where(done => DefenseRows.IsCraftable(done.Kind, settings.AreUpgradesOn)).ToList();
 
         // Every list is rewritten, so a defense that could not be added this time leaves no entries behind.
         Step("game settings", () => SetGlobals(tables.Globals!, written.SelectMany(done => done.Globals).ToList()));
-        Step("defense skill levels", () => SetUnlockLevels(tables.DefenseLevels, written.Select(done => (done.Kind, done.Settings)).ToList()));
+        Step("defense skill levels", () => SetUnlockLevels(tables.DefenseLevels, craftable.Select(done => (done.Kind, done.Settings)).ToList()));
+        Step("recipes allowed in older saves", () => AllowInOldSaves(written.Select(done => done.Kind)));
 
         Written = written.Select(done => done.Kind).ToList();
 
@@ -173,14 +181,15 @@ internal sealed class DefenseTables
 
         var kinds = written.Select(done => done.Kind).ToList();
 
-        KeepReveals(recipes, kinds);
+        KeepReveals(recipes, craftable.Select(done => done.Kind).ToList());
 
-        foreach (var (kind, wanted, materials, _) in written)
+        foreach (var (kind, wanted, materials, upgradeMaterials, _) in written)
         {
             var ids = kind.Ids;
             var used = kind.Used(wanted);
+            var upgrade = settings.AreUpgradesOn && kind.UpgradesTo > 0 ? $", upgrades into {kind.UpgradesTo} for {MaterialText(upgradeMaterials)}" : "";
 
-            _log($"{kind.Name} added: item {ids.Item}, furniture {ids.Furniture}, recipe {ids.Recipe}; health {used.Health}, damage {used.Damage} every {used.AttackInterval}s in {used.AttackRange} m, power {used.PowerCost}, materials {MaterialText(materials)}");
+            _log($"{kind.Name} added: item {ids.Item}, furniture {ids.Furniture}, recipe {ids.Recipe}; health {used.Health}, damage {used.Damage} every {used.AttackInterval}s in {used.AttackRange} m, power {used.PowerCost}, materials {MaterialText(materials)}{upgrade}");
         }
 
         return kinds;
@@ -247,12 +256,19 @@ internal sealed class DefenseTables
             if (AgentTools.GetAgentComponent<TowerDeviceComponent>(furniture) is { } device)
             {
                 var timer = device.AttackTimerSeconds;
+                var mods = new[] { device.GetModItemId(0), device.GetModItemId(1) };
 
                 device.OnInit(id);
 
-                // OnInit sets the stats from the row alone. Since game 1.2.24311 a tower can carry upgrade parts,
-                // and the game adds their bonuses back the same way when a save loads.
-                if (device.HasAnyMod) device.ApplyModStats();
+                // OnInit empties a Level III defense's two mod slots. They go back the way LoadMods puts them back
+                // when a save loads: straight into the slots, then ApplyModStats adds their bonuses to the new numbers.
+                // SetModItem would also count each one as a new install toward an achievement.
+                if (mods[0] > 0 || mods[1] > 0)
+                {
+                    device._modItemIds[0] = mods[0];
+                    device._modItemIds[1] = mods[1];
+                    device.ApplyModStats();
+                }
 
                 device.AttackTimerSeconds = timer;
             }
@@ -343,17 +359,42 @@ internal sealed class DefenseTables
             if (settings.UnlockLevel > 0 && !levels.ContainsKey(settings.UnlockLevel)) _log($"the defense skill has no level {settings.UnlockLevel}, so the {kind.Name} needs no level");
     }
 
+    /// <summary>
+    /// Lets a save started before game 1.2.24311 craft the Level I defenses. The game hides every recipe such a save did
+    /// not have (GameKey.IsRecipeLockedForCurrentSave), unless its id is in a range the game keeps for mods or in its
+    /// list of recipes such a save may keep. Ours are added to that list. Level II and III stay out, since such a save
+    /// cannot upgrade either.
+    /// </summary>
+    private void AllowInOldSaves(IEnumerable<DefenseKind> written)
+    {
+        var klass = Il2CppInterop.Runtime.Il2CppClassPointerStore.GetNativeClassPointer(typeof(GameKey));
+
+        // The interop property reads the field as it is, so the game's static constructor must have filled it first.
+        if (klass != IntPtr.Zero) Il2CppInterop.Runtime.IL2CPP.il2cpp_runtime_class_init(klass);
+
+        var allowed = GameKey.LegacyAllowedWinterRecipes;
+
+        if (allowed == null)
+        {
+            _log("the game has no list of recipes older saves may craft, so a save started before game 1.2 may not show the defenses");
+
+            return;
+        }
+
+        foreach (var recipe in DefenseRows.OldSaveRecipes(written)) allowed.Add(recipe);
+    }
+
     private void KeepReveals(Il2CppDictionary.Dictionary<int, Config_ProductionList> recipes, IReadOnlyList<DefenseKind> kinds)
     {
         _reveals.Clear();
         _revealGate.Again();
 
-        var stock = DefenseRows.StockRecipes.Where(recipes.ContainsKey).Select(id => recipes[id]).ToList();
-
-        if (stock.Count == 0) return;
-
         foreach (var kind in kinds)
-            if (recipes.ContainsKey(kind.Ids.Recipe)) _reveals.Add(new Reveal(kind, recipes[kind.Ids.Recipe], stock));
+        {
+            var stock = DefenseRows.StockRecipesAt(kind.Level).Where(recipes.ContainsKey).Select(id => recipes[id]).ToList();
+
+            if (stock.Count > 0 && recipes.ContainsKey(kind.Ids.Recipe)) _reveals.Add(new Reveal(kind, recipes[kind.Ids.Recipe], stock));
+        }
     }
 
     /// <summary>

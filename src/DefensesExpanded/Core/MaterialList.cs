@@ -99,6 +99,24 @@ public static class MaterialList
         return (materials, null);
     }
 
+    /// <summary>
+    /// What an upgrade costs: the player's list, or the default when theirs cannot be used, with why. Theirs cannot be
+    /// used when the text cannot be read, names an item the game does not have, or asks for Repair Parts, which the
+    /// game refuses to take for an upgrade.
+    /// </summary>
+    public static (int[] Materials, string? Problem) ChooseUpgrade(string? text, string fallback, Func<int, bool> isItem)
+    {
+        var standard = Standard(fallback);
+
+        if (!TryParse(text, out var materials, out var problem)) return (standard, $"the upgrade materials '{text}' cannot be used: {problem}");
+
+        if (materials.Distinct().FirstOrDefault(id => !isItem(id)) is var missing and > 0) return (standard, $"the upgrade materials '{text}' cannot be used: the game has no item {missing}");
+
+        if (materials.Contains(DefenseRows.RepairParts)) return (standard, $"the upgrade materials '{text}' cannot be used: the game does not take Repair Parts for an upgrade");
+
+        return (materials, null);
+    }
+
     /// <summary>A defense's default materials, which the mod itself writes, so one that does not parse is the mod's own mistake.</summary>
     public static int[] Standard(string text) => TryParse(text, out var materials, out var problem) ? materials : throw new ArgumentException($"the default materials '{text}' do not parse: {problem}", nameof(text));
 }

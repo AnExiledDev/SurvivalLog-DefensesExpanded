@@ -13,6 +13,16 @@ public class UninstallTests
     [InlineData("Spikes", 36002, 26002)]
     [InlineData("Turret", 36004, 26004)]
     [InlineData("Tesla", 36003, 26003)]
+    [InlineData("Barrier2", 36005, 26105)]
+    [InlineData("Barrier3", 36007, 26107)]
+    [InlineData("Wire2", 36006, 26106)]
+    [InlineData("Wire3", 36007, 26107)]
+    [InlineData("Spikes2", 36006, 26106)]
+    [InlineData("Spikes3", 36007, 26107)]
+    [InlineData("Turret2", 36010, 26110)]
+    [InlineData("Turret3", 36011, 26111)]
+    [InlineData("Tesla2", 36008, 26108)]
+    [InlineData("Tesla3", 36009, 26109)]
     public void EachDefenseBecomesTheStockDefenseItCopies(string key, int furniture, int package)
     {
         var kind = DefenseRows.All.Single(kind => kind.Key == key);
@@ -25,6 +35,8 @@ public class UninstallTests
     [InlineData(36001)]
     [InlineData(26004)]
     [InlineData(920001)]
+    [InlineData(36005)]
+    [InlineData(26111)]
     [InlineData(0)]
     public void AnythingElseIsLeftAlone(int id)
     {

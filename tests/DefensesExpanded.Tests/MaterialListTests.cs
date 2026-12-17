@@ -99,6 +99,44 @@ public class MaterialListTests
     }
 
     [Fact]
+    public void AUsableUpgradeListIsChosen()
+    {
+        var (materials, problem) = MaterialList.ChooseUpgrade("20360:2, 20382:1", Fallback, AnyItem);
+
+        Assert.Equal(new[] { 20360, 20360, 20382 }, materials);
+        Assert.Null(problem);
+    }
+
+    // The game logs an error and skips Repair Parts in an upgrade cost (TowerUpgradeRules.BuildCost), so the player
+    // would upgrade for less than the setting says.
+    [Fact]
+    public void AnUpgradeAskingForRepairPartsFallsBackToTheDefault()
+    {
+        var (materials, problem) = MaterialList.ChooseUpgrade("20302:2, 20360:1", Fallback, AnyItem);
+
+        Assert.Equal(new[] { 20004 }, materials);
+        Assert.Contains("Repair Parts", problem);
+    }
+
+    [Fact]
+    public void AnUpgradeNamingAnItemTheGameDoesNotHaveFallsBackToTheDefault()
+    {
+        var (materials, problem) = MaterialList.ChooseUpgrade("99999:1", Fallback, id => id != 99999);
+
+        Assert.Equal(new[] { 20004 }, materials);
+        Assert.Contains("no item 99999", problem);
+    }
+
+    [Fact]
+    public void AnUnreadableUpgradeListFallsBackToTheDefault()
+    {
+        var (materials, problem) = MaterialList.ChooseUpgrade("", Fallback, AnyItem);
+
+        Assert.Equal(new[] { 20004 }, materials);
+        Assert.NotNull(problem);
+    }
+
+    [Fact]
     public void ABrokenDefaultIsTheModsOwnMistakeAndThrows()
     {
         Assert.Throws<ArgumentException>(() => MaterialList.Standard("20004"));
@@ -108,6 +146,22 @@ public class MaterialListTests
     public void EachDefensesDefaultParses()
     {
         Assert.All(DefenseRows.All, kind => Assert.NotEmpty(MaterialList.Standard(kind.Defaults.Materials)));
+        Assert.All(DefenseRows.All.Where(kind => kind.UpgradesTo > 0), kind => Assert.NotEmpty(MaterialList.Standard(kind.Defaults.UpgradeMaterials)));
+    }
+
+    // A setting's description names the items in its default, so every default item must have a name to give.
+    [Fact]
+    public void EveryItemInADefaultHasANameForItsDescription()
+    {
+        var lists = DefenseRows.All.SelectMany(kind => new[] { kind.Defaults.Materials, kind.Defaults.UpgradeMaterials }).Where(text => text.Length > 0);
+
+        foreach (var text in lists)
+        {
+            var count = MaterialList.Standard(text).Distinct().Count();
+
+            Assert.Equal(count, ItemNames.English(text).Split(new[] { ", ", " and " }, StringSplitOptions.None).Length);
+            Assert.Equal(count, ItemNames.Chinese(text).Split('\uff0c').Length);
+        }
     }
 
     // Two recipes with the same materials would leave only one craftable, so the defaults must all differ.

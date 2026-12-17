@@ -3,7 +3,12 @@
 ## 0.2.9
 
 - Made for Survival Log 1.2.24330.
-- Barbed Wire is now called Coiled Wire, since the game now has a Barbed Wire II and a Wire Mesh. Your saved settings for it stay.
+- Barbed Wire is now called Heavy Coiled Wire, since the game now has a Wire Mesh. It fits in one defensive position where Wire Mesh takes two, and it has far more health. Your saved settings for it stay.
+- New: every defense has a Level II and a Level III. Upgrade a placed one the same way as the game's defenses, or craft them at the workbench. Level III has two mod slots. Each level has its own settings, and what each upgrade costs is its `UpgradeMaterials` setting. `[Upgrades] Enabled` turns it off. Like the game's upgrades, it only works in a save started on Survival Log 1.2 or later.
+- Heavy Coiled Wire and the Tesla Coil now slow a zombie's walking as well as its attacks.
+- Fixed: a defense package's description named the game defense it is based on, like Sandbags. It now names the right defense.
+- The Nail Gun Turret's description now says how it differs from the game's new Auto Nail Gun: it takes one defensive position and needs no nails.
+- The Level I recipes are now on the game's list of recipes that a save started before Survival Log 1.2 may still craft, so they show at the workbench in such a save.
 - The unlock level setting now goes up to 8, the Defense skill's new top level.
 - Like the game's Electric Trap, the Tesla Coil uses the power stored in your home to soak up damage. The mod page now says so.
 

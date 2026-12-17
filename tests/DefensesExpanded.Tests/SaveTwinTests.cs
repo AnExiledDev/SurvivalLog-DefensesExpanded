@@ -35,6 +35,16 @@ public class SaveTwinTests
     [InlineData("Spikes", 36002)]
     [InlineData("Turret", 36004)]
     [InlineData("Tesla", 36003)]
+    [InlineData("Barrier2", 36005)]
+    [InlineData("Barrier3", 36007)]
+    [InlineData("Wire2", 36006)]
+    [InlineData("Wire3", 36007)]
+    [InlineData("Spikes2", 36006)]
+    [InlineData("Spikes3", 36007)]
+    [InlineData("Turret2", 36010)]
+    [InlineData("Turret3", 36011)]
+    [InlineData("Tesla2", 36008)]
+    [InlineData("Tesla3", 36009)]
     public void APlacedDefenseIsSavedAsTheStockDefenseItCopies(string key, int stock)
     {
         var kind = Kind(key);
@@ -59,19 +69,24 @@ public class SaveTwinTests
         Assert.Null(save.Name);
     }
 
-    // The Coiled Wire and the Spike Plate are both saved as the Spike Barrier: only the marker tells them apart.
-    [Fact]
-    public void TwoDefensesSavedAsTheSameStockOneComeBackAsThemselves()
+    // The Heavy Coiled Wire and the Spike Plate are both saved as the Spike Barrier, and the three Level III walls and
+    // traps as the Spiked Barricade: only the marker tells them apart.
+    [Theory]
+    [InlineData("Wire", "Spikes")]
+    [InlineData("Barrier3", "Wire3")]
+    [InlineData("Wire3", "Spikes3")]
+    [InlineData("Barrier", "Barrier2")]
+    public void TwoDefensesSavedAsTheSameStockOneComeBackAsThemselves(string first, string second)
     {
-        var wire = new SaveTwin.Fields { AgentConfigId = DefenseRows.Wire.Ids.Furniture };
-        var spikes = new SaveTwin.Fields { AgentConfigId = DefenseRows.Spikes.Ids.Furniture };
+        var a = new SaveTwin.Fields { AgentConfigId = Kind(first).Ids.Furniture };
+        var b = new SaveTwin.Fields { AgentConfigId = Kind(second).Ids.Furniture };
 
-        SaveTwin.ToStock(ref wire, Kinds);
-        SaveTwin.ToStock(ref spikes, Kinds);
-        SaveTwin.FromStock(ref wire, Kinds);
-        SaveTwin.FromStock(ref spikes, Kinds);
+        SaveTwin.ToStock(ref a, Kinds);
+        SaveTwin.ToStock(ref b, Kinds);
+        SaveTwin.FromStock(ref a, Kinds);
+        SaveTwin.FromStock(ref b, Kinds);
 
-        Assert.Equal((DefenseRows.Wire.Ids.Furniture, DefenseRows.Spikes.Ids.Furniture), (wire.AgentConfigId, spikes.AgentConfigId));
+        Assert.Equal((Kind(first).Ids.Furniture, Kind(second).Ids.Furniture), (a.AgentConfigId, b.AgentConfigId));
     }
 
     [Theory]

@@ -32,7 +32,7 @@ public sealed record DefenseSettings
     public float AttackRange { get; init; }
     public int MaxTargets { get; init; }
 
-    /// <summary>How much slower a zombie it hits walks, from 0 to 90 percent.</summary>
+    /// <summary>How much slower a zombie it hits walks and attacks, from 0 to 90 percent.</summary>
     public int SlowPercent { get; init; }
     public float SlowSeconds { get; init; }
 
@@ -41,6 +41,9 @@ public sealed record DefenseSettings
 
     /// <summary>The share of its health below which it stops working until repaired. 0 keeps it working until it breaks.</summary>
     public float ShutsDownBelow { get; init; }
+
+    /// <summary>What upgrading it to the next level costs, written like <see cref="Materials"/>. Empty at the top level.</summary>
+    public string UpgradeMaterials { get; init; } = "";
 }
 
 /// <summary>
@@ -100,6 +103,12 @@ public sealed record DefenseKind
     /// <summary>It needs power to work.</summary>
     public bool Powered { get; init; }
 
+    /// <summary>Its level, 1 to 3, the way the game numbers the levels of its own defenses.</summary>
+    public int Level { get; init; } = 1;
+
+    /// <summary>The furniture id of the defense it upgrades into, the same one a level up, or 0 at the top level.</summary>
+    public int UpgradesTo { get; init; }
+
     public DefenseSettings Defaults { get; init; } = new();
 
     /// <summary>The names and descriptions its rows point at.</summary>
@@ -122,5 +131,6 @@ public sealed record DefenseKind
         PowerCost = Powered ? settings.PowerCost : 0,
         PowerPerHit = Powered ? settings.PowerPerHit : 0f,
         ShutsDownBelow = Powered ? settings.ShutsDownBelow : 0f,
+        UpgradeMaterials = UpgradesTo > 0 ? settings.UpgradeMaterials : "",
     };
 }

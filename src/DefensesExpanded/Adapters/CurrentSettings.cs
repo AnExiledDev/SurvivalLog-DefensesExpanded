@@ -5,24 +5,30 @@ using DefensesExpanded.Core;
 
 namespace DefensesExpanded.Adapters;
 
+/// <summary>The settings the mod runs on now: each defense's, in the order of <see cref="DefenseRows.All"/>, and the upgrade switch.</summary>
+internal sealed record SettingsNow(IReadOnlyList<DefenseSettings> Defenses, bool AreUpgradesOn);
+
 /// <summary>
-/// The settings each defense runs on now, in the order of <see cref="DefenseRows.All"/>. A change replaces the whole
-/// list, so a reader always sees one complete set and the table check sees a change by the list itself.
+/// The settings the mod runs on now. A change replaces the whole set, so a reader always sees one complete set and
+/// the table check sees a change by the set itself.
 /// </summary>
 internal static class CurrentSettings
 {
-    private static DefenseSettings[] _current = DefenseRows.All.Select(kind => kind.Defaults).ToArray();
+    private static SettingsNow _current = new(DefenseRows.All.Select(kind => kind.Defaults).ToArray(), true);
 
-    public static IReadOnlyList<DefenseSettings> Current => _current;
-
-    public static DefenseSettings Of(DefenseKind kind) => _current[IndexOf(kind)];
+    public static SettingsNow Current => _current;
 
     public static void Set(DefenseKind kind, DefenseSettings settings)
     {
-        var next = (DefenseSettings[])_current.Clone();
+        var next = _current.Defenses.ToArray();
 
         next[IndexOf(kind)] = settings;
-        _current = next;
+        _current = _current with { Defenses = next };
+    }
+
+    public static void SetUpgrades(bool areUpgradesOn)
+    {
+        if (areUpgradesOn != _current.AreUpgradesOn) _current = _current with { AreUpgradesOn = areUpgradesOn };
     }
 
     private static int IndexOf(DefenseKind kind)

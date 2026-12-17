@@ -24,7 +24,7 @@ public static class DevCheats
     private const float TestWaveAliveCapMultiplier = 4f;
 
     [DisplayName("Give 1 of each defense\n给每种防御设施各 1 个")]
-    [Description("Puts one Concrete Barrier, Coiled Wire, Spike Plate, Nail Gun Turret and Tesla Coil Package in your bag.\n在背包里放入混凝土路障、蛇腹刺网、钉板、射钉炮塔和特斯拉线圈包裹各 1 个。")]
+    [Description("Puts one Concrete Barrier, Heavy Coiled Wire, Spike Plate, Nail Gun Turret and Tesla Coil Package in your bag, all Level I.\n在背包里放入混凝土路障、重型蛇腹刺网、钉板、射钉炮塔和特斯拉线圈包裹各 1 个，都是一级。")]
     public static string GiveOneOfEach()
     {
         var world = GameSingleton.Existing<BattleLogicWorld>();
@@ -37,7 +37,7 @@ public static class DevCheats
         var hour = world!._GameTimeManager?.GetHour() ?? 0;
         var lines = new List<string>();
 
-        foreach (var kind in DefenseRows.All)
+        foreach (var kind in DefenseRows.LevelOne)
         {
             var life = config.Get_Config_Item(kind.Ids.Item)?.Life ?? 0;
             var timeLeft = life <= 0 ? -1 : HoursPerDay * life;
@@ -75,7 +75,7 @@ public static class DevCheats
     }
 
     [DisplayName("Show defenses\n查看防御设施")]
-    [Description("Shows each new defense's numbers as the game holds them now: health, power, damage, how often and how far it strikes, how many zombies it hits, how much it slows them, whether its recipe is shown, and how many are placed here.\n显示游戏当前记录的每种新防御设施：耐久、耗电、伤害、攻击间隔和范围、可同时命中的丧尸数、减速效果、配方是否已显示，以及这里放了几个。")]
+    [Description("Shows each new defense's numbers as the game holds them now: health, power, damage, how often and how far it strikes, how many zombies it hits, how much it slows them, what it upgrades into, whether its recipe is shown, and how many are placed here.\n显示游戏当前记录的每种新防御设施：耐久、耗电、伤害、攻击间隔和范围、可同时命中的丧尸数、减速效果、能升级成什么、配方是否已显示，以及这里放了几个。")]
     public static string ShowDefenses()
     {
         var config = GameSingleton.Existing<ConfigManager>();
@@ -112,14 +112,14 @@ public static class DevCheats
             var tower = towers[ids.Furniture];
             var shown = tool.IsProductionRevealedByRecord(recipes[ids.Recipe]);
 
-            lines.Add($"{kind.Name}: health {row.FurnitureHPMax}, power {row.PowerCost}, damage {tower.Attack} every {tower.AttackInterval}s in {tower.AttackRange} m, up to {tower.MaxHitTargets} zombies, slow {tower.HitSlowRatio:0.##} for {tower.HitSlowSeconds}s, power per hit {tower.PowerCostPerHit}, walk over {tower.IsWalkThrough}, recipe {ids.Recipe} {(shown ? "shown" : "not shown yet")}, {placed.GetValueOrDefault(ids.Furniture)} placed here");
+            lines.Add($"{kind.Name}: health {row.FurnitureHPMax}, power {row.PowerCost}, damage {tower.Attack} every {tower.AttackInterval}s in {tower.AttackRange} m, up to {tower.MaxHitTargets} zombies, slow {tower.HitSlowRatio:0.##} attacks and {tower.HitMoveSlowRatio:0.##} walking for {tower.HitSlowSeconds}s, power per hit {tower.PowerCostPerHit}, walk over {tower.IsWalkThrough}, upgrades into {(tower.UpgradeToId > 0 ? tower.UpgradeToId.ToString() : "nothing")}, recipe {ids.Recipe} {(shown ? "shown" : "not shown yet")}, {placed.GetValueOrDefault(ids.Furniture)} placed here");
         }
 
         return string.Join("\n", lines);
     }
 
     [DisplayName("Show all recipes now\n立即显示所有配方")]
-    [Description("Shows every new defense's recipe at the workbench now, without getting any of the game's defense recipes first.\n不必先获得游戏里的防御设施配方，立即在工作台显示所有新防御设施的配方。")]
+    [Description("Shows every new defense's recipe at the workbench now, without getting any of the game's defense recipes first. Level II and III are left out while upgrades are off.\n不必先获得游戏里的防御设施配方，立即在工作台显示所有新防御设施的配方。升级关闭时不显示二级和三级。")]
     public static string ShowAllRecipes()
     {
         var tool = GameSingleton.Existing<BattleLogicWorld>()?._ToolTableManager;
@@ -131,6 +131,7 @@ public static class DevCheats
 
         foreach (var kind in DefenseRows.All)
         {
+            if (!DefenseRows.IsCraftable(kind, CurrentSettings.Current.AreUpgradesOn)) continue;
             if (!recipes.ContainsKey(kind.Ids.Recipe)) return $"{kind.Name}: recipe {kind.Ids.Recipe} is not in the game's tables yet";
             if (tool.IsProductionRevealedByRecord(recipes[kind.Ids.Recipe])) continue;
 
