@@ -24,7 +24,7 @@ public static class DevCheats
     private const float TestWaveAliveCapMultiplier = 4f;
 
     [DisplayName("Give 1 of each defense\n给每种防御设施各 1 个")]
-    [Description("Puts one Concrete Barrier, Barbed Wire, Spike Plate, Nail Gun Turret and Tesla Coil Package in your bag.\n在背包里放入混凝土路障、铁丝网、钉板、射钉炮塔和特斯拉线圈包裹各 1 个。")]
+    [Description("Puts one Concrete Barrier, Coiled Wire, Spike Plate, Nail Gun Turret and Tesla Coil Package in your bag.\n在背包里放入混凝土路障、蛇腹刺网、钉板、射钉炮塔和特斯拉线圈包裹各 1 个。")]
     public static string GiveOneOfEach()
     {
         var world = GameSingleton.Existing<BattleLogicWorld>();

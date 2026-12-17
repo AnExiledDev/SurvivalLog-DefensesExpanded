@@ -16,13 +16,13 @@ namespace DefensesExpanded;
 public sealed class Plugin : BasePlugin
 {
     internal const string Guid = "com.dev.survivallog.defensesexpanded";
-    private const string Version = "0.2.8";
+    private const string Version = "0.2.9";
 
     public override void Load()
     {
         var uninstallPrep = Config.Bind("Uninstall", "UninstallPrep", false,
-            "Turn this on before you remove Defenses Expanded, then load your save. Every Concrete Barrier, Barbed Wire, Spike Plate, Nail Gun Turret and Tesla Coil Package turns into the package of the game defense it is based on (Sandbags, Spike Barrier, Mechanical Chainsaw or Electric Trap). That covers your bags, storage, the floor and every other place in the save. Placed defenses are always saved as those game defenses, so they need nothing. Then save the game, quit, and delete DefensesExpanded.dll. LogOutput.log lists what was changed. Turning this off again does not change the packages back.\n" +
-            "移除防御扩展模组之前请先打开此项，然后读取存档。每个混凝土路障、铁丝网、钉板、射钉炮塔和特斯拉线圈包裹都会变成它所仿照的游戏防御设施（沙包、尖刺障碍、机械电锯或电网）的包裹，背包、储物、地上和存档里的其他地点都包括在内。已摆放的防御设施本来就按这些游戏防御设施保存，不用处理。然后存档、退出游戏，再删除 DefensesExpanded.dll。改了哪些东西写在 LogOutput.log 里。之后再关掉此项，包裹也不会变回来。");
+            "Turn this on before you remove Defenses Expanded, then load your save. Every Concrete Barrier, Coiled Wire, Spike Plate, Nail Gun Turret and Tesla Coil Package turns into the package of the game defense it is based on (Sandbags, Spike Barrier, Mechanical Chainsaw or Electric Trap). That covers your bags, storage, the floor and every other place in the save. Placed defenses are always saved as those game defenses, so they need nothing. Then save the game, quit, and delete DefensesExpanded.dll. LogOutput.log lists what was changed. Turning this off again does not change the packages back.\n" +
+            "移除防御扩展模组之前请先打开此项，然后读取存档。每个混凝土路障、蛇腹刺网、钉板、射钉炮塔和特斯拉线圈包裹都会变成它所仿照的游戏防御设施（沙包、尖刺障碍、机械电锯或电网）的包裹，背包、储物、地上和存档里的其他地点都包括在内。已摆放的防御设施本来就按这些游戏防御设施保存，不用处理。然后存档、退出游戏，再删除 DefensesExpanded.dll。改了哪些东西写在 LogOutput.log 里。之后再关掉此项，包裹也不会变回来。");
 
         foreach (var kind in DefenseRows.All) BindSettings(kind);
 
@@ -73,7 +73,7 @@ public sealed class Plugin : BasePlugin
     /// </summary>
     private void BindSettings(DefenseKind kind)
     {
-        var section = kind.Name.Replace(" ", "");
+        var section = kind.Section;
         var name = kind.Name;
         var zh = kind.Texts.First(text => text.Key == kind.TextKey("Name")).Zh;
         var d = kind.Defaults;

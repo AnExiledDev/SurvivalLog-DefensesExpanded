@@ -57,8 +57,8 @@ public static class DefenseRows
     /// <summary>The stock defense recipes: a player shown any of them is shown ours, and the skill level locks them.</summary>
     public static readonly IReadOnlyList<int> StockRecipes = new[] { Sandbags.Recipe, SpikeBarrier.Recipe, ElectricFence.Recipe, Chainsaw.Recipe };
 
-    /// <summary>The defense skill's highest level (1.1.20719).</summary>
-    public const int TopLevel = 5;
+    /// <summary>The defense skill's highest level (8 since 1.2.24311).</summary>
+    public const int TopLevel = 8;
 
     /// <summary>The settings the defenses' entries go in, and which field of an entry is the defense id.</summary>
     public static readonly IReadOnlyDictionary<string, int> Globals = new Dictionary<string, int>
@@ -78,6 +78,7 @@ public static class DefenseRows
     public static readonly DefenseKind Barrier = new()
     {
         Name = "Concrete Barrier",
+        Section = "ConcreteBarrier",
         Key = "Barrier",
         // Far above the game's ids (1.1.20151: item 70152, furniture 90291, recipe 1703), and clear of Wind Power's
         // 910000 and Hydroponics Expanded's 920000 ranges.
@@ -98,7 +99,8 @@ public static class DefenseRows
 
     public static readonly DefenseKind Wire = new()
     {
-        Name = "Barbed Wire",
+        Name = "Coiled Wire",
+        Section = "BarbedWire",
         Key = "Wire",
         Ids = new RowIds(Item: 930002, Furniture: 930002, Recipe: 9302, Action: 100930002, Effect: 100930002),
         Stock = SpikeBarrier,
@@ -115,7 +117,7 @@ public static class DefenseRows
             Health = 250, Materials = "20004:3, 20104:2", RepairPerPart = 50, RepairCostRatio = 0.65f, SiegePoints = 3, UnlockLevel = 2,
             Damage = 1, AttackInterval = 2f, AttackRange = 1.2f, MaxTargets = 6, SlowPercent = 40, SlowSeconds = 4f,
         },
-        Texts = Describe("Wire", "Barbed Wire", "铁丝网",
+        Texts = Describe("Wire", "Coiled Wire", "蛇腹刺网",
             "Coils of barbed wire laid across the way. Zombies can push through it, but it slows them down and cuts them as they go.",
             "横在路上的带刺铁丝。丧尸能挤过去，但会被拖慢脚步，一路被割伤。"),
     };
@@ -123,6 +125,7 @@ public static class DefenseRows
     public static readonly DefenseKind Spikes = new()
     {
         Name = "Spike Plate",
+        Section = "SpikePlate",
         Key = "Spikes",
         Ids = new RowIds(Item: 930003, Furniture: 930003, Recipe: 9303, Action: 100930003, Effect: 100930003),
         Stock = SpikeBarrier,
@@ -146,6 +149,7 @@ public static class DefenseRows
     public static readonly DefenseKind Turret = new()
     {
         Name = "Nail Gun Turret",
+        Section = "NailGunTurret",
         Key = "Turret",
         Ids = new RowIds(Item: 930004, Furniture: 930004, Recipe: 9304, Action: 100930004, Effect: 100930004),
         Stock = Chainsaw,
@@ -171,6 +175,7 @@ public static class DefenseRows
     public static readonly DefenseKind Tesla = new()
     {
         Name = "Tesla Coil",
+        Section = "TeslaCoil",
         Key = "Tesla",
         Ids = new RowIds(Item: 930005, Furniture: 930005, Recipe: 9305, Action: 100930005, Effect: 100930005),
         Stock = ElectricFence,

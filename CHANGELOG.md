@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.9
+
+- Made for Survival Log 1.2.24330.
+- Barbed Wire is now called Coiled Wire, since the game now has a Barbed Wire II and a Wire Mesh. Your saved settings for it stay.
+- The unlock level setting now goes up to 8, the Defense skill's new top level.
+- Like the game's Electric Trap, the Tesla Coil uses the power stored in your home to soak up damage. The mod page now says so.
+
 ## 0.2.8
 
 - Made for Survival Log 1.2.24311.

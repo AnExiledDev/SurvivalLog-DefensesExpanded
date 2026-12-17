@@ -1,5 +1,5 @@
 Name: Defenses Expanded
-Summary: Adds five new defenses to build: a Concrete Barrier, Barbed Wire, a Spike Plate, a powered Nail Gun Turret and a Tesla Coil. Each has its own model and icon and unlocks at a Defense skill level. You can change their health, damage, range, timing, slowing, power, repairs, siege size, unlock level and materials, and one setting makes the mod safe to remove.
+Summary: Adds five new defenses to build: a Concrete Barrier, Coiled Wire, a Spike Plate, a powered Nail Gun Turret and a Tesla Coil. Each has its own model and icon and unlocks at a Defense skill level. You can change their health, damage, range, timing, slowing, power, repairs, siege size, unlock level and materials, and one setting makes the mod safe to remove.
 
 Description (BBCode):
 [center][img]https://sldb.core-directive.com/media/save/3-remove-with-care.png[/img][/center]
@@ -9,12 +9,12 @@ Defenses Expanded adds five new defenses to build against the siege in Survival 
 [size=5]Main features[/size]
 [list]
 [*][b]Concrete Barrier[/b]: a heavy wall of cast concrete. It blocks zombies like Sandbags do, but with 1500 health instead of 600, and each Repair Parts puts back 300 health.[/*]
-[*][b]Barbed Wire[/b]: zombies can push through it, but it cuts up to 6 of them at a time for 1 damage every 2 seconds and slows them by 40% for 4 seconds.[/*]
+[*][b]Coiled Wire[/b]: zombies can push through it, but it cuts up to 6 of them at a time for 1 damage every 2 seconds and slows them by 40% for 4 seconds.[/*]
 [*][b]Spike Plate[/b]: it lies flat on the ground. Zombies walk over it and take 3 damage every 2 seconds, up to 6 of them at once.[/*]
 [*][b]Nail Gun Turret[/b]: runs on 4 power. It turns to face one zombie up to 4 m away and fires for 8 damage every 1.5 seconds. Below half health it stops working until you repair it.[/*]
-[*][b]Tesla Coil[/b]: runs on 6 power. Every 3 seconds it shocks up to 8 zombies within 3 m for 18 damage and slows them by 20% for 2 seconds.[/*]
+[*][b]Tesla Coil[/b]: runs on 6 power. Every 3 seconds it shocks up to 8 zombies within 3 m for 18 damage and slows them by 20% for 2 seconds. Like the game's Electric Trap, it uses the power stored in your home to soak up damage before it loses health.[/*]
 [*][b]Like any other defense[/b]: zombies attack them, you fix them with Repair Parts, and each one you build makes the next siege a bit bigger. Each has its own model and icon.[/*]
-[*][b]Crafting[/b]: the recipes show up at the workbench once you have any of the game's defense recipes, and they unlock with your Defense skill: the Concrete Barrier, Barbed Wire and Spike Plate at level 2, the Nail Gun Turret at level 3 and the Tesla Coil at level 5. They take Scrap Metal, Wire, Iron Rod and Electronic Components.[/*]
+[*][b]Crafting[/b]: the recipes show up at the workbench once you have any of the game's defense recipes, and they unlock with your Defense skill: the Concrete Barrier, Coiled Wire and Spike Plate at level 2, the Nail Gun Turret at level 3 and the Tesla Coil at level 5. They take Scrap Metal, Wire, Iron Rod and Electronic Components.[/*]
 [*][b]Settings[/b]: health, damage, timing, range, targets, slowing, power, repairs, siege size, unlock level and materials are all settings on the Mod Manager's Mods screen. A change applies right away, to the defenses you've already placed too.[/*]
 [*][b]Safe to remove[/b]: each defense is saved as the game defense it is based on, so a save still loads without the mod. See Uninstall below for the one step to take first.[/*]
 [*][b]English and Chinese[/b]: every name and description comes in both.[/*]
@@ -24,7 +24,7 @@ Defenses Expanded adds five new defenses to build against the siege in Survival 
 The recipes show at the workbench once you have any of the game's defense recipes. These are the defaults, and you can change both the materials and the level.
 [list]
 [*]Concrete Barrier: 4 Scrap Metal and 1 Iron Rod, Defense level 2.[/*]
-[*]Barbed Wire: 3 Scrap Metal and 2 Wire, Defense level 2.[/*]
+[*]Coiled Wire: 3 Scrap Metal and 2 Wire, Defense level 2.[/*]
 [*]Spike Plate: 2 Scrap Metal and 1 Iron Rod, Defense level 2.[/*]
 [*]Nail Gun Turret: 1 Electronic Components, 1 Iron Rod and 3 Scrap Metal, Defense level 3.[/*]
 [*]Tesla Coil: 2 Electronic Components, 3 Wire and 2 Scrap Metal, Defense level 5.[/*]
@@ -38,7 +38,7 @@ The new defenses can't be dyed. Each one uses the sounds of the game defense it 
 
 [size=5]Requirements[/size]
 [list]
-[*]Survival Log 1.2.24311. A game update can break it until the mod is updated.[/*]
+[*]Survival Log 1.2.24330. A game update can break it until the mod is updated.[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/12]BepInEx for Survival Log[/url]. Install it first.[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url] 0.28.0 or newer. Defenses Expanded does not load without it. It lets settings changed on the Mod Manager's Mods screen take effect without restarting the game.[/*]
 [*]Optional: [url=https://www.nexusmods.com/survivallog/mods/73]Mod Manager[/url]. With it, you can change every setting in game on its Mods screen and see what each one does, without opening the config file. Each defense's materials show as item cards with the item's picture and name: pick an item from a list and set how many, with no item ids to look up.[/*]
@@ -74,12 +74,12 @@ Open source under MIT: [url=https://github.com/AnExiledDev/SurvivalLog-DefensesE
 [size=5]主要功能[/size]
 [list]
 [*][b]混凝土路障[/b]：浇筑混凝土制成的厚重路障。和沙包一样挡住丧尸，但耐久 1500（沙包 600），每个维修零件修复 300。[/*]
-[*][b]铁丝网[/b]：丧尸能挤过去，但它每 2 秒割伤范围内最多 6 只丧尸，造成 1 点伤害，并让它们减速 40%，持续 4 秒。[/*]
+[*][b]蛇腹刺网[/b]：丧尸能挤过去，但它每 2 秒割伤范围内最多 6 只丧尸，造成 1 点伤害，并让它们减速 40%，持续 4 秒。[/*]
 [*][b]钉板[/b]：平铺在地上。丧尸走过时每 2 秒受到 3 点伤害，一次最多 6 只。[/*]
 [*][b]射钉炮塔[/b]：耗电 4。会转向 4 米内的一只丧尸，每 1.5 秒射击一次，造成 8 点伤害。耐久低于一半时停止工作，修好后恢复。[/*]
-[*][b]特斯拉线圈[/b]：耗电 6。每 3 秒电击 3 米内最多 8 只丧尸，造成 18 点伤害，并让它们减速 20%，持续 2 秒。[/*]
+[*][b]特斯拉线圈[/b]：耗电 6。每 3 秒电击 3 米内最多 8 只丧尸，造成 18 点伤害，并让它们减速 20%，持续 2 秒。和游戏里的电网一样，家里有存电时，它受到的伤害会先由存电抵消。[/*]
 [*][b]和其他防御设施一样[/b]：丧尸会攻击它们，可以用维修零件修复，每建一个都会让下一次围攻的规模大一点。每种都有自己的模型和图标。[/*]
-[*][b]制作[/b]：学会任意一个游戏里的防御设施配方后，配方就会出现在工作台上，并随防御技能等级解锁：混凝土路障、铁丝网和钉板 2 级，射钉炮塔 3 级，特斯拉线圈 5 级。材料是铁皮、铁丝、铁棍和电器元件。[/*]
+[*][b]制作[/b]：学会任意一个游戏里的防御设施配方后，配方就会出现在工作台上，并随防御技能等级解锁：混凝土路障、蛇腹刺网和钉板 2 级，射钉炮塔 3 级，特斯拉线圈 5 级。材料是铁皮、铁丝、铁棍和电器元件。[/*]
 [*][b]设置[/b]：耐久、伤害、间隔、范围、目标数、减速、耗电、维修、围攻规模、解锁等级和材料都可以在 Mod Manager 的「模组」界面里设置。改动立即生效，已经摆好的防御设施也一样。[/*]
 [*][b]可以放心移除[/b]：每种防御设施都按它所依据的游戏防御设施保存，所以移除本模组后存档仍能读取。移除前要先做一步，见下方「卸载」。[/*]
 [*][b]中英双语[/b]：所有名称和说明都有中文和英文。[/*]
@@ -89,7 +89,7 @@ Open source under MIT: [url=https://github.com/AnExiledDev/SurvivalLog-DefensesE
 学会任意一个游戏里的防御设施配方后，配方就会出现在工作台上。以下是默认值，材料和等级都可以修改。
 [list]
 [*]混凝土路障：4 个铁皮和 1 根铁棍，防御 2 级。[/*]
-[*]铁丝网：3 个铁皮和 2 卷铁丝，防御 2 级。[/*]
+[*]蛇腹刺网：3 个铁皮和 2 卷铁丝，防御 2 级。[/*]
 [*]钉板：2 个铁皮和 1 根铁棍，防御 2 级。[/*]
 [*]射钉炮塔：1 个电器元件、1 根铁棍和 3 个铁皮，防御 3 级。[/*]
 [*]特斯拉线圈：2 个电器元件、3 卷铁丝和 2 个铁皮，防御 5 级。[/*]
@@ -102,7 +102,7 @@ Open source under MIT: [url=https://github.com/AnExiledDev/SurvivalLog-DefensesE
 
 [size=5]前置需求[/size]
 [list]
-[*]Survival Log 1.2.24311。游戏更新后，在模组更新前可能无法使用。[/*]
+[*]Survival Log 1.2.24330。游戏更新后，在模组更新前可能无法使用。[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/12]BepInEx for Survival Log[/url]，请先安装。[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url] 0.28.0 或更新版本。没有它本模组不会加载。它让在 Mod Manager 的「模组」界面改动的设置无需重启游戏即可生效。[/*]
 [*]可选：[url=https://www.nexusmods.com/survivallog/mods/73]Mod Manager[/url]。装了它，可以在游戏里它的「模组」界面修改每项设置，并看到每项的说明，不用打开配置文件。每种防御设施的材料显示为物品卡片，带物品图片和名称：从列表里挑物品、设好数量即可，不用查物品编号。[/*]

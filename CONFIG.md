@@ -2,7 +2,7 @@
 
 The settings are in `BepInEx\config\com.dev.survivallog.defensesexpanded.cfg`, which is made the first time you start the game with the mod. You can change them in game on the Mod Manager's Mods screen, or edit the file while the game is closed. A change on the Mods screen applies right away, to the defenses you've already placed too. Delete the file to get the defaults back.
 
-Each defense has its own section: `[ConcreteBarrier]`, `[BarbedWire]`, `[SpikePlate]`, `[NailGunTurret]` and `[TeslaCoil]`. A section holds only the settings that defense uses.
+Each defense has its own section: `[ConcreteBarrier]`, `[BarbedWire]`, `[SpikePlate]`, `[NailGunTurret]` and `[TeslaCoil]`. The Coiled Wire keeps the `[BarbedWire]` section from when it was called Barbed Wire, so your saved settings stay. A section holds only the settings that defense uses.
 
 ## Every defense
 
@@ -13,7 +13,7 @@ Each defense has its own section: `[ConcreteBarrier]`, `[BarbedWire]`, `[SpikePl
 | `RepairPerPart` | `300` | `50` | `60` | `40` | `40` | How much health one Repair Parts puts back. The game's Sandbags get 200 and its Spike Barrier 50. Any value from `1` to `5000`. |
 | `RepairCostRatio` | `0.5` | `0.65` | `0.65` | `0.8` | `0.65` | How many Repair Parts it takes to fix it from broken, as a share of what it costs to craft. `0.5` is half. The game uses 0.5 for its Sandbags and 0.8 for its Mechanical Chainsaw. Any value from `0` to `2`. |
 | `SiegePoints` | `2` | `3` | `3` | `6` | `6` | How much each one adds to the size of the next siege. The game counts its Sandbags as 1 and its Mechanical Chainsaw as 6. Any value from `0` to `50`. |
-| `UnlockLevel` | `2` | `2` | `2` | `3` | `5` | The Defense skill level you need before you can craft it. `0` needs no level. The game's Electric Trap needs level 3 and its Mechanical Chainsaw level 4. Any value from `0` to `5`. |
+| `UnlockLevel` | `2` | `2` | `2` | `3` | `5` | The Defense skill level you need before you can craft it. `0` needs no level. The game's Electric Trap needs level 3 and its Mechanical Chainsaw level 4. Any value from `0` to `8`. |
 
 ## Defenses that strike (Wire, Spikes, Turret, Tesla)
 

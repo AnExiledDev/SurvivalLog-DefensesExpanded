@@ -49,10 +49,16 @@ public sealed record DefenseSettings
 /// </summary>
 public sealed record DefenseKind
 {
-    /// <summary>The English name, for the log and the settings.</summary>
+    /// <summary>The English name the player sees, for the log and the settings descriptions.</summary>
     public string Name { get; init; } = "";
 
-    /// <summary>The middle of each text key and the settings section, DefensesExpanded_Barrier_Name.</summary>
+    /// <summary>
+    /// The section its settings are saved under. It never changes, even when the name does, so a player keeps the
+    /// settings they saved.
+    /// </summary>
+    public string Section { get; init; } = "";
+
+    /// <summary>The middle of each text key, DefensesExpanded_Barrier_Name.</summary>
     public string Key { get; init; } = "";
 
     public RowIds Ids { get; init; } = new(0, 0, 0, 0, 0);

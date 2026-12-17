@@ -59,7 +59,7 @@ public class SaveTwinTests
         Assert.Null(save.Name);
     }
 
-    // The Barbed Wire and the Spike Plate are both saved as the Spike Barrier: only the marker tells them apart.
+    // The Coiled Wire and the Spike Plate are both saved as the Spike Barrier: only the marker tells them apart.
     [Fact]
     public void TwoDefensesSavedAsTheSameStockOneComeBackAsThemselves()
     {

@@ -265,4 +265,32 @@ public class DefenseRowsTests
             if (attackers[i].Defaults.UnlockLevel > attackers[i - 1].Defaults.UnlockLevel)
                 Assert.True(PerSecond(attackers[i]) > PerSecond(attackers[i - 1]), $"{attackers[i].Name} should out-hit {attackers[i - 1].Name}");
     }
+
+    // A player's saved settings sit under these sections. Renaming a defense must not move them, or every saved
+    // number goes back to its default.
+    [Fact]
+    public void SettingsStayInTheSectionsPlayersSavedThemIn()
+    {
+        var sections = DefenseRows.All.ToDictionary(kind => kind.Key, kind => kind.Section);
+
+        Assert.Equal(new Dictionary<string, string> { ["Barrier"] = "ConcreteBarrier", ["Wire"] = "BarbedWire", ["Spikes"] = "SpikePlate", ["Turret"] = "NailGunTurret", ["Tesla"] = "TeslaCoil" }, sections);
+    }
+
+    // Since 1.2 the defense skill goes to level 8, so a defense can be set to need any level up to it.
+    [Fact]
+    public void TheUnlockLevelReachesTheSkillsTopLevel()
+    {
+        Assert.Equal(8, DefenseRows.TopLevel);
+    }
+
+    // The game's Wire Mesh has the Chinese name our wire used to have, and its level 2 is "Barbed Wire II", so ours
+    // needs a name of its own in both languages.
+    [Fact]
+    public void NoDefenseSharesANameWithAGameDefense()
+    {
+        string[] gameNames = { "Barbed Wire", "Barbed Wire II", "Wire Mesh", "Razor Wire", "\u94c1\u4e1d\u7f51", "\u5200\u7247\u523a\u7f51" };
+        var names = DefenseRows.All.SelectMany(kind => kind.Texts.Where(text => text.Key == kind.TextKey("Name"))).SelectMany(text => new[] { text.En, text.Zh });
+
+        Assert.DoesNotContain(names, name => gameNames.Contains(name));
+    }
 }
