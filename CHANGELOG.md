@@ -2,7 +2,7 @@
 
 ## 0.2.9
 
-- Made for Survival Log 1.2.24330.
+- Made for Survival Log 1.2.24510.
 - Barbed Wire is now called Heavy Coiled Wire, since the game now has a Wire Mesh. It fits in one defensive position where Wire Mesh takes two, and it has far more health. Your saved settings for it stay.
 - New: every defense has a Level II and a Level III. Upgrade a placed one the same way as the game's defenses, or craft them at the workbench. Level III has two mod slots. Each level has its own settings, and what each upgrade costs is its `UpgradeMaterials` setting. `[Upgrades] Enabled` turns it off. Like the game's upgrades, it only works in a save started on Survival Log 1.2 or later.
 - Heavy Coiled Wire and the Tesla Coil now slow a zombie's walking as well as its attacks.

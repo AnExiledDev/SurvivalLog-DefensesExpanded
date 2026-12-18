@@ -1,7 +1,7 @@
 namespace DefensesExpanded.Core;
 
 /// <summary>
-/// Says when to check the turbines' recipes: once at the start, then after each wake (the game showed or unlocked a
+/// Says when to check the defense recipes: once at the start, then after each wake (the game showed or unlocked a
 /// recipe, or loaded a save) or after <see cref="Again"/>. If a hook could not go in, every few seconds instead.
 /// </summary>
 public sealed class RevealGate
