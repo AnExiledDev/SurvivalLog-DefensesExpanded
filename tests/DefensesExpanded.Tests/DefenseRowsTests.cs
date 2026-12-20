@@ -170,8 +170,8 @@ public class DefenseRowsTests
     {
         var kind = Kind(key);
         var plan = Plan(kind);
-        var line = plan.Texts.Single(text => text.Key == (string)Field(plan, Table.Item, "ItemDes2"));
-        var name = plan.Texts.Single(text => text.Key == kind.TextKey("Name"));
+        var line = plan.Lines.Single(text => text.Key == (string)Field(plan, Table.Item, "ItemDes2"));
+        var name = plan.Lines.Single(text => text.Key == kind.TextKey("Name"));
 
         Assert.Contains(name.En, line.En);
         Assert.Contains(name.Zh, line.Zh);
@@ -352,7 +352,7 @@ public class DefenseRowsTests
 
         foreach (var name in named)
         {
-            var text = plan.Texts.Single(t => t.Key == name);
+            var text = plan.Lines.Single(t => t.Key == name);
 
             Assert.False(string.IsNullOrWhiteSpace(text.En));
             Assert.False(string.IsNullOrWhiteSpace(text.Zh));
@@ -420,7 +420,7 @@ public class DefenseRowsTests
             "\u5f3a\u5316\u6c99\u5305", "\u5f3a\u5316\u5c16\u523a", "\u5c16\u523a\u63a9\u4f53", "\u5f3a\u5316\u7535\u7f51", "\u9ad8\u538b\u9632\u62a4\u7f51",
             "\u9ad8\u901f\u7535\u952f", "\u6740\u4f24\u7535\u952f", "\u81ea\u52a8\u77ed\u5f29", "\u81ea\u52a8\u9489\u67aa", "\u81ea\u52a8\u67aa",
         };
-        var names = DefenseRows.All.SelectMany(kind => kind.Texts.Where(text => text.Key == kind.TextKey("Name"))).SelectMany(text => new[] { text.En, text.Zh });
+        var names = DefenseRows.All.SelectMany(kind => kind.Lines.Where(text => text.Key == kind.TextKey("Name"))).SelectMany(text => new[] { text.En, text.Zh });
 
         Assert.DoesNotContain(names, name => gameNames.Contains(name));
     }

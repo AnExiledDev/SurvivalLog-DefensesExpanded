@@ -12,11 +12,11 @@ using HarmonyLib;
 namespace DefensesExpanded;
 
 [BepInPlugin(Guid, "Defenses Expanded", Version)]
-[BepInDependency("com.dev.survivallog.exiledtoolkit", ">=0.28.0")]
+[BepInDependency("com.dev.survivallog.exiledtoolkit", ">=0.33.0")]
 public sealed class Plugin : BasePlugin
 {
     internal const string Guid = "com.dev.survivallog.defensesexpanded";
-    private const string Version = "0.2.9";
+    private const string Version = "0.2.10";
 
     public override void Load()
     {
@@ -81,7 +81,7 @@ public sealed class Plugin : BasePlugin
     {
         var section = kind.Section;
         var name = kind.Name;
-        var zh = kind.Texts.First(text => text.Key == kind.TextKey("Name")).Zh;
+        var zh = kind.Title.Zh;
         var d = kind.Defaults;
         var entries = new List<ConfigEntryBase>();
 
@@ -179,7 +179,7 @@ public sealed class Plugin : BasePlugin
 
         if (kind.UpgradesTo > 0 && DefenseRows.ByFurniture(kind.UpgradesTo) is { } next)
         {
-            var nextZh = next.Texts.First(text => text.Key == next.TextKey("Name")).Zh;
+            var nextZh = next.Title.Zh;
 
             upgradeMaterials = Bind("UpgradeMaterials", d.UpgradeMaterials,
                 $"What it takes to upgrade a placed {name} into a {next.Name}, written as item id:count pairs separated by commas. {ItemNames.English(d.UpgradeMaterials)} Up to {MaterialList.MostKinds} different items and up to {MaterialList.MostOfOne} of each. The game takes no Repair Parts for an upgrade. A list the game cannot use (an unknown item, or Repair Parts) falls back to the default, and LogOutput.log says why.",

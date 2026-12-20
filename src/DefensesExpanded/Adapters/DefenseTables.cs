@@ -27,7 +27,7 @@ internal sealed class DefenseTables
     private const float RetrySeconds = 30f;
 
     // The six row tables, the game settings, the two languages and the defense skill levels.
-    private const int Watched = 10;
+    private const int Watched = 11;
 
     private readonly Action<string> _log;
     private readonly IntPtr[] _seen = new IntPtr[Watched];
@@ -59,16 +59,15 @@ internal sealed class DefenseTables
         _nextCheckAt = now + CheckSeconds;
 
         var config = GameSingleton.Existing<ConfigManager>();
-        var english = config?.customCache?.EnglishLanguageMap;
-        var chinese = config?.customCache?.ChineseLanguageMap;
+        var text = GameText.Of(config);
 
-        if (config == null || english == null || chinese == null) return;
+        if (config == null || text == null) return;
 
         var tables = new Tables(config);
 
         if (!tables.HasRows) return;
 
-        tables.Pointers(_seen, english, chinese);
+        tables.Pointers(_seen, text);
 
         var settings = CurrentSettings.Current;
 
@@ -81,7 +80,7 @@ internal sealed class DefenseTables
 
         try
         {
-            written = Write(config, tables, english, chinese, settings);
+            written = Write(config, tables, text, settings);
         }
         catch (Exception ex)
         {
@@ -100,7 +99,7 @@ internal sealed class DefenseTables
         if (isChange && written.Count > 0 && !ReferenceEquals(previous!.Defenses, settings.Defenses)) Step("defenses already placed", () => RefreshPlaced(config, written, previous.Defenses, settings.Defenses));
     }
 
-    private List<DefenseKind> Write(ConfigManager config, Tables tables, Il2CppDictionary.Dictionary<string, string> english, Il2CppDictionary.Dictionary<string, string> chinese, SettingsNow settings)
+    private List<DefenseKind> Write(ConfigManager config, Tables tables, GameText text, SettingsNow settings)
     {
         var views = new Dictionary<Table, ITableView>
         {
@@ -150,7 +149,7 @@ internal sealed class DefenseTables
                 continue;
             }
 
-            SetTexts(plan.Texts, english, chinese);
+            WriteLines(text, plan.Lines);
 
             var refused = new List<string>();
 
@@ -466,13 +465,10 @@ internal sealed class DefenseTables
         return null;
     }
 
-    private static void SetTexts(IEnumerable<Text> texts, Il2CppDictionary.Dictionary<string, string> english, Il2CppDictionary.Dictionary<string, string> chinese)
+    /// <summary>Writes each line into the English, Chinese and pack tables, and the one the game shows.</summary>
+    private static void WriteLines(GameText text, IEnumerable<Text> lines)
     {
-        foreach (var text in texts)
-        {
-            english[text.Key] = text.En;
-            chinese[text.Key] = text.Zh;
-        }
+        foreach (var line in lines) text.Write(line.Key, line.Line);
     }
 
     private static string MaterialText(IEnumerable<int> materials) => string.Join(", ", materials.GroupBy(id => id).Select(group => $"{group.Key}:{group.Count()}"));
@@ -527,8 +523,10 @@ internal sealed class DefenseTables
         /// <summary>Whether every table the defenses need is loaded.</summary>
         public bool HasRows => IsLoaded(Items) && IsLoaded(Furniture) && IsLoaded(Recipes) && IsLoaded(Actions) && IsLoaded(Effects) && IsLoaded(Towers) && Globals != null && Globals.Count > 0;
 
-        public void Pointers(IntPtr[] into, Il2CppObjectBase english, Il2CppObjectBase chinese)
+        public void Pointers(IntPtr[] into, GameText text)
         {
+            var (english, chinese, pack) = text.Pointers;
+
             into[0] = Pointer(Items);
             into[1] = Pointer(Furniture);
             into[2] = Pointer(Recipes);
@@ -536,9 +534,10 @@ internal sealed class DefenseTables
             into[4] = Pointer(Effects);
             into[5] = Pointer(Towers);
             into[6] = Pointer(Globals);
-            into[7] = english.Pointer;
-            into[8] = chinese.Pointer;
+            into[7] = english;
+            into[8] = chinese;
             into[9] = Pointer(DefenseLevels);
+            into[10] = pack;
         }
 
         private static bool IsLoaded<T>(Il2CppDictionary.Dictionary<int, T>? table) => table != null && table.Count > 0;

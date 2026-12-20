@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Globalization;
 using System.Linq;
+using ExiledToolkit.Kit;
 
 namespace DefensesExpanded.Core;
 
@@ -21,7 +22,18 @@ public sealed record RowField(string Name, object Value);
 /// <summary>A row to add: a copy of the stock row <paramref name="CopyFrom"/> under <paramref name="Id"/>, with these fields changed.</summary>
 public sealed record RowPlan(Table Table, int Id, int CopyFrom, IReadOnlyList<RowField> Fields);
 
-public sealed record Text(string Key, string En, string Zh);
+/// <summary>A text key the rows point at, and the line it holds.</summary>
+public sealed record Text(string Key, FilledPhrase Line)
+{
+    public Text(string key, Phrase phrase)
+        : this(key, phrase.With())
+    {
+    }
+
+    public string En => Line.En;
+
+    public string Zh => Line.Zh;
+}
 
 /// <summary>
 /// One entry of a game setting that lists defenses (Config_GlobalSetting's Params3, entries split by ';' and fields by
@@ -29,7 +41,7 @@ public sealed record Text(string Key, string En, string Zh);
 /// </summary>
 public sealed record GlobalEntry(string Global, string Entry);
 
-public sealed record DefensePlan(IReadOnlyList<RowPlan> Rows, IReadOnlyList<Text> Texts, IReadOnlyList<GlobalEntry> Globals);
+public sealed record DefensePlan(IReadOnlyList<RowPlan> Rows, IReadOnlyList<Text> Lines, IReadOnlyList<GlobalEntry> Globals);
 
 /// <summary>What the game's tables hold at one id, as far as writing our rows is concerned.</summary>
 public enum Slot
@@ -97,7 +109,7 @@ public static class DefenseRows
 
     public static readonly DefenseKind Barrier = new()
     {
-        Name = "Concrete Barrier",
+        Title = Texts.Names.Barrier,
         Section = "ConcreteBarrier",
         Key = "Barrier",
         // Far above the game's ids (1.1.20151: item 70152, furniture 90291, recipe 1703), and clear of Wind Power's
@@ -113,14 +125,12 @@ public static class DefenseRows
         UpgradesTo = 930011,
         // Two and a half times the sandbags' 600, and its repairs go further for it.
         Defaults = new DefenseSettings { Health = 1500, Materials = "20004:4, 20361:1", RepairPerPart = 300, RepairCostRatio = 0.5f, SiegePoints = 2, UnlockLevel = 2, UpgradeMaterials = "20004:2, 20361:2" },
-        Texts = Describe("Barrier", "Concrete Barrier", "混凝土路障",
-            "A heavy barrier of cast concrete. It blocks zombies far longer than sandbags.",
-            "浇筑混凝土制成的厚重路障，比沙包更能长久挡住丧尸。"),
+        Description = Texts.Descriptions.Barrier,
     };
 
     public static readonly DefenseKind Wire = new()
     {
-        Name = "Heavy Coiled Wire",
+        Title = Texts.Names.Wire,
         Section = "BarbedWire",
         Key = "Wire",
         Ids = new RowIds(Item: 930002, Furniture: 930002, Recipe: 9302, Action: 100930002, Effect: 100930002),
@@ -140,14 +150,13 @@ public static class DefenseRows
             Health = 250, Materials = "20004:3, 20104:2", RepairPerPart = 50, RepairCostRatio = 0.65f, SiegePoints = 3, UnlockLevel = 2,
             Damage = 1, AttackInterval = 2f, AttackRange = 1.2f, MaxTargets = 6, SlowPercent = 40, SlowSeconds = 4f, UpgradeMaterials = "20104:2, 20004:1",
         },
-        Texts = DescribeWire("Wire", "Heavy Coiled Wire", "重型蛇腹刺网",
-            "A heavy coil of barbed wire that fits in one defensive position. Zombies can push through it, but it cuts them and slows them down as they go. It takes far more damage than Wire Mesh before it breaks.",
-            "一卷粗重的带刺铁丝，只占一个防御位。丧尸能挤过去，但会一路被割伤、被拖慢。比铁丝网耐打得多。"),
+        Description = Texts.Descriptions.Wire,
+        PackageDescription = Texts.CoilPackageDescription,
     };
 
     public static readonly DefenseKind Spikes = new()
     {
-        Name = "Spike Plate",
+        Title = Texts.Names.Spikes,
         Section = "SpikePlate",
         Key = "Spikes",
         Ids = new RowIds(Item: 930003, Furniture: 930003, Recipe: 9303, Action: 100930003, Effect: 100930003),
@@ -165,14 +174,12 @@ public static class DefenseRows
             Health = 300, Materials = "20004:2, 20361:1", RepairPerPart = 60, RepairCostRatio = 0.65f, SiegePoints = 3, UnlockLevel = 2,
             Damage = 3, AttackInterval = 2f, AttackRange = 0.8f, MaxTargets = 6, UpgradeMaterials = "20004:2, 20361:1",
         },
-        Texts = Describe("Spikes", "Spike Plate", "钉板",
-            "A plank studded with spikes, laid flat on the ground. Zombies walk over it and are stabbed with every step.",
-            "钉满尖刺的木板，平铺在地上。丧尸可以走过去，但每一步都会被扎伤。"),
+        Description = Texts.Descriptions.Spikes,
     };
 
     public static readonly DefenseKind Turret = new()
     {
-        Name = "Nail Gun Turret",
+        Title = Texts.Names.Turret,
         Section = "NailGunTurret",
         Key = "Turret",
         Ids = new RowIds(Item: 930004, Furniture: 930004, Recipe: 9304, Action: 100930004, Effect: 100930004),
@@ -194,14 +201,12 @@ public static class DefenseRows
             UpgradeMaterials = "20361:1, 20362:2, 20210:1",
         },
         // Unlike the game's Auto Nail Gun (2 x 2 slots, loaded with nails), it takes one slot and needs only power.
-        Texts = Describe("Turret", "Nail Gun Turret", "射钉炮塔",
-            "A nail gun on a turning mount. It fits in one defensive position and runs on power, with no nails to load. It fires at zombies from a distance, one at a time.",
-            "装在转台上的射钉枪，只占一个防御位，靠电力运转，不用装钉子。会从远处一个接一个地射击丧尸。"),
+        Description = Texts.Descriptions.Turret,
     };
 
     public static readonly DefenseKind Tesla = new()
     {
-        Name = "Tesla Coil",
+        Title = Texts.Names.Tesla,
         Section = "TeslaCoil",
         Key = "Tesla",
         Ids = new RowIds(Item: 930005, Furniture: 930005, Recipe: 9305, Action: 100930005, Effect: 100930005),
@@ -223,9 +228,7 @@ public static class DefenseRows
             Damage = 18, AttackInterval = 3f, AttackRange = 3f, MaxTargets = 8, SlowPercent = 20, SlowSeconds = 2f, PowerCost = 6, PowerPerHit = 2f,
             UpgradeMaterials = "20104:2, 20210:1, 20360:1",
         },
-        Texts = Describe("Tesla", "Tesla Coil", "特斯拉线圈",
-            "A powered coil that throws arcs of electricity into the zombies around it, shocking several at once and slowing them down.",
-            "通电的线圈，向周围的丧尸放出电弧，一次电击好几只并减慢它们。"),
+        Description = Texts.Descriptions.Tesla,
     };
 
     // Level II and III look like Level I: they are built on its model. Each copies the game's defense of the same level
@@ -233,7 +236,7 @@ public static class DefenseRows
 
     public static readonly DefenseKind Barrier2 = Barrier with
     {
-        Name = "Concrete Barrier II",
+        Title = Texts.Names.Barrier2,
         Section = "ConcreteBarrier2",
         Key = "Barrier2",
         Ids = new RowIds(Item: 930011, Furniture: 930011, Recipe: 9311, Action: 100930011, Effect: 100930011),
@@ -242,14 +245,12 @@ public static class DefenseRows
         Level = 2,
         UpgradesTo = 930021,
         Defaults = new DefenseSettings { Health = 2500, Materials = "20004:6, 20361:3", RepairPerPart = 500, RepairCostRatio = 0.5f, SiegePoints = 4, UnlockLevel = 4, UpgradeMaterials = "20360:2, 20362:1, 20385:1" },
-        Texts = Describe("Barrier2", "Concrete Barrier II", "混凝土路障·二级",
-            "A Concrete Barrier with iron rods cast inside. It takes more damage before it breaks.",
-            "内部浇入铁棍的混凝土路障，被打坏前能承受更多伤害。"),
+        Description = Texts.Descriptions.Barrier2,
     };
 
     public static readonly DefenseKind Barrier3 = Barrier with
     {
-        Name = "Concrete Barrier III",
+        Title = Texts.Names.Barrier3,
         Section = "ConcreteBarrier3",
         Key = "Barrier3",
         Ids = new RowIds(Item: 930021, Furniture: 930021, Recipe: 9321, Action: 100930021, Effect: 100930021),
@@ -258,14 +259,12 @@ public static class DefenseRows
         Level = 3,
         UpgradesTo = 0,
         Defaults = new DefenseSettings { Health = 3750, Materials = "20004:6, 20361:3, 20360:2, 20362:1, 20385:1", RepairPerPart = 750, RepairCostRatio = 0.5f, SiegePoints = 8, UnlockLevel = 6 },
-        Texts = Describe("Barrier3", "Concrete Barrier III", "混凝土路障·三级",
-            "A Concrete Barrier faced with sheet metal. It takes the most damage of any barrier before it breaks.",
-            "外面包着铁皮的混凝土路障，是最耐打的路障。"),
+        Description = Texts.Descriptions.Barrier3,
     };
 
     public static readonly DefenseKind Wire2 = Wire with
     {
-        Name = "Heavy Coiled Wire II",
+        Title = Texts.Names.Wire2,
         Section = "BarbedWire2",
         Key = "Wire2",
         Ids = new RowIds(Item: 930012, Furniture: 930012, Recipe: 9312, Action: 100930012, Effect: 100930012),
@@ -278,14 +277,13 @@ public static class DefenseRows
             Health = 400, Materials = "20004:4, 20104:4", RepairPerPart = 80, RepairCostRatio = 0.65f, SiegePoints = 6, UnlockLevel = 4,
             Damage = 2, AttackInterval = 2f, AttackRange = 1.2f, MaxTargets = 8, SlowPercent = 45, SlowSeconds = 4f, UpgradeMaterials = "20104:2, 20360:1, 20387:1",
         },
-        Texts = DescribeWire("Wire2", "Heavy Coiled Wire II", "重型蛇腹刺网·二级",
-            "Thicker coils of barbed wire. They cut harder and catch more zombies at once.",
-            "更粗的带刺铁丝，割得更狠，一次能缠住更多丧尸。"),
+        Description = Texts.Descriptions.Wire2,
+        PackageDescription = Texts.CoilPackageDescription,
     };
 
     public static readonly DefenseKind Wire3 = Wire with
     {
-        Name = "Heavy Coiled Wire III",
+        Title = Texts.Names.Wire3,
         Section = "BarbedWire3",
         Key = "Wire3",
         Ids = new RowIds(Item: 930022, Furniture: 930022, Recipe: 9322, Action: 100930022, Effect: 100930022),
@@ -298,14 +296,13 @@ public static class DefenseRows
             Health = 600, Materials = "20004:4, 20104:6, 20360:1, 20387:1", RepairPerPart = 120, RepairCostRatio = 0.65f, SiegePoints = 12, UnlockLevel = 6,
             Damage = 3, AttackInterval = 2f, AttackRange = 1.2f, MaxTargets = 10, SlowPercent = 50, SlowSeconds = 4f,
         },
-        Texts = DescribeWire("Wire3", "Heavy Coiled Wire III", "重型蛇腹刺网·三级",
-            "Coils of razor wire. They cut the hardest and slow zombies the most.",
-            "刀片刺网绕成的铁丝卷，割得最狠，减速也最强。"),
+        Description = Texts.Descriptions.Wire3,
+        PackageDescription = Texts.CoilPackageDescription,
     };
 
     public static readonly DefenseKind Spikes2 = Spikes with
     {
-        Name = "Spike Plate II",
+        Title = Texts.Names.Spikes2,
         Section = "SpikePlate2",
         Key = "Spikes2",
         Ids = new RowIds(Item: 930013, Furniture: 930013, Recipe: 9313, Action: 100930013, Effect: 100930013),
@@ -318,14 +315,12 @@ public static class DefenseRows
             Health = 450, Materials = "20004:4, 20361:2", RepairPerPart = 90, RepairCostRatio = 0.65f, SiegePoints = 6, UnlockLevel = 4,
             Damage = 5, AttackInterval = 2f, AttackRange = 0.8f, MaxTargets = 6, UpgradeMaterials = "20360:2, 20385:1",
         },
-        Texts = Describe("Spikes2", "Spike Plate II", "钉板·二级",
-            "A Spike Plate with longer spikes. It stabs harder with every step.",
-            "尖刺更长的钉板，每一步都扎得更狠。"),
+        Description = Texts.Descriptions.Spikes2,
     };
 
     public static readonly DefenseKind Spikes3 = Spikes with
     {
-        Name = "Spike Plate III",
+        Title = Texts.Names.Spikes3,
         Section = "SpikePlate3",
         Key = "Spikes3",
         Ids = new RowIds(Item: 930023, Furniture: 930023, Recipe: 9323, Action: 100930023, Effect: 100930023),
@@ -338,14 +333,12 @@ public static class DefenseRows
             Health = 650, Materials = "20004:4, 20361:2, 20360:2, 20385:1", RepairPerPart = 130, RepairCostRatio = 0.65f, SiegePoints = 12, UnlockLevel = 6,
             Damage = 7, AttackInterval = 2f, AttackRange = 0.8f, MaxTargets = 6,
         },
-        Texts = Describe("Spikes3", "Spike Plate III", "钉板·三级",
-            "A Spike Plate with barbed steel spikes. It does the most damage of any plate.",
-            "带刺钢做成尖刺的钉板，伤害最高。"),
+        Description = Texts.Descriptions.Spikes3,
     };
 
     public static readonly DefenseKind Turret2 = Turret with
     {
-        Name = "Nail Gun Turret II",
+        Title = Texts.Names.Turret2,
         Section = "NailGunTurret2",
         Key = "Turret2",
         Ids = new RowIds(Item: 930014, Furniture: 930014, Recipe: 9314, Action: 100930014, Effect: 100930014),
@@ -359,14 +352,12 @@ public static class DefenseRows
             Damage = 12, AttackInterval = 1.5f, AttackRange = 4.5f, MaxTargets = 1, PowerCost = 4, PowerPerHit = 1f, ShutsDownBelow = 0.5f,
             UpgradeMaterials = "20360:2, 20382:1",
         },
-        Texts = Describe("Turret2", "Nail Gun Turret II", "射钉炮塔·二级",
-            "A Nail Gun Turret with a stronger motor. It hits harder and reaches farther.",
-            "换了更强电机的射钉炮塔，打得更狠，射得更远。"),
+        Description = Texts.Descriptions.Turret2,
     };
 
     public static readonly DefenseKind Turret3 = Turret with
     {
-        Name = "Nail Gun Turret III",
+        Title = Texts.Names.Turret3,
         Section = "NailGunTurret3",
         Key = "Turret3",
         Ids = new RowIds(Item: 930024, Furniture: 930024, Recipe: 9324, Action: 100930024, Effect: 100930024),
@@ -379,14 +370,12 @@ public static class DefenseRows
             Health = 500, Materials = "20210:2, 20361:2, 20004:3, 20362:2, 20360:2, 20382:1", RepairPerPart = 80, RepairCostRatio = 0.8f, SiegePoints = 25, UnlockLevel = 7,
             Damage = 17, AttackInterval = 1.5f, AttackRange = 5f, MaxTargets = 1, PowerCost = 4, PowerPerHit = 1f, ShutsDownBelow = 0.5f,
         },
-        Texts = Describe("Turret3", "Nail Gun Turret III", "射钉炮塔·三级",
-            "A Nail Gun Turret with a bolt assembly. It hits the hardest and reaches the farthest.",
-            "装了枪机组件的射钉炮塔，伤害最高，射程最远。"),
+        Description = Texts.Descriptions.Turret3,
     };
 
     public static readonly DefenseKind Tesla2 = Tesla with
     {
-        Name = "Tesla Coil II",
+        Title = Texts.Names.Tesla2,
         Section = "TeslaCoil2",
         Key = "Tesla2",
         Ids = new RowIds(Item: 930015, Furniture: 930015, Recipe: 9315, Action: 100930015, Effect: 100930015),
@@ -400,14 +389,12 @@ public static class DefenseRows
             Damage = 27, AttackInterval = 3f, AttackRange = 3.5f, MaxTargets = 8, SlowPercent = 25, SlowSeconds = 2f, PowerCost = 6, PowerPerHit = 2f,
             UpgradeMaterials = "20210:1, 20380:1",
         },
-        Texts = Describe("Tesla2", "Tesla Coil II", "特斯拉线圈·二级",
-            "A bigger Tesla Coil. Its arcs hit harder and reach farther.",
-            "更大的特斯拉线圈，电弧更强、更远。"),
+        Description = Texts.Descriptions.Tesla2,
     };
 
     public static readonly DefenseKind Tesla3 = Tesla with
     {
-        Name = "Tesla Coil III",
+        Title = Texts.Names.Tesla3,
         Section = "TeslaCoil3",
         Key = "Tesla3",
         Ids = new RowIds(Item: 930025, Furniture: 930025, Recipe: 9325, Action: 100930025, Effect: 100930025),
@@ -420,9 +407,7 @@ public static class DefenseRows
             Health = 500, Materials = "20210:4, 20104:5, 20004:2, 20360:1, 20380:1", RepairPerPart = 80, RepairCostRatio = 0.65f, SiegePoints = 25, UnlockLevel = 8,
             Damage = 36, AttackInterval = 3f, AttackRange = 4f, MaxTargets = 8, SlowPercent = 30, SlowSeconds = 2f, PowerCost = 6, PowerPerHit = 2f,
         },
-        Texts = Describe("Tesla3", "Tesla Coil III", "特斯拉线圈·三级",
-            "A Tesla Coil with a high-voltage transformer. Its arcs hit the hardest and reach the farthest.",
-            "装了高压变压器的特斯拉线圈，电弧最强，打得最远。"),
+        Description = Texts.Descriptions.Tesla3,
     };
 
     /// <summary>The five defenses at Level I: the ones with their own model and icon, and the ones a pre-1.2 save can craft.</summary>
@@ -470,7 +455,9 @@ public static class DefenseRows
         var unpacking = kind.TextKey("Unpacking");
         var isElectrical = settings.PowerCost > 0;
 
-        string Zh(string key) => kind.Texts.First(text => text.Key == key).Zh;
+        var lines = kind.Lines;
+
+        string Zh(string key) => lines.First(line => line.Key == key).Zh;
 
         var rows = new[]
         {
@@ -548,7 +535,7 @@ public static class DefenseRows
             }),
         };
 
-        return new DefensePlan(rows, kind.Texts, GlobalsOf(kind, settings));
+        return new DefensePlan(rows, lines, GlobalsOf(kind, settings));
     }
 
     /// <summary>The defense's entries in the game settings that list defenses by id.</summary>
@@ -595,19 +582,4 @@ public static class DefenseRows
 
     /// <summary>A number the way the game's settings write one: invariant, no trailing zeros.</summary>
     public static string Number(float value) => value.ToString("0.###", CultureInfo.InvariantCulture);
-
-    private static Text[] Describe(string key, string en, string zh, string desEn, string desZh) => new[]
-    {
-        new Text($"DefensesExpanded_{key}_Package", $"{en} Package", $"{zh}包裹"),
-        new Text($"DefensesExpanded_{key}_PackageDes", $"A {en} that can be installed at defensive positions.", $"拆封后可安装到防御位的{zh}"),
-        new Text($"DefensesExpanded_{key}_Name", en, zh),
-        new Text($"DefensesExpanded_{key}_Des", desEn, desZh),
-        new Text($"DefensesExpanded_{key}_Unpack", $"Unwrap {en} Package", $"拆封 {zh}包裹"),
-        new Text($"DefensesExpanded_{key}_Unpacking", $"Unwrapping {en} Package...", $"拆封 {zh}包裹中…"),
-    };
-
-    // The wire is a coil, so its package line reads "Heavy Coiled Wire that...", the way the game words its Wire Mesh.
-    private static Text[] DescribeWire(string key, string en, string zh, string desEn, string desZh) => Describe(key, en, zh, desEn, desZh)
-        .Select(text => text.Key.EndsWith("_PackageDes") ? text with { En = $"{en} that can be installed at defensive positions." } : text)
-        .ToArray();
 }

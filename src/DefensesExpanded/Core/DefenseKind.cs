@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using ExiledToolkit.Kit;
 
 namespace DefensesExpanded.Core;
 
@@ -52,8 +53,16 @@ public sealed record DefenseSettings
 /// </summary>
 public sealed record DefenseKind
 {
-    /// <summary>The English name the player sees, for the log and the settings descriptions.</summary>
-    public string Name { get; init; } = "";
+    /// <summary>The name the player sees.</summary>
+    public Phrase Title { get; init; }
+
+    /// <summary>The English name, for the log and the settings descriptions.</summary>
+    public string Name => Title.En;
+
+    public Phrase Description { get; init; }
+
+    /// <summary>The line on its package, with {0} for its name.</summary>
+    public Phrase PackageDescription { get; init; } = Texts.PackageDescription;
 
     /// <summary>
     /// The section its settings are saved under. It never changes, even when the name does, so a player keeps the
@@ -111,8 +120,24 @@ public sealed record DefenseKind
 
     public DefenseSettings Defaults { get; init; } = new();
 
-    /// <summary>The names and descriptions its rows point at.</summary>
-    public IReadOnlyList<Text> Texts { get; init; } = Array.Empty<Text>();
+    /// <summary>The names and descriptions its rows point at, each with its line.</summary>
+    public IReadOnlyList<Text> Lines
+    {
+        get
+        {
+            var package = Texts.Package.With(Title);
+
+            return new[]
+            {
+                new Text(TextKey("Package"), package),
+                new Text(TextKey("PackageDes"), PackageDescription.With(Title)),
+                new Text(TextKey("Name"), Title),
+                new Text(TextKey("Des"), Description),
+                new Text(TextKey("Unpack"), Texts.Unpack.With(package)),
+                new Text(TextKey("Unpacking"), Texts.Unpacking.With(package)),
+            };
+        }
+    }
 
     /// <summary>Where the web UI finds the icon, written the way the game writes its own (from a page two folders below WebUI).</summary>
     public string WebIcon => "../../" + DefenseRows.WebIconFolder + "/" + IconFile;

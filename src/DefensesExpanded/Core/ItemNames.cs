@@ -1,40 +1,41 @@
 using System.Collections.Generic;
 using System.Linq;
+using ExiledToolkit.Kit;
 
 namespace DefensesExpanded.Core;
 
 /// <summary>The names of the items the default recipes use, so a setting's description can say what its ids are.</summary>
 public static class ItemNames
 {
-    private static readonly IReadOnlyDictionary<int, (string En, string Zh)> Names = new Dictionary<int, (string, string)>
+    private static readonly IReadOnlyDictionary<int, Phrase> Names = new Dictionary<int, Phrase>
     {
-        [20004] = ("Scrap Metal", "铁皮"),
-        [20104] = ("Wire", "铁丝"),
-        [20210] = ("Electronic Components", "电器元件"),
-        [20360] = ("Fine Sheet Metal", "精致铁皮"),
-        [20361] = ("Iron Rod", "铁棍"),
-        [20362] = ("Iron Parts", "铁制零件"),
-        [20380] = ("High-Voltage Transformer", "高压变压器"),
-        [20382] = ("Bolt Assembly", "枪机组件"),
-        [20385] = ("Barbed Steel Strap", "带刺钢带"),
-        [20387] = ("Razor Wire", "刀片刺网"),
+        [20004] = Texts.Materials.ScrapMetal,
+        [20104] = Texts.Materials.Wire,
+        [20210] = Texts.Materials.ElectronicComponents,
+        [20360] = Texts.Materials.FineSheetMetal,
+        [20361] = Texts.Materials.IronRod,
+        [20362] = Texts.Materials.IronParts,
+        [20380] = Texts.Materials.HighVoltageTransformer,
+        [20382] = Texts.Materials.BoltAssembly,
+        [20385] = Texts.Materials.BarbedSteelStrap,
+        [20387] = Texts.Materials.RazorWire,
     };
 
     /// <summary>"20004 is Scrap Metal and 20361 Iron Rod." for the items in a list, or "" when it names none we know.</summary>
     public static string English(string materials)
     {
         // Only the first says "is": "20004 is Scrap Metal, 20104 Wire and 20210 Electronic Components."
-        var named = Known(materials).Select((id, i) => i == 0 ? $"{id} is {Names[id].En}" : $"{id} {Names[id].En}").ToList();
+        var named = Known(materials).Select((id, i) => i == 0 ? string.Format(Texts.ItemIs.En, id, Names[id].En) : $"{id} {Names[id].En}").ToList();
 
         if (named.Count == 0) return "";
 
         return (named.Count == 1 ? named[0] : string.Join(", ", named.Take(named.Count - 1)) + " and " + named[^1]) + ".";
     }
 
-    /// <summary>"20004 是铁皮，20361 是铁棍。" for the items in a list, or "" when it names none we know.</summary>
+    /// <summary>The same in Chinese, where each item gets its own "is". "" when it names none we know.</summary>
     public static string Chinese(string materials)
     {
-        var named = Known(materials).Select(id => $"{id} 是{Names[id].Zh}").ToList();
+        var named = Known(materials).Select(id => string.Format(Texts.ItemIs.Zh, id, Names[id].Zh)).ToList();
 
         return named.Count == 0 ? "" : string.Join("，", named) + "。";
     }
