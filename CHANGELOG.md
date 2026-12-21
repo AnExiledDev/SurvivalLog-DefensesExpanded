@@ -2,7 +2,7 @@
 
 ## 0.2.10
 
-- Needs Exiled's Toolkit 0.33.0 or newer.
+- Made for Survival Log 1.2.24510. Needs Exiled's Toolkit 0.33.0 or newer.
 - If you play with a community translation pack, the defenses and their packages now show their names and descriptions. Before, you could see text keys in their place.
 
 ## 0.2.9
