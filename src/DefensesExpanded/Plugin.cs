@@ -16,7 +16,7 @@ namespace DefensesExpanded;
 public sealed class Plugin : BasePlugin
 {
     internal const string Guid = "com.dev.survivallog.defensesexpanded";
-    private const string Version = "0.2.10";
+    private const string Version = "0.2.11";
 
     public override void Load()
     {

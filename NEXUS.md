@@ -18,7 +18,7 @@ Defenses Expanded adds five new defenses to build against the siege in Survival 
 [*][b]Crafting[/b]: the recipes show up at the workbench once you have any of the game's defense recipes, and they unlock with your Defense skill: the Concrete Barrier, Heavy Coiled Wire and Spike Plate at level 2, the Nail Gun Turret at level 3 and the Tesla Coil at level 5. Level I takes Scrap Metal, Wire, Iron Rod and Electronic Components.[/*]
 [*][b]Settings[/b]: health, damage, timing, range, targets, slowing, power, repairs, siege size, unlock level, materials and upgrade costs are all settings on the Mod Manager's Mods screen, for every level. A change applies right away, to the defenses you've already placed too. One setting turns upgrades off.[/*]
 [*][b]Safe to remove[/b]: each defense is saved as the game defense it is based on, so a save still loads without the mod. See Uninstall below for the one step to take first.[/*]
-[*][b]English and Chinese[/b]: every name and description comes in both.[/*]
+[*][b]Six languages[/b]: English, Chinese, Korean, Japanese, Russian and French. Korean, Japanese, Russian and French are machine translations and need Exiled's Toolkit 0.47.0 or later. The defenses' names and descriptions follow the game's language pack. The game has no French pack, so French covers only the mod's settings, once you pick it in Exiled's Toolkit's Language setting.[/*]
 [/list]
 
 [size=5]Recipes[/size]
@@ -49,7 +49,7 @@ The new defenses can't be dyed. Each one uses the sounds of the game defense it 
 
 [size=5]Requirements[/size]
 [list]
-[*]Survival Log 1.2.24510. A game update can break it until the mod is updated.[/*]
+[*]Survival Log 1.2.24806. A game update can break it until the mod is updated.[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/12]BepInEx for Survival Log[/url]. Install it first.[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url] 0.33.0 or newer. Defenses Expanded does not load without it. It lets settings changed on the Mod Manager's Mods screen take effect without restarting the game.[/*]
 [*]Optional: [url=https://www.nexusmods.com/survivallog/mods/73]Mod Manager[/url]. With it, you can change every setting in game on its Mods screen and see what each one does, without opening the config file. Each defense's materials show as item cards with the item's picture and name: pick an item from a list and set how many, with no item ids to look up.[/*]
@@ -94,7 +94,7 @@ Open source under MIT: [url=https://github.com/AnExiledDev/SurvivalLog-DefensesE
 [*][b]制作[/b]：学会任意一个游戏里的防御设施配方后，配方就会出现在工作台上，并随防御技能等级解锁：混凝土路障、重型蛇腹刺网和钉板 2 级，射钉炮塔 3 级，特斯拉线圈 5 级。一级的材料是铁皮、铁丝、铁棍和电器元件。[/*]
 [*][b]设置[/b]：每个等级的耐久、伤害、间隔、范围、目标数、减速、耗电、维修、围攻规模、解锁等级、材料和升级材料都可以在 Mod Manager 的「模组」界面里设置。改动立即生效，已经摆好的防御设施也一样。有一项设置可以关闭升级。[/*]
 [*][b]可以放心移除[/b]：每种防御设施都按它所依据的游戏防御设施保存，所以移除本模组后存档仍能读取。移除前要先做一步，见下方「卸载」。[/*]
-[*][b]中英双语[/b]：所有名称和说明都有中文和英文。[/*]
+[*][b]六种语言[/b]：英文、中文、韩文、日文、俄文和法文。韩文、日文、俄文和法文是机器翻译，需要 Exiled's Toolkit 0.47.0 或更高版本。防御设施的名称和说明跟随游戏的翻译包。游戏没有法语翻译包，所以在 Exiled's Toolkit 的「Language」设置中选择法语后，只有本模组的设置会显示法语。[/*]
 [/list]
 
 [size=5]配方[/size]
@@ -124,7 +124,7 @@ Open source under MIT: [url=https://github.com/AnExiledDev/SurvivalLog-DefensesE
 
 [size=5]前置需求[/size]
 [list]
-[*]Survival Log 1.2.24510。游戏更新后，在模组更新前可能无法使用。[/*]
+[*]Survival Log 1.2.24806。游戏更新后，在模组更新前可能无法使用。[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/12]BepInEx for Survival Log[/url]，请先安装。[/*]
 [*][url=https://www.nexusmods.com/survivallog/mods/61]Exiled's Toolkit[/url] 0.33.0 或更新版本。没有它本模组不会加载。它让在 Mod Manager 的「模组」界面改动的设置无需重启游戏即可生效。[/*]
 [*]可选：[url=https://www.nexusmods.com/survivallog/mods/73]Mod Manager[/url]。装了它，可以在游戏里它的「模组」界面修改每项设置，并看到每项的说明，不用打开配置文件。每种防御设施的材料显示为物品卡片，带物品图片和名称：从列表里挑物品、设好数量即可，不用查物品编号。[/*]

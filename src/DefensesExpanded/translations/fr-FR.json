@@ -1,0 +1,1149 @@
+{
+  "format": 1,
+  "language": "fr-FR",
+  "name": "Français",
+  "author": "Exiled",
+  "machine": true,
+  "entries": {
+    "DefensesExpanded.Texts.Package": {
+      "en": "{0} Package",
+      "zh": "{0}包裹",
+      "text": "Colis : {0}"
+    },
+    "DefensesExpanded.Texts.PackageDescription": {
+      "en": "A {0} that can be installed at defensive positions.",
+      "zh": "拆封后可安装到防御位的{0}",
+      "text": "{0} à installer sur une position de défense."
+    },
+    "DefensesExpanded.Texts.CoilPackageDescription": {
+      "en": "{0} that can be installed at defensive positions.",
+      "zh": "拆封后可安装到防御位的{0}",
+      "text": "{0} à installer sur une position de défense."
+    },
+    "DefensesExpanded.Texts.Unpack": {
+      "en": "Unwrap {0}",
+      "zh": "拆封 {0}",
+      "text": "Déballer : {0}"
+    },
+    "DefensesExpanded.Texts.Unpacking": {
+      "en": "Unwrapping {0}...",
+      "zh": "拆封 {0}中…",
+      "text": "Déballage : {0}..."
+    },
+    "DefensesExpanded.Texts.ItemIs": {
+      "en": "{0} is {1}",
+      "zh": "{0} 是{1}",
+      "text": "{0} : {1}"
+    },
+    "DefensesExpanded.Texts.Names.Barrier": {
+      "en": "Concrete Barrier",
+      "zh": "混凝土路障",
+      "text": "Barrière en béton"
+    },
+    "DefensesExpanded.Texts.Names.Wire": {
+      "en": "Heavy Coiled Wire",
+      "zh": "重型蛇腹刺网",
+      "text": "Gros rouleau de barbelés"
+    },
+    "DefensesExpanded.Texts.Names.Spikes": {
+      "en": "Spike Plate",
+      "zh": "钉板",
+      "text": "Planche à pointes"
+    },
+    "DefensesExpanded.Texts.Names.Turret": {
+      "en": "Nail Gun Turret",
+      "zh": "射钉炮塔",
+      "text": "Tourelle cloueuse"
+    },
+    "DefensesExpanded.Texts.Names.Tesla": {
+      "en": "Tesla Coil",
+      "zh": "特斯拉线圈",
+      "text": "Bobine Tesla"
+    },
+    "DefensesExpanded.Texts.Names.Barrier2": {
+      "en": "Concrete Barrier II",
+      "zh": "混凝土路障·二级",
+      "text": "Barrière en béton II"
+    },
+    "DefensesExpanded.Texts.Names.Barrier3": {
+      "en": "Concrete Barrier III",
+      "zh": "混凝土路障·三级",
+      "text": "Barrière en béton III"
+    },
+    "DefensesExpanded.Texts.Names.Wire2": {
+      "en": "Heavy Coiled Wire II",
+      "zh": "重型蛇腹刺网·二级",
+      "text": "Gros rouleau de barbelés II"
+    },
+    "DefensesExpanded.Texts.Names.Wire3": {
+      "en": "Heavy Coiled Wire III",
+      "zh": "重型蛇腹刺网·三级",
+      "text": "Gros rouleau de barbelés III"
+    },
+    "DefensesExpanded.Texts.Names.Spikes2": {
+      "en": "Spike Plate II",
+      "zh": "钉板·二级",
+      "text": "Planche à pointes II"
+    },
+    "DefensesExpanded.Texts.Names.Spikes3": {
+      "en": "Spike Plate III",
+      "zh": "钉板·三级",
+      "text": "Planche à pointes III"
+    },
+    "DefensesExpanded.Texts.Names.Turret2": {
+      "en": "Nail Gun Turret II",
+      "zh": "射钉炮塔·二级",
+      "text": "Tourelle cloueuse II"
+    },
+    "DefensesExpanded.Texts.Names.Turret3": {
+      "en": "Nail Gun Turret III",
+      "zh": "射钉炮塔·三级",
+      "text": "Tourelle cloueuse III"
+    },
+    "DefensesExpanded.Texts.Names.Tesla2": {
+      "en": "Tesla Coil II",
+      "zh": "特斯拉线圈·二级",
+      "text": "Bobine Tesla II"
+    },
+    "DefensesExpanded.Texts.Names.Tesla3": {
+      "en": "Tesla Coil III",
+      "zh": "特斯拉线圈·三级",
+      "text": "Bobine Tesla III"
+    },
+    "DefensesExpanded.Texts.Descriptions.Barrier": {
+      "en": "A heavy barrier of cast concrete. It blocks zombies far longer than sandbags.",
+      "zh": "浇筑混凝土制成的厚重路障，比沙包更能长久挡住丧尸。",
+      "text": "Une lourde barrière en béton coulé. Elle bloque les zombies bien plus longtemps que des sacs de sable."
+    },
+    "DefensesExpanded.Texts.Descriptions.Wire": {
+      "en": "A heavy coil of barbed wire that fits in one defensive position. Zombies can push through it, but it cuts them and slows them down as they go. It takes far more damage than Wire Mesh before it breaks.",
+      "zh": "一卷粗重的带刺铁丝，只占一个防御位。丧尸能挤过去，但会一路被割伤、被拖慢。比铁丝网耐打得多。",
+      "text": "Un gros rouleau de fil barbelé qui tient sur une seule position de défense. Les zombies peuvent le traverser, mais il les coupe et les ralentit au passage. Il encaisse bien plus de dégâts que le grillage avant de casser."
+    },
+    "DefensesExpanded.Texts.Descriptions.Spikes": {
+      "en": "A plank studded with spikes, laid flat on the ground. Zombies walk over it and are stabbed with every step.",
+      "zh": "钉满尖刺的木板，平铺在地上。丧尸可以走过去，但每一步都会被扎伤。",
+      "text": "Une planche hérissée de pointes, posée à plat sur le sol. Les zombies marchent dessus et se piquent à chaque pas."
+    },
+    "DefensesExpanded.Texts.Descriptions.Turret": {
+      "en": "A nail gun on a turning mount. It fits in one defensive position and runs on power, with no nails to load. It fires at zombies from a distance, one at a time.",
+      "zh": "装在转台上的射钉枪，只占一个防御位，靠电力运转，不用装钉子。会从远处一个接一个地射击丧尸。",
+      "text": "Une cloueuse sur un support pivotant. Elle tient sur une seule position de défense et marche à l'énergie, sans clous à charger. Elle tire de loin sur les zombies, un à la fois."
+    },
+    "DefensesExpanded.Texts.Descriptions.Tesla": {
+      "en": "A powered coil that throws arcs of electricity into the zombies around it, shocking several at once and slowing them down.",
+      "zh": "通电的线圈，向周围的丧尸放出电弧，一次电击好几只并减慢它们。",
+      "text": "Une bobine sous tension qui lance des arcs électriques sur les zombies autour d'elle. Elle en électrocute plusieurs à la fois et les ralentit."
+    },
+    "DefensesExpanded.Texts.Descriptions.Barrier2": {
+      "en": "A Concrete Barrier with iron rods cast inside. It takes more damage before it breaks.",
+      "zh": "内部浇入铁棍的混凝土路障，被打坏前能承受更多伤害。",
+      "text": "Une barrière en béton coulée avec des barres de fer. Elle encaisse plus de dégâts avant de casser."
+    },
+    "DefensesExpanded.Texts.Descriptions.Barrier3": {
+      "en": "A Concrete Barrier faced with sheet metal. It takes the most damage of any barrier before it breaks.",
+      "zh": "外面包着铁皮的混凝土路障，是最耐打的路障。",
+      "text": "Une barrière en béton recouverte de tôle. C'est la barrière qui encaisse le plus de dégâts avant de casser."
+    },
+    "DefensesExpanded.Texts.Descriptions.Wire2": {
+      "en": "Thicker coils of barbed wire. They cut harder and catch more zombies at once.",
+      "zh": "更粗的带刺铁丝，割得更狠，一次能缠住更多丧尸。",
+      "text": "Des rouleaux de fil barbelé plus épais. Ils coupent plus fort et accrochent plus de zombies à la fois."
+    },
+    "DefensesExpanded.Texts.Descriptions.Wire3": {
+      "en": "Coils of razor wire. They cut the hardest and slow zombies the most.",
+      "zh": "刀片刺网绕成的铁丝卷，割得最狠，减速也最强。",
+      "text": "Des rouleaux de fil rasoir. Ce sont eux qui coupent le plus fort et ralentissent le plus les zombies."
+    },
+    "DefensesExpanded.Texts.Descriptions.Spikes2": {
+      "en": "A Spike Plate with longer spikes. It stabs harder with every step.",
+      "zh": "尖刺更长的钉板，每一步都扎得更狠。",
+      "text": "Une planche avec des pointes plus longues. Elle pique plus fort à chaque pas."
+    },
+    "DefensesExpanded.Texts.Descriptions.Spikes3": {
+      "en": "A Spike Plate with barbed steel spikes. It does the most damage of any plate.",
+      "zh": "带刺钢做成尖刺的钉板，伤害最高。",
+      "text": "Une planche avec des pointes en acier barbelées. C'est la planche qui fait le plus de dégâts."
+    },
+    "DefensesExpanded.Texts.Descriptions.Turret2": {
+      "en": "A Nail Gun Turret with a stronger motor. It hits harder and reaches farther.",
+      "zh": "换了更强电机的射钉炮塔，打得更狠，射得更远。",
+      "text": "Une tourelle cloueuse avec un moteur plus puissant. Elle frappe plus fort et plus loin."
+    },
+    "DefensesExpanded.Texts.Descriptions.Turret3": {
+      "en": "A Nail Gun Turret with a bolt assembly. It hits the hardest and reaches the farthest.",
+      "zh": "装了枪机组件的射钉炮塔，伤害最高，射程最远。",
+      "text": "Une tourelle cloueuse avec une culasse mobile. C'est elle qui frappe le plus fort et le plus loin."
+    },
+    "DefensesExpanded.Texts.Descriptions.Tesla2": {
+      "en": "A bigger Tesla Coil. Its arcs hit harder and reach farther.",
+      "zh": "更大的特斯拉线圈，电弧更强、更远。",
+      "text": "Une bobine Tesla plus grande. Ses arcs frappent plus fort et plus loin."
+    },
+    "DefensesExpanded.Texts.Descriptions.Tesla3": {
+      "en": "A Tesla Coil with a high-voltage transformer. Its arcs hit the hardest and reach the farthest.",
+      "zh": "装了高压变压器的特斯拉线圈，电弧最强，打得最远。",
+      "text": "Une bobine Tesla avec un transformateur haute tension. Ses arcs sont les plus forts et portent le plus loin."
+    },
+    "DefensesExpanded.Texts.Materials.ScrapMetal": {
+      "en": "Scrap Metal",
+      "zh": "铁皮",
+      "text": "Ferraille"
+    },
+    "DefensesExpanded.Texts.Materials.Wire": {
+      "en": "Wire",
+      "zh": "铁丝",
+      "text": "Fil de fer"
+    },
+    "DefensesExpanded.Texts.Materials.ElectronicComponents": {
+      "en": "Electronic Components",
+      "zh": "电器元件",
+      "text": "Composants électroniques"
+    },
+    "DefensesExpanded.Texts.Materials.FineSheetMetal": {
+      "en": "Fine Sheet Metal",
+      "zh": "精致铁皮",
+      "text": "Tôle de qualité"
+    },
+    "DefensesExpanded.Texts.Materials.IronRod": {
+      "en": "Iron Rod",
+      "zh": "铁棍",
+      "text": "Barre de fer"
+    },
+    "DefensesExpanded.Texts.Materials.IronParts": {
+      "en": "Iron Parts",
+      "zh": "铁制零件",
+      "text": "Pièces en fer"
+    },
+    "DefensesExpanded.Texts.Materials.HighVoltageTransformer": {
+      "en": "High-Voltage Transformer",
+      "zh": "高压变压器",
+      "text": "Transformateur haute tension"
+    },
+    "DefensesExpanded.Texts.Materials.BoltAssembly": {
+      "en": "Bolt Assembly",
+      "zh": "枪机组件",
+      "text": "Culasse mobile"
+    },
+    "DefensesExpanded.Texts.Materials.BarbedSteelStrap": {
+      "en": "Barbed Steel Strap",
+      "zh": "带刺钢带",
+      "text": "Bande d'acier barbelée"
+    },
+    "DefensesExpanded.Texts.Materials.RazorWire": {
+      "en": "Razor Wire",
+      "zh": "刀片刺网",
+      "text": "Fil rasoir"
+    },
+    "DefensesExpanded.about.Name": {
+      "en": "Defenses Expanded",
+      "zh": "防御扩展",
+      "text": "Defenses Expanded"
+    },
+    "DefensesExpanded.about.Description": {
+      "en": "Adds five new defenses to build against the siege: Concrete Barrier, Heavy Coiled Wire, Spike Plate, Nail Gun Turret and Tesla Coil.",
+      "zh": "新增五种可以建造来抵御围攻的防御设施：混凝土路障、重型蛇腹刺网、钉板、射钉炮塔和特斯拉线圈。",
+      "text": "Ajoute cinq nouvelles défenses à construire contre le siège : barrière en béton, gros rouleau de barbelés, planche à pointes, tourelle cloueuse et bobine Tesla."
+    },
+    "DefensesExpanded.config.BarbedWire.Health": {
+      "en": "How much damage a Heavy Coiled Wire takes before it breaks. The game's Sandbags have 600 and its Spike Barrier 200.",
+      "zh": "重型蛇腹刺网被打坏前能承受多少伤害。游戏里的沙包是 600，尖刺障碍是 200。",
+      "text": "Dégâts que le gros rouleau de barbelés encaisse avant de casser. Dans le jeu, les sacs de sable ont 600 et la barrière à pointes 200."
+    },
+    "DefensesExpanded.config.BarbedWire.Materials": {
+      "en": "What it takes to craft a Heavy Coiled Wire Package, written as item id:count pairs separated by commas. 20004 is Scrap Metal and 20104 Wire. Up to 7 different items and up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
+      "zh": "制作重型蛇腹刺网包裹所需的材料，写成「物品id:数量」，用逗号隔开。20004 是铁皮，20104 是铁丝。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
+      "text": "Ce que demande la fabrication du colis (gros rouleau de barbelés), écrit en paires id d'objet:nombre séparées par des virgules. 20004 est la ferraille et 20104 le fil de fer. Jusqu'à 7 objets différents, jusqu'à 99 de chaque. Une liste que le jeu ne peut pas utiliser (objet inconnu ou mêmes matériaux qu'une autre recette) est remplacée par celle par défaut, et LogOutput.log dit pourquoi."
+    },
+    "DefensesExpanded.config.BarbedWire.RepairPerPart": {
+      "en": "How much health one Repair Parts puts back on a Heavy Coiled Wire. The game's Sandbags get 200 and its Spike Barrier 50.",
+      "zh": "每个维修零件能为重型蛇腹刺网恢复多少耐久。游戏里的沙包是 200，尖刺障碍是 50。",
+      "text": "Vie rendue au gros rouleau de barbelés par une pièce de réparation. Dans le jeu, les sacs de sable reçoivent 200 et la barrière à pointes 50."
+    },
+    "DefensesExpanded.config.BarbedWire.RepairCostRatio": {
+      "en": "How many Repair Parts it takes to fix a broken Heavy Coiled Wire, as a share of what it costs to craft. 0.5 is half. The game uses 0.5 for its Sandbags and 0.8 for its Mechanical Chainsaw.",
+      "zh": "把完全损坏的重型蛇腹刺网修好要用多少维修零件，按制作材料的比例算。0.5 表示一半。游戏里的沙包是 0.5，机械电锯是 0.8。",
+      "text": "Nombre de pièces de réparation nécessaires pour réparer un gros rouleau de barbelés cassé, en proportion du coût de fabrication. 0.5 correspond à la moitié. Le jeu utilise 0.5 pour ses sacs de sable et 0.8 pour sa tronçonneuse mécanique."
+    },
+    "DefensesExpanded.config.BarbedWire.SiegePoints": {
+      "en": "How much each Heavy Coiled Wire adds to the size of the next siege: the more defenses you build, the more zombies come. The game counts its Sandbags as 1 and its Mechanical Chainsaw as 6.",
+      "zh": "每个重型蛇腹刺网让下一次围攻增加多少规模：防御设施越多，来的丧尸越多。游戏里的沙包算 1，机械电锯算 6。",
+      "text": "Ce que chaque gros rouleau de barbelés ajoute à la taille du prochain siège : plus vous construisez de défenses, plus il vient de zombies. Le jeu compte 1 pour ses sacs de sable et 6 pour sa tronçonneuse mécanique."
+    },
+    "DefensesExpanded.config.BarbedWire.UnlockLevel": {
+      "en": "The Defense skill level you need before you can craft a Heavy Coiled Wire. 0 needs no level. The game's Electric Trap needs level 3 and its Mechanical Chainsaw level 4.",
+      "zh": "需要防御技能达到几级才能制作重型蛇腹刺网。0 表示不需要等级。游戏里的电网需要 3 级，机械电锯需要 4 级。",
+      "text": "Niveau de la compétence Défense requis pour fabriquer un gros rouleau de barbelés. À 0, aucun niveau requis. Dans le jeu, le piège électrique demande le niveau 3 et la tronçonneuse mécanique le niveau 4."
+    },
+    "DefensesExpanded.config.BarbedWire.Damage": {
+      "en": "How much damage a Heavy Coiled Wire does to each zombie it strikes. The game's Electric Trap does 2 and its Mechanical Chainsaw 12.",
+      "zh": "重型蛇腹刺网每次对命中的每只丧尸造成多少伤害。游戏里的电网是 2，机械电锯是 12。",
+      "text": "Dégâts que le gros rouleau de barbelés inflige à chaque zombie touché. Dans le jeu, le piège électrique inflige 2 et la tronçonneuse mécanique 12."
+    },
+    "DefensesExpanded.config.BarbedWire.AttackInterval": {
+      "en": "Seconds between a Heavy Coiled Wire's strikes.",
+      "zh": "重型蛇腹刺网两次攻击之间隔几秒。",
+      "text": "Secondes entre deux coups du gros rouleau de barbelés."
+    },
+    "DefensesExpanded.config.BarbedWire.AttackRange": {
+      "en": "How close a zombie has to be for a Heavy Coiled Wire to strike it, in meters.",
+      "zh": "丧尸离重型蛇腹刺网多远以内会被攻击，单位是米。",
+      "text": "Distance à laquelle le gros rouleau de barbelés frappe un zombie, en mètres."
+    },
+    "DefensesExpanded.config.BarbedWire.MaxTargets": {
+      "en": "How many zombies a Heavy Coiled Wire strikes at once.",
+      "zh": "重型蛇腹刺网一次最多攻击几只丧尸。",
+      "text": "Nombre de zombies que le gros rouleau de barbelés frappe à la fois."
+    },
+    "DefensesExpanded.config.BarbedWire.SlowPercent": {
+      "en": "How much a Heavy Coiled Wire slows each zombie it strikes, both its walking and its attacks, in percent. 0 means no slowing. The game's Electric Trap slows walking by 30 and attacks by 50.",
+      "zh": "被重型蛇腹刺网击中的丧尸走路和攻击都慢多少，单位是百分比。0 表示不减速。游戏里的电网让走路慢 30，攻击慢 50。",
+      "text": "Ralentissement que le gros rouleau de barbelés inflige à chaque zombie touché, pour sa marche et ses attaques, en pourcentage. À 0, aucun ralentissement. Dans le jeu, le piège électrique ralentit la marche de 30 et les attaques de 50."
+    },
+    "DefensesExpanded.config.BarbedWire.SlowSeconds": {
+      "en": "How many seconds the slow from a Heavy Coiled Wire lasts.",
+      "zh": "重型蛇腹刺网的减速效果持续几秒。",
+      "text": "Durée du ralentissement causé par le gros rouleau de barbelés, en secondes."
+    },
+    "DefensesExpanded.config.BarbedWire.UpgradeMaterials": {
+      "en": "What it takes to upgrade a placed Heavy Coiled Wire into a Heavy Coiled Wire II, written as item id:count pairs separated by commas. 20104 is Wire and 20004 Scrap Metal. Up to 7 different items and up to 99 of each. The game takes no Repair Parts for an upgrade. A list the game cannot use (an unknown item, or Repair Parts) falls back to the default, and LogOutput.log says why.",
+      "zh": "把已摆放的重型蛇腹刺网升级成重型蛇腹刺网·二级所需的材料，写成「物品id:数量」，用逗号隔开。20104 是铁丝，20004 是铁皮。最多 7 种物品，每种最多 99 个。游戏升级不收维修零件。游戏用不了的清单（物品不存在，或含有维修零件）会改用默认值，原因写在 LogOutput.log 里。",
+      "text": "Ce qu'il faut pour faire passer un gros rouleau de barbelés déjà posé au niveau II, écrit en paires id d'objet:nombre séparées par des virgules. 20104 est le fil de fer et 20004 la ferraille. Jusqu'à 7 objets différents, jusqu'à 99 de chaque. Le jeu n'accepte pas les pièces de réparation pour une amélioration. Une liste que le jeu ne peut pas utiliser (objet inconnu ou pièces de réparation) est remplacée par celle par défaut, et LogOutput.log dit pourquoi."
+    },
+    "DefensesExpanded.config.BarbedWire2.Health": {
+      "en": "How much damage a Heavy Coiled Wire II takes before it breaks. The game's Sandbags have 600 and its Spike Barrier 200.",
+      "zh": "重型蛇腹刺网·二级被打坏前能承受多少伤害。游戏里的沙包是 600，尖刺障碍是 200。",
+      "text": "Dégâts que le gros rouleau de barbelés II encaisse avant de casser. Dans le jeu, les sacs de sable ont 600 et la barrière à pointes 200."
+    },
+    "DefensesExpanded.config.BarbedWire2.Materials": {
+      "en": "What it takes to craft a Heavy Coiled Wire II Package, written as item id:count pairs separated by commas. 20004 is Scrap Metal and 20104 Wire. Up to 7 different items and up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
+      "zh": "制作重型蛇腹刺网·二级包裹所需的材料，写成「物品id:数量」，用逗号隔开。20004 是铁皮，20104 是铁丝。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
+      "text": "Ce que demande la fabrication du colis (gros rouleau de barbelés II), écrit en paires id d'objet:nombre séparées par des virgules. 20004 est la ferraille et 20104 le fil de fer. Jusqu'à 7 objets différents, jusqu'à 99 de chaque. Une liste que le jeu ne peut pas utiliser (objet inconnu ou mêmes matériaux qu'une autre recette) est remplacée par celle par défaut, et LogOutput.log dit pourquoi."
+    },
+    "DefensesExpanded.config.BarbedWire2.RepairPerPart": {
+      "en": "How much health one Repair Parts puts back on a Heavy Coiled Wire II. The game's Sandbags get 200 and its Spike Barrier 50.",
+      "zh": "每个维修零件能为重型蛇腹刺网·二级恢复多少耐久。游戏里的沙包是 200，尖刺障碍是 50。",
+      "text": "Vie rendue au gros rouleau de barbelés II par une pièce de réparation. Dans le jeu, les sacs de sable reçoivent 200 et la barrière à pointes 50."
+    },
+    "DefensesExpanded.config.BarbedWire2.RepairCostRatio": {
+      "en": "How many Repair Parts it takes to fix a broken Heavy Coiled Wire II, as a share of what it costs to craft. 0.5 is half. The game uses 0.5 for its Sandbags and 0.8 for its Mechanical Chainsaw.",
+      "zh": "把完全损坏的重型蛇腹刺网·二级修好要用多少维修零件，按制作材料的比例算。0.5 表示一半。游戏里的沙包是 0.5，机械电锯是 0.8。",
+      "text": "Nombre de pièces de réparation nécessaires pour réparer un gros rouleau de barbelés II cassé, en proportion du coût de fabrication. 0.5 correspond à la moitié. Le jeu utilise 0.5 pour ses sacs de sable et 0.8 pour sa tronçonneuse mécanique."
+    },
+    "DefensesExpanded.config.BarbedWire2.SiegePoints": {
+      "en": "How much each Heavy Coiled Wire II adds to the size of the next siege: the more defenses you build, the more zombies come. The game counts its Sandbags as 1 and its Mechanical Chainsaw as 6.",
+      "zh": "每个重型蛇腹刺网·二级让下一次围攻增加多少规模：防御设施越多，来的丧尸越多。游戏里的沙包算 1，机械电锯算 6。",
+      "text": "Ce que chaque gros rouleau de barbelés II ajoute à la taille du prochain siège : plus vous construisez de défenses, plus il vient de zombies. Le jeu compte 1 pour ses sacs de sable et 6 pour sa tronçonneuse mécanique."
+    },
+    "DefensesExpanded.config.BarbedWire2.UnlockLevel": {
+      "en": "The Defense skill level you need before you can craft a Heavy Coiled Wire II or upgrade a defense into one. 0 needs no level. The game's Level II defenses need level 4 to 6.",
+      "zh": "需要防御技能达到几级才能制作重型蛇腹刺网·二级，或把防御设施升级成重型蛇腹刺网·二级。0 表示不需要等级。游戏里的二级防御设施需要 4 到 6 级。",
+      "text": "Niveau de la compétence Défense requis pour fabriquer un gros rouleau de barbelés II ou améliorer une défense en gros rouleau de barbelés II. À 0, aucun niveau requis. Dans le jeu, les défenses de niveau II demandent un niveau de 4 à 6."
+    },
+    "DefensesExpanded.config.BarbedWire2.Damage": {
+      "en": "How much damage a Heavy Coiled Wire II does to each zombie it strikes. The game's Electric Trap does 2 and its Mechanical Chainsaw 12.",
+      "zh": "重型蛇腹刺网·二级每次对命中的每只丧尸造成多少伤害。游戏里的电网是 2，机械电锯是 12。",
+      "text": "Dégâts que le gros rouleau de barbelés II inflige à chaque zombie touché. Dans le jeu, le piège électrique inflige 2 et la tronçonneuse mécanique 12."
+    },
+    "DefensesExpanded.config.BarbedWire2.AttackInterval": {
+      "en": "Seconds between a Heavy Coiled Wire II's strikes.",
+      "zh": "重型蛇腹刺网·二级两次攻击之间隔几秒。",
+      "text": "Secondes entre deux coups du gros rouleau de barbelés II."
+    },
+    "DefensesExpanded.config.BarbedWire2.AttackRange": {
+      "en": "How close a zombie has to be for a Heavy Coiled Wire II to strike it, in meters.",
+      "zh": "丧尸离重型蛇腹刺网·二级多远以内会被攻击，单位是米。",
+      "text": "Distance à laquelle le gros rouleau de barbelés II frappe un zombie, en mètres."
+    },
+    "DefensesExpanded.config.BarbedWire2.MaxTargets": {
+      "en": "How many zombies a Heavy Coiled Wire II strikes at once.",
+      "zh": "重型蛇腹刺网·二级一次最多攻击几只丧尸。",
+      "text": "Nombre de zombies que le gros rouleau de barbelés II frappe à la fois."
+    },
+    "DefensesExpanded.config.BarbedWire2.SlowPercent": {
+      "en": "How much a Heavy Coiled Wire II slows each zombie it strikes, both its walking and its attacks, in percent. 0 means no slowing. The game's Electric Trap slows walking by 30 and attacks by 50.",
+      "zh": "被重型蛇腹刺网·二级击中的丧尸走路和攻击都慢多少，单位是百分比。0 表示不减速。游戏里的电网让走路慢 30，攻击慢 50。",
+      "text": "Ralentissement que le gros rouleau de barbelés II inflige à chaque zombie touché, pour sa marche et ses attaques, en pourcentage. À 0, aucun ralentissement. Dans le jeu, le piège électrique ralentit la marche de 30 et les attaques de 50."
+    },
+    "DefensesExpanded.config.BarbedWire2.SlowSeconds": {
+      "en": "How many seconds the slow from a Heavy Coiled Wire II lasts.",
+      "zh": "重型蛇腹刺网·二级的减速效果持续几秒。",
+      "text": "Durée du ralentissement causé par le gros rouleau de barbelés II, en secondes."
+    },
+    "DefensesExpanded.config.BarbedWire2.UpgradeMaterials": {
+      "en": "What it takes to upgrade a placed Heavy Coiled Wire II into a Heavy Coiled Wire III, written as item id:count pairs separated by commas. 20104 is Wire, 20360 Fine Sheet Metal and 20387 Razor Wire. Up to 7 different items and up to 99 of each. The game takes no Repair Parts for an upgrade. A list the game cannot use (an unknown item, or Repair Parts) falls back to the default, and LogOutput.log says why.",
+      "zh": "把已摆放的重型蛇腹刺网·二级升级成重型蛇腹刺网·三级所需的材料，写成「物品id:数量」，用逗号隔开。20104 是铁丝，20360 是精致铁皮，20387 是刀片刺网。最多 7 种物品，每种最多 99 个。游戏升级不收维修零件。游戏用不了的清单（物品不存在，或含有维修零件）会改用默认值，原因写在 LogOutput.log 里。",
+      "text": "Ce qu'il faut pour faire passer un gros rouleau de barbelés II déjà posé au niveau III, écrit en paires id d'objet:nombre séparées par des virgules. 20104 est le fil de fer, 20360 la tôle de qualité et 20387 le fil rasoir. Jusqu'à 7 objets différents, jusqu'à 99 de chaque. Le jeu n'accepte pas les pièces de réparation pour une amélioration. Une liste que le jeu ne peut pas utiliser (objet inconnu ou pièces de réparation) est remplacée par celle par défaut, et LogOutput.log dit pourquoi."
+    },
+    "DefensesExpanded.config.BarbedWire3.Health": {
+      "en": "How much damage a Heavy Coiled Wire III takes before it breaks. The game's Sandbags have 600 and its Spike Barrier 200.",
+      "zh": "重型蛇腹刺网·三级被打坏前能承受多少伤害。游戏里的沙包是 600，尖刺障碍是 200。",
+      "text": "Dégâts que le gros rouleau de barbelés III encaisse avant de casser. Dans le jeu, les sacs de sable ont 600 et la barrière à pointes 200."
+    },
+    "DefensesExpanded.config.BarbedWire3.Materials": {
+      "en": "What it takes to craft a Heavy Coiled Wire III Package, written as item id:count pairs separated by commas. 20004 is Scrap Metal, 20104 Wire, 20360 Fine Sheet Metal and 20387 Razor Wire. Up to 7 different items and up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
+      "zh": "制作重型蛇腹刺网·三级包裹所需的材料，写成「物品id:数量」，用逗号隔开。20004 是铁皮，20104 是铁丝，20360 是精致铁皮，20387 是刀片刺网。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
+      "text": "Ce que demande la fabrication du colis (gros rouleau de barbelés III), écrit en paires id d'objet:nombre séparées par des virgules. 20004 est la ferraille, 20104 le fil de fer, 20360 la tôle de qualité et 20387 le fil rasoir. Jusqu'à 7 objets différents, jusqu'à 99 de chaque. Une liste que le jeu ne peut pas utiliser (objet inconnu ou mêmes matériaux qu'une autre recette) est remplacée par celle par défaut, et LogOutput.log dit pourquoi."
+    },
+    "DefensesExpanded.config.BarbedWire3.RepairPerPart": {
+      "en": "How much health one Repair Parts puts back on a Heavy Coiled Wire III. The game's Sandbags get 200 and its Spike Barrier 50.",
+      "zh": "每个维修零件能为重型蛇腹刺网·三级恢复多少耐久。游戏里的沙包是 200，尖刺障碍是 50。",
+      "text": "Vie rendue au gros rouleau de barbelés III par une pièce de réparation. Dans le jeu, les sacs de sable reçoivent 200 et la barrière à pointes 50."
+    },
+    "DefensesExpanded.config.BarbedWire3.RepairCostRatio": {
+      "en": "How many Repair Parts it takes to fix a broken Heavy Coiled Wire III, as a share of what it costs to craft. 0.5 is half. The game uses 0.5 for its Sandbags and 0.8 for its Mechanical Chainsaw.",
+      "zh": "把完全损坏的重型蛇腹刺网·三级修好要用多少维修零件，按制作材料的比例算。0.5 表示一半。游戏里的沙包是 0.5，机械电锯是 0.8。",
+      "text": "Nombre de pièces de réparation nécessaires pour réparer un gros rouleau de barbelés III cassé, en proportion du coût de fabrication. 0.5 correspond à la moitié. Le jeu utilise 0.5 pour ses sacs de sable et 0.8 pour sa tronçonneuse mécanique."
+    },
+    "DefensesExpanded.config.BarbedWire3.SiegePoints": {
+      "en": "How much each Heavy Coiled Wire III adds to the size of the next siege: the more defenses you build, the more zombies come. The game counts its Sandbags as 1 and its Mechanical Chainsaw as 6.",
+      "zh": "每个重型蛇腹刺网·三级让下一次围攻增加多少规模：防御设施越多，来的丧尸越多。游戏里的沙包算 1，机械电锯算 6。",
+      "text": "Ce que chaque gros rouleau de barbelés III ajoute à la taille du prochain siège : plus vous construisez de défenses, plus il vient de zombies. Le jeu compte 1 pour ses sacs de sable et 6 pour sa tronçonneuse mécanique."
+    },
+    "DefensesExpanded.config.BarbedWire3.UnlockLevel": {
+      "en": "The Defense skill level you need before you can craft a Heavy Coiled Wire III or upgrade a defense into one. 0 needs no level. The game's Level III defenses need level 6 to 8.",
+      "zh": "需要防御技能达到几级才能制作重型蛇腹刺网·三级，或把防御设施升级成重型蛇腹刺网·三级。0 表示不需要等级。游戏里的三级防御设施需要 6 到 8 级。",
+      "text": "Niveau de la compétence Défense requis pour fabriquer un gros rouleau de barbelés III ou améliorer une défense en gros rouleau de barbelés III. À 0, aucun niveau requis. Dans le jeu, les défenses de niveau III demandent un niveau de 6 à 8."
+    },
+    "DefensesExpanded.config.BarbedWire3.Damage": {
+      "en": "How much damage a Heavy Coiled Wire III does to each zombie it strikes. The game's Electric Trap does 2 and its Mechanical Chainsaw 12.",
+      "zh": "重型蛇腹刺网·三级每次对命中的每只丧尸造成多少伤害。游戏里的电网是 2，机械电锯是 12。",
+      "text": "Dégâts que le gros rouleau de barbelés III inflige à chaque zombie touché. Dans le jeu, le piège électrique inflige 2 et la tronçonneuse mécanique 12."
+    },
+    "DefensesExpanded.config.BarbedWire3.AttackInterval": {
+      "en": "Seconds between a Heavy Coiled Wire III's strikes.",
+      "zh": "重型蛇腹刺网·三级两次攻击之间隔几秒。",
+      "text": "Secondes entre deux coups du gros rouleau de barbelés III."
+    },
+    "DefensesExpanded.config.BarbedWire3.AttackRange": {
+      "en": "How close a zombie has to be for a Heavy Coiled Wire III to strike it, in meters.",
+      "zh": "丧尸离重型蛇腹刺网·三级多远以内会被攻击，单位是米。",
+      "text": "Distance à laquelle le gros rouleau de barbelés III frappe un zombie, en mètres."
+    },
+    "DefensesExpanded.config.BarbedWire3.MaxTargets": {
+      "en": "How many zombies a Heavy Coiled Wire III strikes at once.",
+      "zh": "重型蛇腹刺网·三级一次最多攻击几只丧尸。",
+      "text": "Nombre de zombies que le gros rouleau de barbelés III frappe à la fois."
+    },
+    "DefensesExpanded.config.BarbedWire3.SlowPercent": {
+      "en": "How much a Heavy Coiled Wire III slows each zombie it strikes, both its walking and its attacks, in percent. 0 means no slowing. The game's Electric Trap slows walking by 30 and attacks by 50.",
+      "zh": "被重型蛇腹刺网·三级击中的丧尸走路和攻击都慢多少，单位是百分比。0 表示不减速。游戏里的电网让走路慢 30，攻击慢 50。",
+      "text": "Ralentissement que le gros rouleau de barbelés III inflige à chaque zombie touché, pour sa marche et ses attaques, en pourcentage. À 0, aucun ralentissement. Dans le jeu, le piège électrique ralentit la marche de 30 et les attaques de 50."
+    },
+    "DefensesExpanded.config.BarbedWire3.SlowSeconds": {
+      "en": "How many seconds the slow from a Heavy Coiled Wire III lasts.",
+      "zh": "重型蛇腹刺网·三级的减速效果持续几秒。",
+      "text": "Durée du ralentissement causé par le gros rouleau de barbelés III, en secondes."
+    },
+    "DefensesExpanded.config.ConcreteBarrier.Health": {
+      "en": "How much damage a Concrete Barrier takes before it breaks. The game's Sandbags have 600 and its Spike Barrier 200.",
+      "zh": "混凝土路障被打坏前能承受多少伤害。游戏里的沙包是 600，尖刺障碍是 200。",
+      "text": "Dégâts que la barrière en béton encaisse avant de casser. Dans le jeu, les sacs de sable ont 600 et la barrière à pointes 200."
+    },
+    "DefensesExpanded.config.ConcreteBarrier.Materials": {
+      "en": "What it takes to craft a Concrete Barrier Package, written as item id:count pairs separated by commas. 20004 is Scrap Metal and 20361 Iron Rod. Up to 7 different items and up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
+      "zh": "制作混凝土路障包裹所需的材料，写成「物品id:数量」，用逗号隔开。20004 是铁皮，20361 是铁棍。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
+      "text": "Ce que demande la fabrication du colis (barrière en béton), écrit en paires id d'objet:nombre séparées par des virgules. 20004 est la ferraille et 20361 la barre de fer. Jusqu'à 7 objets différents, jusqu'à 99 de chaque. Une liste que le jeu ne peut pas utiliser (objet inconnu ou mêmes matériaux qu'une autre recette) est remplacée par celle par défaut, et LogOutput.log dit pourquoi."
+    },
+    "DefensesExpanded.config.ConcreteBarrier.RepairPerPart": {
+      "en": "How much health one Repair Parts puts back on a Concrete Barrier. The game's Sandbags get 200 and its Spike Barrier 50.",
+      "zh": "每个维修零件能为混凝土路障恢复多少耐久。游戏里的沙包是 200，尖刺障碍是 50。",
+      "text": "Vie rendue à la barrière en béton par une pièce de réparation. Dans le jeu, les sacs de sable reçoivent 200 et la barrière à pointes 50."
+    },
+    "DefensesExpanded.config.ConcreteBarrier.RepairCostRatio": {
+      "en": "How many Repair Parts it takes to fix a broken Concrete Barrier, as a share of what it costs to craft. 0.5 is half. The game uses 0.5 for its Sandbags and 0.8 for its Mechanical Chainsaw.",
+      "zh": "把完全损坏的混凝土路障修好要用多少维修零件，按制作材料的比例算。0.5 表示一半。游戏里的沙包是 0.5，机械电锯是 0.8。",
+      "text": "Nombre de pièces de réparation nécessaires pour réparer une barrière en béton cassée, en proportion du coût de fabrication. 0.5 correspond à la moitié. Le jeu utilise 0.5 pour ses sacs de sable et 0.8 pour sa tronçonneuse mécanique."
+    },
+    "DefensesExpanded.config.ConcreteBarrier.SiegePoints": {
+      "en": "How much each Concrete Barrier adds to the size of the next siege: the more defenses you build, the more zombies come. The game counts its Sandbags as 1 and its Mechanical Chainsaw as 6.",
+      "zh": "每个混凝土路障让下一次围攻增加多少规模：防御设施越多，来的丧尸越多。游戏里的沙包算 1，机械电锯算 6。",
+      "text": "Ce que chaque barrière en béton ajoute à la taille du prochain siège : plus vous construisez de défenses, plus il vient de zombies. Le jeu compte 1 pour ses sacs de sable et 6 pour sa tronçonneuse mécanique."
+    },
+    "DefensesExpanded.config.ConcreteBarrier.UnlockLevel": {
+      "en": "The Defense skill level you need before you can craft a Concrete Barrier. 0 needs no level. The game's Electric Trap needs level 3 and its Mechanical Chainsaw level 4.",
+      "zh": "需要防御技能达到几级才能制作混凝土路障。0 表示不需要等级。游戏里的电网需要 3 级，机械电锯需要 4 级。",
+      "text": "Niveau de la compétence Défense requis pour fabriquer une barrière en béton. À 0, aucun niveau requis. Dans le jeu, le piège électrique demande le niveau 3 et la tronçonneuse mécanique le niveau 4."
+    },
+    "DefensesExpanded.config.ConcreteBarrier.UpgradeMaterials": {
+      "en": "What it takes to upgrade a placed Concrete Barrier into a Concrete Barrier II, written as item id:count pairs separated by commas. 20004 is Scrap Metal and 20361 Iron Rod. Up to 7 different items and up to 99 of each. The game takes no Repair Parts for an upgrade. A list the game cannot use (an unknown item, or Repair Parts) falls back to the default, and LogOutput.log says why.",
+      "zh": "把已摆放的混凝土路障升级成混凝土路障·二级所需的材料，写成「物品id:数量」，用逗号隔开。20004 是铁皮，20361 是铁棍。最多 7 种物品，每种最多 99 个。游戏升级不收维修零件。游戏用不了的清单（物品不存在，或含有维修零件）会改用默认值，原因写在 LogOutput.log 里。",
+      "text": "Ce qu'il faut pour faire passer une barrière en béton déjà posée au niveau II, écrit en paires id d'objet:nombre séparées par des virgules. 20004 est la ferraille et 20361 la barre de fer. Jusqu'à 7 objets différents, jusqu'à 99 de chaque. Le jeu n'accepte pas les pièces de réparation pour une amélioration. Une liste que le jeu ne peut pas utiliser (objet inconnu ou pièces de réparation) est remplacée par celle par défaut, et LogOutput.log dit pourquoi."
+    },
+    "DefensesExpanded.config.ConcreteBarrier2.Health": {
+      "en": "How much damage a Concrete Barrier II takes before it breaks. The game's Sandbags have 600 and its Spike Barrier 200.",
+      "zh": "混凝土路障·二级被打坏前能承受多少伤害。游戏里的沙包是 600，尖刺障碍是 200。",
+      "text": "Dégâts que la barrière en béton II encaisse avant de casser. Dans le jeu, les sacs de sable ont 600 et la barrière à pointes 200."
+    },
+    "DefensesExpanded.config.ConcreteBarrier2.Materials": {
+      "en": "What it takes to craft a Concrete Barrier II Package, written as item id:count pairs separated by commas. 20004 is Scrap Metal and 20361 Iron Rod. Up to 7 different items and up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
+      "zh": "制作混凝土路障·二级包裹所需的材料，写成「物品id:数量」，用逗号隔开。20004 是铁皮，20361 是铁棍。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
+      "text": "Ce que demande la fabrication du colis (barrière en béton II), écrit en paires id d'objet:nombre séparées par des virgules. 20004 est la ferraille et 20361 la barre de fer. Jusqu'à 7 objets différents, jusqu'à 99 de chaque. Une liste que le jeu ne peut pas utiliser (objet inconnu ou mêmes matériaux qu'une autre recette) est remplacée par celle par défaut, et LogOutput.log dit pourquoi."
+    },
+    "DefensesExpanded.config.ConcreteBarrier2.RepairPerPart": {
+      "en": "How much health one Repair Parts puts back on a Concrete Barrier II. The game's Sandbags get 200 and its Spike Barrier 50.",
+      "zh": "每个维修零件能为混凝土路障·二级恢复多少耐久。游戏里的沙包是 200，尖刺障碍是 50。",
+      "text": "Vie rendue à la barrière en béton II par une pièce de réparation. Dans le jeu, les sacs de sable reçoivent 200 et la barrière à pointes 50."
+    },
+    "DefensesExpanded.config.ConcreteBarrier2.RepairCostRatio": {
+      "en": "How many Repair Parts it takes to fix a broken Concrete Barrier II, as a share of what it costs to craft. 0.5 is half. The game uses 0.5 for its Sandbags and 0.8 for its Mechanical Chainsaw.",
+      "zh": "把完全损坏的混凝土路障·二级修好要用多少维修零件，按制作材料的比例算。0.5 表示一半。游戏里的沙包是 0.5，机械电锯是 0.8。",
+      "text": "Nombre de pièces de réparation nécessaires pour réparer une barrière en béton II cassée, en proportion du coût de fabrication. 0.5 correspond à la moitié. Le jeu utilise 0.5 pour ses sacs de sable et 0.8 pour sa tronçonneuse mécanique."
+    },
+    "DefensesExpanded.config.ConcreteBarrier2.SiegePoints": {
+      "en": "How much each Concrete Barrier II adds to the size of the next siege: the more defenses you build, the more zombies come. The game counts its Sandbags as 1 and its Mechanical Chainsaw as 6.",
+      "zh": "每个混凝土路障·二级让下一次围攻增加多少规模：防御设施越多，来的丧尸越多。游戏里的沙包算 1，机械电锯算 6。",
+      "text": "Ce que chaque barrière en béton II ajoute à la taille du prochain siège : plus vous construisez de défenses, plus il vient de zombies. Le jeu compte 1 pour ses sacs de sable et 6 pour sa tronçonneuse mécanique."
+    },
+    "DefensesExpanded.config.ConcreteBarrier2.UnlockLevel": {
+      "en": "The Defense skill level you need before you can craft a Concrete Barrier II or upgrade a defense into one. 0 needs no level. The game's Level II defenses need level 4 to 6.",
+      "zh": "需要防御技能达到几级才能制作混凝土路障·二级，或把防御设施升级成混凝土路障·二级。0 表示不需要等级。游戏里的二级防御设施需要 4 到 6 级。",
+      "text": "Niveau de la compétence Défense requis pour fabriquer une barrière en béton II ou améliorer une défense en barrière en béton II. À 0, aucun niveau requis. Dans le jeu, les défenses de niveau II demandent un niveau de 4 à 6."
+    },
+    "DefensesExpanded.config.ConcreteBarrier2.UpgradeMaterials": {
+      "en": "What it takes to upgrade a placed Concrete Barrier II into a Concrete Barrier III, written as item id:count pairs separated by commas. 20360 is Fine Sheet Metal, 20362 Iron Parts and 20385 Barbed Steel Strap. Up to 7 different items and up to 99 of each. The game takes no Repair Parts for an upgrade. A list the game cannot use (an unknown item, or Repair Parts) falls back to the default, and LogOutput.log says why.",
+      "zh": "把已摆放的混凝土路障·二级升级成混凝土路障·三级所需的材料，写成「物品id:数量」，用逗号隔开。20360 是精致铁皮，20362 是铁制零件，20385 是带刺钢带。最多 7 种物品，每种最多 99 个。游戏升级不收维修零件。游戏用不了的清单（物品不存在，或含有维修零件）会改用默认值，原因写在 LogOutput.log 里。",
+      "text": "Ce qu'il faut pour faire passer une barrière en béton II déjà posée au niveau III, écrit en paires id d'objet:nombre séparées par des virgules. 20360 est la tôle de qualité, 20362 les pièces en fer et 20385 la bande d'acier barbelée. Jusqu'à 7 objets différents, jusqu'à 99 de chaque. Le jeu n'accepte pas les pièces de réparation pour une amélioration. Une liste que le jeu ne peut pas utiliser (objet inconnu ou pièces de réparation) est remplacée par celle par défaut, et LogOutput.log dit pourquoi."
+    },
+    "DefensesExpanded.config.ConcreteBarrier3.Health": {
+      "en": "How much damage a Concrete Barrier III takes before it breaks. The game's Sandbags have 600 and its Spike Barrier 200.",
+      "zh": "混凝土路障·三级被打坏前能承受多少伤害。游戏里的沙包是 600，尖刺障碍是 200。",
+      "text": "Dégâts que la barrière en béton III encaisse avant de casser. Dans le jeu, les sacs de sable ont 600 et la barrière à pointes 200."
+    },
+    "DefensesExpanded.config.ConcreteBarrier3.Materials": {
+      "en": "What it takes to craft a Concrete Barrier III Package, written as item id:count pairs separated by commas. 20004 is Scrap Metal, 20361 Iron Rod, 20360 Fine Sheet Metal, 20362 Iron Parts and 20385 Barbed Steel Strap. Up to 7 different items and up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
+      "zh": "制作混凝土路障·三级包裹所需的材料，写成「物品id:数量」，用逗号隔开。20004 是铁皮，20361 是铁棍，20360 是精致铁皮，20362 是铁制零件，20385 是带刺钢带。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
+      "text": "Ce que demande la fabrication du colis (barrière en béton III), écrit en paires id d'objet:nombre séparées par des virgules. 20004 est la ferraille, 20361 la barre de fer, 20360 la tôle de qualité, 20362 les pièces en fer et 20385 la bande d'acier barbelée. Jusqu'à 7 objets différents, jusqu'à 99 de chaque. Une liste que le jeu ne peut pas utiliser (objet inconnu ou mêmes matériaux qu'une autre recette) est remplacée par celle par défaut, et LogOutput.log dit pourquoi."
+    },
+    "DefensesExpanded.config.ConcreteBarrier3.RepairPerPart": {
+      "en": "How much health one Repair Parts puts back on a Concrete Barrier III. The game's Sandbags get 200 and its Spike Barrier 50.",
+      "zh": "每个维修零件能为混凝土路障·三级恢复多少耐久。游戏里的沙包是 200，尖刺障碍是 50。",
+      "text": "Vie rendue à la barrière en béton III par une pièce de réparation. Dans le jeu, les sacs de sable reçoivent 200 et la barrière à pointes 50."
+    },
+    "DefensesExpanded.config.ConcreteBarrier3.RepairCostRatio": {
+      "en": "How many Repair Parts it takes to fix a broken Concrete Barrier III, as a share of what it costs to craft. 0.5 is half. The game uses 0.5 for its Sandbags and 0.8 for its Mechanical Chainsaw.",
+      "zh": "把完全损坏的混凝土路障·三级修好要用多少维修零件，按制作材料的比例算。0.5 表示一半。游戏里的沙包是 0.5，机械电锯是 0.8。",
+      "text": "Nombre de pièces de réparation nécessaires pour réparer une barrière en béton III cassée, en proportion du coût de fabrication. 0.5 correspond à la moitié. Le jeu utilise 0.5 pour ses sacs de sable et 0.8 pour sa tronçonneuse mécanique."
+    },
+    "DefensesExpanded.config.ConcreteBarrier3.SiegePoints": {
+      "en": "How much each Concrete Barrier III adds to the size of the next siege: the more defenses you build, the more zombies come. The game counts its Sandbags as 1 and its Mechanical Chainsaw as 6.",
+      "zh": "每个混凝土路障·三级让下一次围攻增加多少规模：防御设施越多，来的丧尸越多。游戏里的沙包算 1，机械电锯算 6。",
+      "text": "Ce que chaque barrière en béton III ajoute à la taille du prochain siège : plus vous construisez de défenses, plus il vient de zombies. Le jeu compte 1 pour ses sacs de sable et 6 pour sa tronçonneuse mécanique."
+    },
+    "DefensesExpanded.config.ConcreteBarrier3.UnlockLevel": {
+      "en": "The Defense skill level you need before you can craft a Concrete Barrier III or upgrade a defense into one. 0 needs no level. The game's Level III defenses need level 6 to 8.",
+      "zh": "需要防御技能达到几级才能制作混凝土路障·三级，或把防御设施升级成混凝土路障·三级。0 表示不需要等级。游戏里的三级防御设施需要 6 到 8 级。",
+      "text": "Niveau de la compétence Défense requis pour fabriquer une barrière en béton III ou améliorer une défense en barrière en béton III. À 0, aucun niveau requis. Dans le jeu, les défenses de niveau III demandent un niveau de 6 à 8."
+    },
+    "DefensesExpanded.config.NailGunTurret.Health": {
+      "en": "How much damage a Nail Gun Turret takes before it breaks. The game's Sandbags have 600 and its Spike Barrier 200.",
+      "zh": "射钉炮塔被打坏前能承受多少伤害。游戏里的沙包是 600，尖刺障碍是 200。",
+      "text": "Dégâts que la tourelle cloueuse encaisse avant de casser. Dans le jeu, les sacs de sable ont 600 et la barrière à pointes 200."
+    },
+    "DefensesExpanded.config.NailGunTurret.Materials": {
+      "en": "What it takes to craft a Nail Gun Turret Package, written as item id:count pairs separated by commas. 20210 is Electronic Components, 20361 Iron Rod and 20004 Scrap Metal. Up to 7 different items and up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
+      "zh": "制作射钉炮塔包裹所需的材料，写成「物品id:数量」，用逗号隔开。20210 是电器元件，20361 是铁棍，20004 是铁皮。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
+      "text": "Ce que demande la fabrication du colis (tourelle cloueuse), écrit en paires id d'objet:nombre séparées par des virgules. 20210 correspond aux composants électroniques, 20361 à la barre de fer et 20004 à la ferraille. Jusqu'à 7 objets différents, jusqu'à 99 de chaque. Une liste que le jeu ne peut pas utiliser (objet inconnu ou mêmes matériaux qu'une autre recette) est remplacée par celle par défaut, et LogOutput.log dit pourquoi."
+    },
+    "DefensesExpanded.config.NailGunTurret.RepairPerPart": {
+      "en": "How much health one Repair Parts puts back on a Nail Gun Turret. The game's Sandbags get 200 and its Spike Barrier 50.",
+      "zh": "每个维修零件能为射钉炮塔恢复多少耐久。游戏里的沙包是 200，尖刺障碍是 50。",
+      "text": "Vie rendue à la tourelle cloueuse par une pièce de réparation. Dans le jeu, les sacs de sable reçoivent 200 et la barrière à pointes 50."
+    },
+    "DefensesExpanded.config.NailGunTurret.RepairCostRatio": {
+      "en": "How many Repair Parts it takes to fix a broken Nail Gun Turret, as a share of what it costs to craft. 0.5 is half. The game uses 0.5 for its Sandbags and 0.8 for its Mechanical Chainsaw.",
+      "zh": "把完全损坏的射钉炮塔修好要用多少维修零件，按制作材料的比例算。0.5 表示一半。游戏里的沙包是 0.5，机械电锯是 0.8。",
+      "text": "Nombre de pièces de réparation nécessaires pour réparer une tourelle cloueuse cassée, en proportion du coût de fabrication. 0.5 correspond à la moitié. Le jeu utilise 0.5 pour ses sacs de sable et 0.8 pour sa tronçonneuse mécanique."
+    },
+    "DefensesExpanded.config.NailGunTurret.SiegePoints": {
+      "en": "How much each Nail Gun Turret adds to the size of the next siege: the more defenses you build, the more zombies come. The game counts its Sandbags as 1 and its Mechanical Chainsaw as 6.",
+      "zh": "每个射钉炮塔让下一次围攻增加多少规模：防御设施越多，来的丧尸越多。游戏里的沙包算 1，机械电锯算 6。",
+      "text": "Ce que chaque tourelle cloueuse ajoute à la taille du prochain siège : plus vous construisez de défenses, plus il vient de zombies. Le jeu compte 1 pour ses sacs de sable et 6 pour sa tronçonneuse mécanique."
+    },
+    "DefensesExpanded.config.NailGunTurret.UnlockLevel": {
+      "en": "The Defense skill level you need before you can craft a Nail Gun Turret. 0 needs no level. The game's Electric Trap needs level 3 and its Mechanical Chainsaw level 4.",
+      "zh": "需要防御技能达到几级才能制作射钉炮塔。0 表示不需要等级。游戏里的电网需要 3 级，机械电锯需要 4 级。",
+      "text": "Niveau de la compétence Défense requis pour fabriquer une tourelle cloueuse. À 0, aucun niveau requis. Dans le jeu, le piège électrique demande le niveau 3 et la tronçonneuse mécanique le niveau 4."
+    },
+    "DefensesExpanded.config.NailGunTurret.Damage": {
+      "en": "How much damage a Nail Gun Turret does to each zombie it strikes. The game's Electric Trap does 2 and its Mechanical Chainsaw 12.",
+      "zh": "射钉炮塔每次对命中的每只丧尸造成多少伤害。游戏里的电网是 2，机械电锯是 12。",
+      "text": "Dégâts que la tourelle cloueuse inflige à chaque zombie touché. Dans le jeu, le piège électrique inflige 2 et la tronçonneuse mécanique 12."
+    },
+    "DefensesExpanded.config.NailGunTurret.AttackInterval": {
+      "en": "Seconds between a Nail Gun Turret's strikes.",
+      "zh": "射钉炮塔两次攻击之间隔几秒。",
+      "text": "Secondes entre deux coups de la tourelle cloueuse."
+    },
+    "DefensesExpanded.config.NailGunTurret.AttackRange": {
+      "en": "How close a zombie has to be for a Nail Gun Turret to strike it, in meters.",
+      "zh": "丧尸离射钉炮塔多远以内会被攻击，单位是米。",
+      "text": "Distance à laquelle la tourelle cloueuse frappe un zombie, en mètres."
+    },
+    "DefensesExpanded.config.NailGunTurret.MaxTargets": {
+      "en": "How many zombies a Nail Gun Turret strikes at once.",
+      "zh": "射钉炮塔一次最多攻击几只丧尸。",
+      "text": "Nombre de zombies que la tourelle cloueuse frappe à la fois."
+    },
+    "DefensesExpanded.config.NailGunTurret.PowerCost": {
+      "en": "How much power a Nail Gun Turret draws. Without power it does not strike. 0 means it works with no power at all. The game's Electric Trap draws 3 and its Mechanical Chainsaw 5.",
+      "zh": "射钉炮塔的耗电量。没有电时不会攻击。0 表示完全不用电也能工作。游戏里的电网耗电 3，机械电锯耗电 5。",
+      "text": "Énergie que consomme la tourelle cloueuse. Sans énergie, pas d'attaque. À 0, aucune énergie n'est nécessaire. Dans le jeu, le piège électrique consomme 3 et la tronçonneuse mécanique 5."
+    },
+    "DefensesExpanded.config.NailGunTurret.PowerPerHit": {
+      "en": "How much extra power a Nail Gun Turret uses on each strike.",
+      "zh": "射钉炮塔每次攻击额外消耗的电量。",
+      "text": "Énergie supplémentaire que la tourelle cloueuse consomme à chaque coup."
+    },
+    "DefensesExpanded.config.NailGunTurret.ShutsDownBelow": {
+      "en": "When a Nail Gun Turret's health falls below this share, it stops working until you repair it. 0.5 is half its health. 0 keeps it working until it breaks. The game's Mechanical Chainsaw uses 0.5.",
+      "zh": "射钉炮塔的耐久低于这个比例时会停止工作，直到修好为止。0.5 表示一半耐久。0 表示一直工作到损坏。游戏里的机械电锯是 0.5。",
+      "text": "Quand la vie de la tourelle cloueuse passe sous cette proportion, elle s'arrête jusqu'à ce que vous la répariez. 0.5 correspond à la moitié de sa vie. À 0, elle fonctionne jusqu'à ce qu'elle casse. Dans le jeu, la tronçonneuse mécanique utilise 0.5."
+    },
+    "DefensesExpanded.config.NailGunTurret.UpgradeMaterials": {
+      "en": "What it takes to upgrade a placed Nail Gun Turret into a Nail Gun Turret II, written as item id:count pairs separated by commas. 20361 is Iron Rod, 20362 Iron Parts and 20210 Electronic Components. Up to 7 different items and up to 99 of each. The game takes no Repair Parts for an upgrade. A list the game cannot use (an unknown item, or Repair Parts) falls back to the default, and LogOutput.log says why.",
+      "zh": "把已摆放的射钉炮塔升级成射钉炮塔·二级所需的材料，写成「物品id:数量」，用逗号隔开。20361 是铁棍，20362 是铁制零件，20210 是电器元件。最多 7 种物品，每种最多 99 个。游戏升级不收维修零件。游戏用不了的清单（物品不存在，或含有维修零件）会改用默认值，原因写在 LogOutput.log 里。",
+      "text": "Ce qu'il faut pour faire passer une tourelle cloueuse déjà posée au niveau II, écrit en paires id d'objet:nombre séparées par des virgules. 20361 est la barre de fer, 20362 les pièces en fer et 20210 les composants électroniques. Jusqu'à 7 objets différents, jusqu'à 99 de chaque. Le jeu n'accepte pas les pièces de réparation pour une amélioration. Une liste que le jeu ne peut pas utiliser (objet inconnu ou pièces de réparation) est remplacée par celle par défaut, et LogOutput.log dit pourquoi."
+    },
+    "DefensesExpanded.config.NailGunTurret2.Health": {
+      "en": "How much damage a Nail Gun Turret II takes before it breaks. The game's Sandbags have 600 and its Spike Barrier 200.",
+      "zh": "射钉炮塔·二级被打坏前能承受多少伤害。游戏里的沙包是 600，尖刺障碍是 200。",
+      "text": "Dégâts que la tourelle cloueuse II encaisse avant de casser. Dans le jeu, les sacs de sable ont 600 et la barrière à pointes 200."
+    },
+    "DefensesExpanded.config.NailGunTurret2.Materials": {
+      "en": "What it takes to craft a Nail Gun Turret II Package, written as item id:count pairs separated by commas. 20210 is Electronic Components, 20361 Iron Rod, 20004 Scrap Metal and 20362 Iron Parts. Up to 7 different items and up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
+      "zh": "制作射钉炮塔·二级包裹所需的材料，写成「物品id:数量」，用逗号隔开。20210 是电器元件，20361 是铁棍，20004 是铁皮，20362 是铁制零件。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
+      "text": "Ce que demande la fabrication du colis (tourelle cloueuse II), écrit en paires id d'objet:nombre séparées par des virgules. 20210 correspond aux composants électroniques, 20361 à la barre de fer, 20004 à la ferraille et 20362 aux pièces en fer. Jusqu'à 7 objets différents, jusqu'à 99 de chaque. Une liste que le jeu ne peut pas utiliser (objet inconnu ou mêmes matériaux qu'une autre recette) est remplacée par celle par défaut, et LogOutput.log dit pourquoi."
+    },
+    "DefensesExpanded.config.NailGunTurret2.RepairPerPart": {
+      "en": "How much health one Repair Parts puts back on a Nail Gun Turret II. The game's Sandbags get 200 and its Spike Barrier 50.",
+      "zh": "每个维修零件能为射钉炮塔·二级恢复多少耐久。游戏里的沙包是 200，尖刺障碍是 50。",
+      "text": "Vie rendue à la tourelle cloueuse II par une pièce de réparation. Dans le jeu, les sacs de sable reçoivent 200 et la barrière à pointes 50."
+    },
+    "DefensesExpanded.config.NailGunTurret2.RepairCostRatio": {
+      "en": "How many Repair Parts it takes to fix a broken Nail Gun Turret II, as a share of what it costs to craft. 0.5 is half. The game uses 0.5 for its Sandbags and 0.8 for its Mechanical Chainsaw.",
+      "zh": "把完全损坏的射钉炮塔·二级修好要用多少维修零件，按制作材料的比例算。0.5 表示一半。游戏里的沙包是 0.5，机械电锯是 0.8。",
+      "text": "Nombre de pièces de réparation nécessaires pour réparer une tourelle cloueuse II cassée, en proportion du coût de fabrication. 0.5 correspond à la moitié. Le jeu utilise 0.5 pour ses sacs de sable et 0.8 pour sa tronçonneuse mécanique."
+    },
+    "DefensesExpanded.config.NailGunTurret2.SiegePoints": {
+      "en": "How much each Nail Gun Turret II adds to the size of the next siege: the more defenses you build, the more zombies come. The game counts its Sandbags as 1 and its Mechanical Chainsaw as 6.",
+      "zh": "每个射钉炮塔·二级让下一次围攻增加多少规模：防御设施越多，来的丧尸越多。游戏里的沙包算 1，机械电锯算 6。",
+      "text": "Ce que chaque tourelle cloueuse II ajoute à la taille du prochain siège : plus vous construisez de défenses, plus il vient de zombies. Le jeu compte 1 pour ses sacs de sable et 6 pour sa tronçonneuse mécanique."
+    },
+    "DefensesExpanded.config.NailGunTurret2.UnlockLevel": {
+      "en": "The Defense skill level you need before you can craft a Nail Gun Turret II or upgrade a defense into one. 0 needs no level. The game's Level II defenses need level 4 to 6.",
+      "zh": "需要防御技能达到几级才能制作射钉炮塔·二级，或把防御设施升级成射钉炮塔·二级。0 表示不需要等级。游戏里的二级防御设施需要 4 到 6 级。",
+      "text": "Niveau de la compétence Défense requis pour fabriquer une tourelle cloueuse II ou améliorer une défense en tourelle cloueuse II. À 0, aucun niveau requis. Dans le jeu, les défenses de niveau II demandent un niveau de 4 à 6."
+    },
+    "DefensesExpanded.config.NailGunTurret2.Damage": {
+      "en": "How much damage a Nail Gun Turret II does to each zombie it strikes. The game's Electric Trap does 2 and its Mechanical Chainsaw 12.",
+      "zh": "射钉炮塔·二级每次对命中的每只丧尸造成多少伤害。游戏里的电网是 2，机械电锯是 12。",
+      "text": "Dégâts que la tourelle cloueuse II inflige à chaque zombie touché. Dans le jeu, le piège électrique inflige 2 et la tronçonneuse mécanique 12."
+    },
+    "DefensesExpanded.config.NailGunTurret2.AttackInterval": {
+      "en": "Seconds between a Nail Gun Turret II's strikes.",
+      "zh": "射钉炮塔·二级两次攻击之间隔几秒。",
+      "text": "Secondes entre deux coups de la tourelle cloueuse II."
+    },
+    "DefensesExpanded.config.NailGunTurret2.AttackRange": {
+      "en": "How close a zombie has to be for a Nail Gun Turret II to strike it, in meters.",
+      "zh": "丧尸离射钉炮塔·二级多远以内会被攻击，单位是米。",
+      "text": "Distance à laquelle la tourelle cloueuse II frappe un zombie, en mètres."
+    },
+    "DefensesExpanded.config.NailGunTurret2.MaxTargets": {
+      "en": "How many zombies a Nail Gun Turret II strikes at once.",
+      "zh": "射钉炮塔·二级一次最多攻击几只丧尸。",
+      "text": "Nombre de zombies que la tourelle cloueuse II frappe à la fois."
+    },
+    "DefensesExpanded.config.NailGunTurret2.PowerCost": {
+      "en": "How much power a Nail Gun Turret II draws. Without power it does not strike. 0 means it works with no power at all. The game's Electric Trap draws 3 and its Mechanical Chainsaw 5.",
+      "zh": "射钉炮塔·二级的耗电量。没有电时不会攻击。0 表示完全不用电也能工作。游戏里的电网耗电 3，机械电锯耗电 5。",
+      "text": "Énergie que consomme la tourelle cloueuse II. Sans énergie, pas d'attaque. À 0, aucune énergie n'est nécessaire. Dans le jeu, le piège électrique consomme 3 et la tronçonneuse mécanique 5."
+    },
+    "DefensesExpanded.config.NailGunTurret2.PowerPerHit": {
+      "en": "How much extra power a Nail Gun Turret II uses on each strike.",
+      "zh": "射钉炮塔·二级每次攻击额外消耗的电量。",
+      "text": "Énergie supplémentaire que la tourelle cloueuse II consomme à chaque coup."
+    },
+    "DefensesExpanded.config.NailGunTurret2.ShutsDownBelow": {
+      "en": "When a Nail Gun Turret II's health falls below this share, it stops working until you repair it. 0.5 is half its health. 0 keeps it working until it breaks. The game's Mechanical Chainsaw uses 0.5.",
+      "zh": "射钉炮塔·二级的耐久低于这个比例时会停止工作，直到修好为止。0.5 表示一半耐久。0 表示一直工作到损坏。游戏里的机械电锯是 0.5。",
+      "text": "Quand la vie de la tourelle cloueuse II passe sous cette proportion, elle s'arrête jusqu'à ce que vous la répariez. 0.5 correspond à la moitié de sa vie. À 0, elle fonctionne jusqu'à ce qu'elle casse. Dans le jeu, la tronçonneuse mécanique utilise 0.5."
+    },
+    "DefensesExpanded.config.NailGunTurret2.UpgradeMaterials": {
+      "en": "What it takes to upgrade a placed Nail Gun Turret II into a Nail Gun Turret III, written as item id:count pairs separated by commas. 20360 is Fine Sheet Metal and 20382 Bolt Assembly. Up to 7 different items and up to 99 of each. The game takes no Repair Parts for an upgrade. A list the game cannot use (an unknown item, or Repair Parts) falls back to the default, and LogOutput.log says why.",
+      "zh": "把已摆放的射钉炮塔·二级升级成射钉炮塔·三级所需的材料，写成「物品id:数量」，用逗号隔开。20360 是精致铁皮，20382 是枪机组件。最多 7 种物品，每种最多 99 个。游戏升级不收维修零件。游戏用不了的清单（物品不存在，或含有维修零件）会改用默认值，原因写在 LogOutput.log 里。",
+      "text": "Ce qu'il faut pour faire passer une tourelle cloueuse II déjà posée au niveau III, écrit en paires id d'objet:nombre séparées par des virgules. 20360 est la tôle de qualité et 20382 la culasse mobile. Jusqu'à 7 objets différents, jusqu'à 99 de chaque. Le jeu n'accepte pas les pièces de réparation pour une amélioration. Une liste que le jeu ne peut pas utiliser (objet inconnu ou pièces de réparation) est remplacée par celle par défaut, et LogOutput.log dit pourquoi."
+    },
+    "DefensesExpanded.config.NailGunTurret3.Health": {
+      "en": "How much damage a Nail Gun Turret III takes before it breaks. The game's Sandbags have 600 and its Spike Barrier 200.",
+      "zh": "射钉炮塔·三级被打坏前能承受多少伤害。游戏里的沙包是 600，尖刺障碍是 200。",
+      "text": "Dégâts que la tourelle cloueuse III encaisse avant de casser. Dans le jeu, les sacs de sable ont 600 et la barrière à pointes 200."
+    },
+    "DefensesExpanded.config.NailGunTurret3.Materials": {
+      "en": "What it takes to craft a Nail Gun Turret III Package, written as item id:count pairs separated by commas. 20210 is Electronic Components, 20361 Iron Rod, 20004 Scrap Metal, 20362 Iron Parts, 20360 Fine Sheet Metal and 20382 Bolt Assembly. Up to 7 different items and up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
+      "zh": "制作射钉炮塔·三级包裹所需的材料，写成「物品id:数量」，用逗号隔开。20210 是电器元件，20361 是铁棍，20004 是铁皮，20362 是铁制零件，20360 是精致铁皮，20382 是枪机组件。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
+      "text": "Ce que demande la fabrication du colis (tourelle cloueuse III), écrit en paires id d'objet:nombre séparées par des virgules. 20210 correspond aux composants électroniques, 20361 à la barre de fer, 20004 à la ferraille, 20362 aux pièces en fer, 20360 à la tôle de qualité et 20382 à la culasse mobile. Jusqu'à 7 objets différents, jusqu'à 99 de chaque. Une liste que le jeu ne peut pas utiliser (objet inconnu ou mêmes matériaux qu'une autre recette) est remplacée par celle par défaut, et LogOutput.log dit pourquoi."
+    },
+    "DefensesExpanded.config.NailGunTurret3.RepairPerPart": {
+      "en": "How much health one Repair Parts puts back on a Nail Gun Turret III. The game's Sandbags get 200 and its Spike Barrier 50.",
+      "zh": "每个维修零件能为射钉炮塔·三级恢复多少耐久。游戏里的沙包是 200，尖刺障碍是 50。",
+      "text": "Vie rendue à la tourelle cloueuse III par une pièce de réparation. Dans le jeu, les sacs de sable reçoivent 200 et la barrière à pointes 50."
+    },
+    "DefensesExpanded.config.NailGunTurret3.RepairCostRatio": {
+      "en": "How many Repair Parts it takes to fix a broken Nail Gun Turret III, as a share of what it costs to craft. 0.5 is half. The game uses 0.5 for its Sandbags and 0.8 for its Mechanical Chainsaw.",
+      "zh": "把完全损坏的射钉炮塔·三级修好要用多少维修零件，按制作材料的比例算。0.5 表示一半。游戏里的沙包是 0.5，机械电锯是 0.8。",
+      "text": "Nombre de pièces de réparation nécessaires pour réparer une tourelle cloueuse III cassée, en proportion du coût de fabrication. 0.5 correspond à la moitié. Le jeu utilise 0.5 pour ses sacs de sable et 0.8 pour sa tronçonneuse mécanique."
+    },
+    "DefensesExpanded.config.NailGunTurret3.SiegePoints": {
+      "en": "How much each Nail Gun Turret III adds to the size of the next siege: the more defenses you build, the more zombies come. The game counts its Sandbags as 1 and its Mechanical Chainsaw as 6.",
+      "zh": "每个射钉炮塔·三级让下一次围攻增加多少规模：防御设施越多，来的丧尸越多。游戏里的沙包算 1，机械电锯算 6。",
+      "text": "Ce que chaque tourelle cloueuse III ajoute à la taille du prochain siège : plus vous construisez de défenses, plus il vient de zombies. Le jeu compte 1 pour ses sacs de sable et 6 pour sa tronçonneuse mécanique."
+    },
+    "DefensesExpanded.config.NailGunTurret3.UnlockLevel": {
+      "en": "The Defense skill level you need before you can craft a Nail Gun Turret III or upgrade a defense into one. 0 needs no level. The game's Level III defenses need level 6 to 8.",
+      "zh": "需要防御技能达到几级才能制作射钉炮塔·三级，或把防御设施升级成射钉炮塔·三级。0 表示不需要等级。游戏里的三级防御设施需要 6 到 8 级。",
+      "text": "Niveau de la compétence Défense requis pour fabriquer une tourelle cloueuse III ou améliorer une défense en tourelle cloueuse III. À 0, aucun niveau requis. Dans le jeu, les défenses de niveau III demandent un niveau de 6 à 8."
+    },
+    "DefensesExpanded.config.NailGunTurret3.Damage": {
+      "en": "How much damage a Nail Gun Turret III does to each zombie it strikes. The game's Electric Trap does 2 and its Mechanical Chainsaw 12.",
+      "zh": "射钉炮塔·三级每次对命中的每只丧尸造成多少伤害。游戏里的电网是 2，机械电锯是 12。",
+      "text": "Dégâts que la tourelle cloueuse III inflige à chaque zombie touché. Dans le jeu, le piège électrique inflige 2 et la tronçonneuse mécanique 12."
+    },
+    "DefensesExpanded.config.NailGunTurret3.AttackInterval": {
+      "en": "Seconds between a Nail Gun Turret III's strikes.",
+      "zh": "射钉炮塔·三级两次攻击之间隔几秒。",
+      "text": "Secondes entre deux coups de la tourelle cloueuse III."
+    },
+    "DefensesExpanded.config.NailGunTurret3.AttackRange": {
+      "en": "How close a zombie has to be for a Nail Gun Turret III to strike it, in meters.",
+      "zh": "丧尸离射钉炮塔·三级多远以内会被攻击，单位是米。",
+      "text": "Distance à laquelle la tourelle cloueuse III frappe un zombie, en mètres."
+    },
+    "DefensesExpanded.config.NailGunTurret3.MaxTargets": {
+      "en": "How many zombies a Nail Gun Turret III strikes at once.",
+      "zh": "射钉炮塔·三级一次最多攻击几只丧尸。",
+      "text": "Nombre de zombies que la tourelle cloueuse III frappe à la fois."
+    },
+    "DefensesExpanded.config.NailGunTurret3.PowerCost": {
+      "en": "How much power a Nail Gun Turret III draws. Without power it does not strike. 0 means it works with no power at all. The game's Electric Trap draws 3 and its Mechanical Chainsaw 5.",
+      "zh": "射钉炮塔·三级的耗电量。没有电时不会攻击。0 表示完全不用电也能工作。游戏里的电网耗电 3，机械电锯耗电 5。",
+      "text": "Énergie que consomme la tourelle cloueuse III. Sans énergie, pas d'attaque. À 0, aucune énergie n'est nécessaire. Dans le jeu, le piège électrique consomme 3 et la tronçonneuse mécanique 5."
+    },
+    "DefensesExpanded.config.NailGunTurret3.PowerPerHit": {
+      "en": "How much extra power a Nail Gun Turret III uses on each strike.",
+      "zh": "射钉炮塔·三级每次攻击额外消耗的电量。",
+      "text": "Énergie supplémentaire que la tourelle cloueuse III consomme à chaque coup."
+    },
+    "DefensesExpanded.config.NailGunTurret3.ShutsDownBelow": {
+      "en": "When a Nail Gun Turret III's health falls below this share, it stops working until you repair it. 0.5 is half its health. 0 keeps it working until it breaks. The game's Mechanical Chainsaw uses 0.5.",
+      "zh": "射钉炮塔·三级的耐久低于这个比例时会停止工作，直到修好为止。0.5 表示一半耐久。0 表示一直工作到损坏。游戏里的机械电锯是 0.5。",
+      "text": "Quand la vie de la tourelle cloueuse III passe sous cette proportion, elle s'arrête jusqu'à ce que vous la répariez. 0.5 correspond à la moitié de sa vie. À 0, elle fonctionne jusqu'à ce qu'elle casse. Dans le jeu, la tronçonneuse mécanique utilise 0.5."
+    },
+    "DefensesExpanded.config.SpikePlate.Health": {
+      "en": "How much damage a Spike Plate takes before it breaks. The game's Sandbags have 600 and its Spike Barrier 200.",
+      "zh": "钉板被打坏前能承受多少伤害。游戏里的沙包是 600，尖刺障碍是 200。",
+      "text": "Dégâts que la planche à pointes encaisse avant de casser. Dans le jeu, les sacs de sable ont 600 et la barrière à pointes 200."
+    },
+    "DefensesExpanded.config.SpikePlate.Materials": {
+      "en": "What it takes to craft a Spike Plate Package, written as item id:count pairs separated by commas. 20004 is Scrap Metal and 20361 Iron Rod. Up to 7 different items and up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
+      "zh": "制作钉板包裹所需的材料，写成「物品id:数量」，用逗号隔开。20004 是铁皮，20361 是铁棍。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
+      "text": "Ce que demande la fabrication du colis (planche à pointes), écrit en paires id d'objet:nombre séparées par des virgules. 20004 est la ferraille et 20361 la barre de fer. Jusqu'à 7 objets différents, jusqu'à 99 de chaque. Une liste que le jeu ne peut pas utiliser (objet inconnu ou mêmes matériaux qu'une autre recette) est remplacée par celle par défaut, et LogOutput.log dit pourquoi."
+    },
+    "DefensesExpanded.config.SpikePlate.RepairPerPart": {
+      "en": "How much health one Repair Parts puts back on a Spike Plate. The game's Sandbags get 200 and its Spike Barrier 50.",
+      "zh": "每个维修零件能为钉板恢复多少耐久。游戏里的沙包是 200，尖刺障碍是 50。",
+      "text": "Vie rendue à la planche à pointes par une pièce de réparation. Dans le jeu, les sacs de sable reçoivent 200 et la barrière à pointes 50."
+    },
+    "DefensesExpanded.config.SpikePlate.RepairCostRatio": {
+      "en": "How many Repair Parts it takes to fix a broken Spike Plate, as a share of what it costs to craft. 0.5 is half. The game uses 0.5 for its Sandbags and 0.8 for its Mechanical Chainsaw.",
+      "zh": "把完全损坏的钉板修好要用多少维修零件，按制作材料的比例算。0.5 表示一半。游戏里的沙包是 0.5，机械电锯是 0.8。",
+      "text": "Nombre de pièces de réparation nécessaires pour réparer une planche à pointes cassée, en proportion du coût de fabrication. 0.5 correspond à la moitié. Le jeu utilise 0.5 pour ses sacs de sable et 0.8 pour sa tronçonneuse mécanique."
+    },
+    "DefensesExpanded.config.SpikePlate.SiegePoints": {
+      "en": "How much each Spike Plate adds to the size of the next siege: the more defenses you build, the more zombies come. The game counts its Sandbags as 1 and its Mechanical Chainsaw as 6.",
+      "zh": "每个钉板让下一次围攻增加多少规模：防御设施越多，来的丧尸越多。游戏里的沙包算 1，机械电锯算 6。",
+      "text": "Ce que chaque planche à pointes ajoute à la taille du prochain siège : plus vous construisez de défenses, plus il vient de zombies. Le jeu compte 1 pour ses sacs de sable et 6 pour sa tronçonneuse mécanique."
+    },
+    "DefensesExpanded.config.SpikePlate.UnlockLevel": {
+      "en": "The Defense skill level you need before you can craft a Spike Plate. 0 needs no level. The game's Electric Trap needs level 3 and its Mechanical Chainsaw level 4.",
+      "zh": "需要防御技能达到几级才能制作钉板。0 表示不需要等级。游戏里的电网需要 3 级，机械电锯需要 4 级。",
+      "text": "Niveau de la compétence Défense requis pour fabriquer une planche à pointes. À 0, aucun niveau requis. Dans le jeu, le piège électrique demande le niveau 3 et la tronçonneuse mécanique le niveau 4."
+    },
+    "DefensesExpanded.config.SpikePlate.Damage": {
+      "en": "How much damage a Spike Plate does to each zombie it strikes. The game's Electric Trap does 2 and its Mechanical Chainsaw 12.",
+      "zh": "钉板每次对命中的每只丧尸造成多少伤害。游戏里的电网是 2，机械电锯是 12。",
+      "text": "Dégâts que la planche à pointes inflige à chaque zombie touché. Dans le jeu, le piège électrique inflige 2 et la tronçonneuse mécanique 12."
+    },
+    "DefensesExpanded.config.SpikePlate.AttackInterval": {
+      "en": "Seconds between a Spike Plate's strikes.",
+      "zh": "钉板两次攻击之间隔几秒。",
+      "text": "Secondes entre deux coups de la planche à pointes."
+    },
+    "DefensesExpanded.config.SpikePlate.AttackRange": {
+      "en": "How close a zombie has to be for a Spike Plate to strike it, in meters.",
+      "zh": "丧尸离钉板多远以内会被攻击，单位是米。",
+      "text": "Distance à laquelle la planche à pointes frappe un zombie, en mètres."
+    },
+    "DefensesExpanded.config.SpikePlate.MaxTargets": {
+      "en": "How many zombies a Spike Plate strikes at once.",
+      "zh": "钉板一次最多攻击几只丧尸。",
+      "text": "Nombre de zombies que la planche à pointes frappe à la fois."
+    },
+    "DefensesExpanded.config.SpikePlate.UpgradeMaterials": {
+      "en": "What it takes to upgrade a placed Spike Plate into a Spike Plate II, written as item id:count pairs separated by commas. 20004 is Scrap Metal and 20361 Iron Rod. Up to 7 different items and up to 99 of each. The game takes no Repair Parts for an upgrade. A list the game cannot use (an unknown item, or Repair Parts) falls back to the default, and LogOutput.log says why.",
+      "zh": "把已摆放的钉板升级成钉板·二级所需的材料，写成「物品id:数量」，用逗号隔开。20004 是铁皮，20361 是铁棍。最多 7 种物品，每种最多 99 个。游戏升级不收维修零件。游戏用不了的清单（物品不存在，或含有维修零件）会改用默认值，原因写在 LogOutput.log 里。",
+      "text": "Ce qu'il faut pour faire passer une planche à pointes déjà posée au niveau II, écrit en paires id d'objet:nombre séparées par des virgules. 20004 est la ferraille et 20361 la barre de fer. Jusqu'à 7 objets différents, jusqu'à 99 de chaque. Le jeu n'accepte pas les pièces de réparation pour une amélioration. Une liste que le jeu ne peut pas utiliser (objet inconnu ou pièces de réparation) est remplacée par celle par défaut, et LogOutput.log dit pourquoi."
+    },
+    "DefensesExpanded.config.SpikePlate2.Health": {
+      "en": "How much damage a Spike Plate II takes before it breaks. The game's Sandbags have 600 and its Spike Barrier 200.",
+      "zh": "钉板·二级被打坏前能承受多少伤害。游戏里的沙包是 600，尖刺障碍是 200。",
+      "text": "Dégâts que la planche à pointes II encaisse avant de casser. Dans le jeu, les sacs de sable ont 600 et la barrière à pointes 200."
+    },
+    "DefensesExpanded.config.SpikePlate2.Materials": {
+      "en": "What it takes to craft a Spike Plate II Package, written as item id:count pairs separated by commas. 20004 is Scrap Metal and 20361 Iron Rod. Up to 7 different items and up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
+      "zh": "制作钉板·二级包裹所需的材料，写成「物品id:数量」，用逗号隔开。20004 是铁皮，20361 是铁棍。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
+      "text": "Ce que demande la fabrication du colis (planche à pointes II), écrit en paires id d'objet:nombre séparées par des virgules. 20004 est la ferraille et 20361 la barre de fer. Jusqu'à 7 objets différents, jusqu'à 99 de chaque. Une liste que le jeu ne peut pas utiliser (objet inconnu ou mêmes matériaux qu'une autre recette) est remplacée par celle par défaut, et LogOutput.log dit pourquoi."
+    },
+    "DefensesExpanded.config.SpikePlate2.RepairPerPart": {
+      "en": "How much health one Repair Parts puts back on a Spike Plate II. The game's Sandbags get 200 and its Spike Barrier 50.",
+      "zh": "每个维修零件能为钉板·二级恢复多少耐久。游戏里的沙包是 200，尖刺障碍是 50。",
+      "text": "Vie rendue à la planche à pointes II par une pièce de réparation. Dans le jeu, les sacs de sable reçoivent 200 et la barrière à pointes 50."
+    },
+    "DefensesExpanded.config.SpikePlate2.RepairCostRatio": {
+      "en": "How many Repair Parts it takes to fix a broken Spike Plate II, as a share of what it costs to craft. 0.5 is half. The game uses 0.5 for its Sandbags and 0.8 for its Mechanical Chainsaw.",
+      "zh": "把完全损坏的钉板·二级修好要用多少维修零件，按制作材料的比例算。0.5 表示一半。游戏里的沙包是 0.5，机械电锯是 0.8。",
+      "text": "Nombre de pièces de réparation nécessaires pour réparer une planche à pointes II cassée, en proportion du coût de fabrication. 0.5 correspond à la moitié. Le jeu utilise 0.5 pour ses sacs de sable et 0.8 pour sa tronçonneuse mécanique."
+    },
+    "DefensesExpanded.config.SpikePlate2.SiegePoints": {
+      "en": "How much each Spike Plate II adds to the size of the next siege: the more defenses you build, the more zombies come. The game counts its Sandbags as 1 and its Mechanical Chainsaw as 6.",
+      "zh": "每个钉板·二级让下一次围攻增加多少规模：防御设施越多，来的丧尸越多。游戏里的沙包算 1，机械电锯算 6。",
+      "text": "Ce que chaque planche à pointes II ajoute à la taille du prochain siège : plus vous construisez de défenses, plus il vient de zombies. Le jeu compte 1 pour ses sacs de sable et 6 pour sa tronçonneuse mécanique."
+    },
+    "DefensesExpanded.config.SpikePlate2.UnlockLevel": {
+      "en": "The Defense skill level you need before you can craft a Spike Plate II or upgrade a defense into one. 0 needs no level. The game's Level II defenses need level 4 to 6.",
+      "zh": "需要防御技能达到几级才能制作钉板·二级，或把防御设施升级成钉板·二级。0 表示不需要等级。游戏里的二级防御设施需要 4 到 6 级。",
+      "text": "Niveau de la compétence Défense requis pour fabriquer une planche à pointes II ou améliorer une défense en planche à pointes II. À 0, aucun niveau requis. Dans le jeu, les défenses de niveau II demandent un niveau de 4 à 6."
+    },
+    "DefensesExpanded.config.SpikePlate2.Damage": {
+      "en": "How much damage a Spike Plate II does to each zombie it strikes. The game's Electric Trap does 2 and its Mechanical Chainsaw 12.",
+      "zh": "钉板·二级每次对命中的每只丧尸造成多少伤害。游戏里的电网是 2，机械电锯是 12。",
+      "text": "Dégâts que la planche à pointes II inflige à chaque zombie touché. Dans le jeu, le piège électrique inflige 2 et la tronçonneuse mécanique 12."
+    },
+    "DefensesExpanded.config.SpikePlate2.AttackInterval": {
+      "en": "Seconds between a Spike Plate II's strikes.",
+      "zh": "钉板·二级两次攻击之间隔几秒。",
+      "text": "Secondes entre deux coups de la planche à pointes II."
+    },
+    "DefensesExpanded.config.SpikePlate2.AttackRange": {
+      "en": "How close a zombie has to be for a Spike Plate II to strike it, in meters.",
+      "zh": "丧尸离钉板·二级多远以内会被攻击，单位是米。",
+      "text": "Distance à laquelle la planche à pointes II frappe un zombie, en mètres."
+    },
+    "DefensesExpanded.config.SpikePlate2.MaxTargets": {
+      "en": "How many zombies a Spike Plate II strikes at once.",
+      "zh": "钉板·二级一次最多攻击几只丧尸。",
+      "text": "Nombre de zombies que la planche à pointes II frappe à la fois."
+    },
+    "DefensesExpanded.config.SpikePlate2.UpgradeMaterials": {
+      "en": "What it takes to upgrade a placed Spike Plate II into a Spike Plate III, written as item id:count pairs separated by commas. 20360 is Fine Sheet Metal and 20385 Barbed Steel Strap. Up to 7 different items and up to 99 of each. The game takes no Repair Parts for an upgrade. A list the game cannot use (an unknown item, or Repair Parts) falls back to the default, and LogOutput.log says why.",
+      "zh": "把已摆放的钉板·二级升级成钉板·三级所需的材料，写成「物品id:数量」，用逗号隔开。20360 是精致铁皮，20385 是带刺钢带。最多 7 种物品，每种最多 99 个。游戏升级不收维修零件。游戏用不了的清单（物品不存在，或含有维修零件）会改用默认值，原因写在 LogOutput.log 里。",
+      "text": "Ce qu'il faut pour faire passer une planche à pointes II déjà posée au niveau III, écrit en paires id d'objet:nombre séparées par des virgules. 20360 est la tôle de qualité et 20385 la bande d'acier barbelée. Jusqu'à 7 objets différents, jusqu'à 99 de chaque. Le jeu n'accepte pas les pièces de réparation pour une amélioration. Une liste que le jeu ne peut pas utiliser (objet inconnu ou pièces de réparation) est remplacée par celle par défaut, et LogOutput.log dit pourquoi."
+    },
+    "DefensesExpanded.config.SpikePlate3.Health": {
+      "en": "How much damage a Spike Plate III takes before it breaks. The game's Sandbags have 600 and its Spike Barrier 200.",
+      "zh": "钉板·三级被打坏前能承受多少伤害。游戏里的沙包是 600，尖刺障碍是 200。",
+      "text": "Dégâts que la planche à pointes III encaisse avant de casser. Dans le jeu, les sacs de sable ont 600 et la barrière à pointes 200."
+    },
+    "DefensesExpanded.config.SpikePlate3.Materials": {
+      "en": "What it takes to craft a Spike Plate III Package, written as item id:count pairs separated by commas. 20004 is Scrap Metal, 20361 Iron Rod, 20360 Fine Sheet Metal and 20385 Barbed Steel Strap. Up to 7 different items and up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
+      "zh": "制作钉板·三级包裹所需的材料，写成「物品id:数量」，用逗号隔开。20004 是铁皮，20361 是铁棍，20360 是精致铁皮，20385 是带刺钢带。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
+      "text": "Ce que demande la fabrication du colis (planche à pointes III), écrit en paires id d'objet:nombre séparées par des virgules. 20004 est la ferraille, 20361 la barre de fer, 20360 la tôle de qualité et 20385 la bande d'acier barbelée. Jusqu'à 7 objets différents, jusqu'à 99 de chaque. Une liste que le jeu ne peut pas utiliser (objet inconnu ou mêmes matériaux qu'une autre recette) est remplacée par celle par défaut, et LogOutput.log dit pourquoi."
+    },
+    "DefensesExpanded.config.SpikePlate3.RepairPerPart": {
+      "en": "How much health one Repair Parts puts back on a Spike Plate III. The game's Sandbags get 200 and its Spike Barrier 50.",
+      "zh": "每个维修零件能为钉板·三级恢复多少耐久。游戏里的沙包是 200，尖刺障碍是 50。",
+      "text": "Vie rendue à la planche à pointes III par une pièce de réparation. Dans le jeu, les sacs de sable reçoivent 200 et la barrière à pointes 50."
+    },
+    "DefensesExpanded.config.SpikePlate3.RepairCostRatio": {
+      "en": "How many Repair Parts it takes to fix a broken Spike Plate III, as a share of what it costs to craft. 0.5 is half. The game uses 0.5 for its Sandbags and 0.8 for its Mechanical Chainsaw.",
+      "zh": "把完全损坏的钉板·三级修好要用多少维修零件，按制作材料的比例算。0.5 表示一半。游戏里的沙包是 0.5，机械电锯是 0.8。",
+      "text": "Nombre de pièces de réparation nécessaires pour réparer une planche à pointes III cassée, en proportion du coût de fabrication. 0.5 correspond à la moitié. Le jeu utilise 0.5 pour ses sacs de sable et 0.8 pour sa tronçonneuse mécanique."
+    },
+    "DefensesExpanded.config.SpikePlate3.SiegePoints": {
+      "en": "How much each Spike Plate III adds to the size of the next siege: the more defenses you build, the more zombies come. The game counts its Sandbags as 1 and its Mechanical Chainsaw as 6.",
+      "zh": "每个钉板·三级让下一次围攻增加多少规模：防御设施越多，来的丧尸越多。游戏里的沙包算 1，机械电锯算 6。",
+      "text": "Ce que chaque planche à pointes III ajoute à la taille du prochain siège : plus vous construisez de défenses, plus il vient de zombies. Le jeu compte 1 pour ses sacs de sable et 6 pour sa tronçonneuse mécanique."
+    },
+    "DefensesExpanded.config.SpikePlate3.UnlockLevel": {
+      "en": "The Defense skill level you need before you can craft a Spike Plate III or upgrade a defense into one. 0 needs no level. The game's Level III defenses need level 6 to 8.",
+      "zh": "需要防御技能达到几级才能制作钉板·三级，或把防御设施升级成钉板·三级。0 表示不需要等级。游戏里的三级防御设施需要 6 到 8 级。",
+      "text": "Niveau de la compétence Défense requis pour fabriquer une planche à pointes III ou améliorer une défense en planche à pointes III. À 0, aucun niveau requis. Dans le jeu, les défenses de niveau III demandent un niveau de 6 à 8."
+    },
+    "DefensesExpanded.config.SpikePlate3.Damage": {
+      "en": "How much damage a Spike Plate III does to each zombie it strikes. The game's Electric Trap does 2 and its Mechanical Chainsaw 12.",
+      "zh": "钉板·三级每次对命中的每只丧尸造成多少伤害。游戏里的电网是 2，机械电锯是 12。",
+      "text": "Dégâts que la planche à pointes III inflige à chaque zombie touché. Dans le jeu, le piège électrique inflige 2 et la tronçonneuse mécanique 12."
+    },
+    "DefensesExpanded.config.SpikePlate3.AttackInterval": {
+      "en": "Seconds between a Spike Plate III's strikes.",
+      "zh": "钉板·三级两次攻击之间隔几秒。",
+      "text": "Secondes entre deux coups de la planche à pointes III."
+    },
+    "DefensesExpanded.config.SpikePlate3.AttackRange": {
+      "en": "How close a zombie has to be for a Spike Plate III to strike it, in meters.",
+      "zh": "丧尸离钉板·三级多远以内会被攻击，单位是米。",
+      "text": "Distance à laquelle la planche à pointes III frappe un zombie, en mètres."
+    },
+    "DefensesExpanded.config.SpikePlate3.MaxTargets": {
+      "en": "How many zombies a Spike Plate III strikes at once.",
+      "zh": "钉板·三级一次最多攻击几只丧尸。",
+      "text": "Nombre de zombies que la planche à pointes III frappe à la fois."
+    },
+    "DefensesExpanded.config.TeslaCoil.Health": {
+      "en": "How much damage a Tesla Coil takes before it breaks. The game's Sandbags have 600 and its Spike Barrier 200.",
+      "zh": "特斯拉线圈被打坏前能承受多少伤害。游戏里的沙包是 600，尖刺障碍是 200。",
+      "text": "Dégâts que la bobine Tesla encaisse avant de casser. Dans le jeu, les sacs de sable ont 600 et la barrière à pointes 200."
+    },
+    "DefensesExpanded.config.TeslaCoil.Materials": {
+      "en": "What it takes to craft a Tesla Coil Package, written as item id:count pairs separated by commas. 20210 is Electronic Components, 20104 Wire and 20004 Scrap Metal. Up to 7 different items and up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
+      "zh": "制作特斯拉线圈包裹所需的材料，写成「物品id:数量」，用逗号隔开。20210 是电器元件，20104 是铁丝，20004 是铁皮。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
+      "text": "Ce que demande la fabrication du colis (bobine Tesla), écrit en paires id d'objet:nombre séparées par des virgules. 20210 correspond aux composants électroniques, 20104 au fil de fer et 20004 à la ferraille. Jusqu'à 7 objets différents, jusqu'à 99 de chaque. Une liste que le jeu ne peut pas utiliser (objet inconnu ou mêmes matériaux qu'une autre recette) est remplacée par celle par défaut, et LogOutput.log dit pourquoi."
+    },
+    "DefensesExpanded.config.TeslaCoil.RepairPerPart": {
+      "en": "How much health one Repair Parts puts back on a Tesla Coil. The game's Sandbags get 200 and its Spike Barrier 50.",
+      "zh": "每个维修零件能为特斯拉线圈恢复多少耐久。游戏里的沙包是 200，尖刺障碍是 50。",
+      "text": "Vie rendue à la bobine Tesla par une pièce de réparation. Dans le jeu, les sacs de sable reçoivent 200 et la barrière à pointes 50."
+    },
+    "DefensesExpanded.config.TeslaCoil.RepairCostRatio": {
+      "en": "How many Repair Parts it takes to fix a broken Tesla Coil, as a share of what it costs to craft. 0.5 is half. The game uses 0.5 for its Sandbags and 0.8 for its Mechanical Chainsaw.",
+      "zh": "把完全损坏的特斯拉线圈修好要用多少维修零件，按制作材料的比例算。0.5 表示一半。游戏里的沙包是 0.5，机械电锯是 0.8。",
+      "text": "Nombre de pièces de réparation nécessaires pour réparer une bobine Tesla cassée, en proportion du coût de fabrication. 0.5 correspond à la moitié. Le jeu utilise 0.5 pour ses sacs de sable et 0.8 pour sa tronçonneuse mécanique."
+    },
+    "DefensesExpanded.config.TeslaCoil.SiegePoints": {
+      "en": "How much each Tesla Coil adds to the size of the next siege: the more defenses you build, the more zombies come. The game counts its Sandbags as 1 and its Mechanical Chainsaw as 6.",
+      "zh": "每个特斯拉线圈让下一次围攻增加多少规模：防御设施越多，来的丧尸越多。游戏里的沙包算 1，机械电锯算 6。",
+      "text": "Ce que chaque bobine Tesla ajoute à la taille du prochain siège : plus vous construisez de défenses, plus il vient de zombies. Le jeu compte 1 pour ses sacs de sable et 6 pour sa tronçonneuse mécanique."
+    },
+    "DefensesExpanded.config.TeslaCoil.UnlockLevel": {
+      "en": "The Defense skill level you need before you can craft a Tesla Coil. 0 needs no level. The game's Electric Trap needs level 3 and its Mechanical Chainsaw level 4.",
+      "zh": "需要防御技能达到几级才能制作特斯拉线圈。0 表示不需要等级。游戏里的电网需要 3 级，机械电锯需要 4 级。",
+      "text": "Niveau de la compétence Défense requis pour fabriquer une bobine Tesla. À 0, aucun niveau requis. Dans le jeu, le piège électrique demande le niveau 3 et la tronçonneuse mécanique le niveau 4."
+    },
+    "DefensesExpanded.config.TeslaCoil.Damage": {
+      "en": "How much damage a Tesla Coil does to each zombie it strikes. The game's Electric Trap does 2 and its Mechanical Chainsaw 12.",
+      "zh": "特斯拉线圈每次对命中的每只丧尸造成多少伤害。游戏里的电网是 2，机械电锯是 12。",
+      "text": "Dégâts que la bobine Tesla inflige à chaque zombie touché. Dans le jeu, le piège électrique inflige 2 et la tronçonneuse mécanique 12."
+    },
+    "DefensesExpanded.config.TeslaCoil.AttackInterval": {
+      "en": "Seconds between a Tesla Coil's strikes.",
+      "zh": "特斯拉线圈两次攻击之间隔几秒。",
+      "text": "Secondes entre deux coups de la bobine Tesla."
+    },
+    "DefensesExpanded.config.TeslaCoil.AttackRange": {
+      "en": "How close a zombie has to be for a Tesla Coil to strike it, in meters.",
+      "zh": "丧尸离特斯拉线圈多远以内会被攻击，单位是米。",
+      "text": "Distance à laquelle la bobine Tesla frappe un zombie, en mètres."
+    },
+    "DefensesExpanded.config.TeslaCoil.MaxTargets": {
+      "en": "How many zombies a Tesla Coil strikes at once.",
+      "zh": "特斯拉线圈一次最多攻击几只丧尸。",
+      "text": "Nombre de zombies que la bobine Tesla frappe à la fois."
+    },
+    "DefensesExpanded.config.TeslaCoil.SlowPercent": {
+      "en": "How much a Tesla Coil slows each zombie it strikes, both its walking and its attacks, in percent. 0 means no slowing. The game's Electric Trap slows walking by 30 and attacks by 50.",
+      "zh": "被特斯拉线圈击中的丧尸走路和攻击都慢多少，单位是百分比。0 表示不减速。游戏里的电网让走路慢 30，攻击慢 50。",
+      "text": "Ralentissement que la bobine Tesla inflige à chaque zombie touché, pour sa marche et ses attaques, en pourcentage. À 0, aucun ralentissement. Dans le jeu, le piège électrique ralentit la marche de 30 et les attaques de 50."
+    },
+    "DefensesExpanded.config.TeslaCoil.SlowSeconds": {
+      "en": "How many seconds the slow from a Tesla Coil lasts.",
+      "zh": "特斯拉线圈的减速效果持续几秒。",
+      "text": "Durée du ralentissement causé par la bobine Tesla, en secondes."
+    },
+    "DefensesExpanded.config.TeslaCoil.PowerCost": {
+      "en": "How much power a Tesla Coil draws. Without power it does not strike. 0 means it works with no power at all. The game's Electric Trap draws 3 and its Mechanical Chainsaw 5.",
+      "zh": "特斯拉线圈的耗电量。没有电时不会攻击。0 表示完全不用电也能工作。游戏里的电网耗电 3，机械电锯耗电 5。",
+      "text": "Énergie que consomme la bobine Tesla. Sans énergie, pas d'attaque. À 0, aucune énergie n'est nécessaire. Dans le jeu, le piège électrique consomme 3 et la tronçonneuse mécanique 5."
+    },
+    "DefensesExpanded.config.TeslaCoil.PowerPerHit": {
+      "en": "How much extra power a Tesla Coil uses on each strike.",
+      "zh": "特斯拉线圈每次攻击额外消耗的电量。",
+      "text": "Énergie supplémentaire que la bobine Tesla consomme à chaque coup."
+    },
+    "DefensesExpanded.config.TeslaCoil.ShutsDownBelow": {
+      "en": "When a Tesla Coil's health falls below this share, it stops working until you repair it. 0.5 is half its health. 0 keeps it working until it breaks. The game's Mechanical Chainsaw uses 0.5.",
+      "zh": "特斯拉线圈的耐久低于这个比例时会停止工作，直到修好为止。0.5 表示一半耐久。0 表示一直工作到损坏。游戏里的机械电锯是 0.5。",
+      "text": "Quand la vie de la bobine Tesla passe sous cette proportion, elle s'arrête jusqu'à ce que vous la répariez. 0.5 correspond à la moitié de sa vie. À 0, elle fonctionne jusqu'à ce qu'elle casse. Dans le jeu, la tronçonneuse mécanique utilise 0.5."
+    },
+    "DefensesExpanded.config.TeslaCoil.UpgradeMaterials": {
+      "en": "What it takes to upgrade a placed Tesla Coil into a Tesla Coil II, written as item id:count pairs separated by commas. 20104 is Wire, 20210 Electronic Components and 20360 Fine Sheet Metal. Up to 7 different items and up to 99 of each. The game takes no Repair Parts for an upgrade. A list the game cannot use (an unknown item, or Repair Parts) falls back to the default, and LogOutput.log says why.",
+      "zh": "把已摆放的特斯拉线圈升级成特斯拉线圈·二级所需的材料，写成「物品id:数量」，用逗号隔开。20104 是铁丝，20210 是电器元件，20360 是精致铁皮。最多 7 种物品，每种最多 99 个。游戏升级不收维修零件。游戏用不了的清单（物品不存在，或含有维修零件）会改用默认值，原因写在 LogOutput.log 里。",
+      "text": "Ce qu'il faut pour faire passer une bobine Tesla déjà posée au niveau II, écrit en paires id d'objet:nombre séparées par des virgules. 20104 est le fil de fer, 20210 les composants électroniques et 20360 la tôle de qualité. Jusqu'à 7 objets différents, jusqu'à 99 de chaque. Le jeu n'accepte pas les pièces de réparation pour une amélioration. Une liste que le jeu ne peut pas utiliser (objet inconnu ou pièces de réparation) est remplacée par celle par défaut, et LogOutput.log dit pourquoi."
+    },
+    "DefensesExpanded.config.TeslaCoil2.Health": {
+      "en": "How much damage a Tesla Coil II takes before it breaks. The game's Sandbags have 600 and its Spike Barrier 200.",
+      "zh": "特斯拉线圈·二级被打坏前能承受多少伤害。游戏里的沙包是 600，尖刺障碍是 200。",
+      "text": "Dégâts que la bobine Tesla II encaisse avant de casser. Dans le jeu, les sacs de sable ont 600 et la barrière à pointes 200."
+    },
+    "DefensesExpanded.config.TeslaCoil2.Materials": {
+      "en": "What it takes to craft a Tesla Coil II Package, written as item id:count pairs separated by commas. 20210 is Electronic Components, 20104 Wire, 20004 Scrap Metal and 20360 Fine Sheet Metal. Up to 7 different items and up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
+      "zh": "制作特斯拉线圈·二级包裹所需的材料，写成「物品id:数量」，用逗号隔开。20210 是电器元件，20104 是铁丝，20004 是铁皮，20360 是精致铁皮。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
+      "text": "Ce que demande la fabrication du colis (bobine Tesla II), écrit en paires id d'objet:nombre séparées par des virgules. 20210 correspond aux composants électroniques, 20104 au fil de fer, 20004 à la ferraille et 20360 à la tôle de qualité. Jusqu'à 7 objets différents, jusqu'à 99 de chaque. Une liste que le jeu ne peut pas utiliser (objet inconnu ou mêmes matériaux qu'une autre recette) est remplacée par celle par défaut, et LogOutput.log dit pourquoi."
+    },
+    "DefensesExpanded.config.TeslaCoil2.RepairPerPart": {
+      "en": "How much health one Repair Parts puts back on a Tesla Coil II. The game's Sandbags get 200 and its Spike Barrier 50.",
+      "zh": "每个维修零件能为特斯拉线圈·二级恢复多少耐久。游戏里的沙包是 200，尖刺障碍是 50。",
+      "text": "Vie rendue à la bobine Tesla II par une pièce de réparation. Dans le jeu, les sacs de sable reçoivent 200 et la barrière à pointes 50."
+    },
+    "DefensesExpanded.config.TeslaCoil2.RepairCostRatio": {
+      "en": "How many Repair Parts it takes to fix a broken Tesla Coil II, as a share of what it costs to craft. 0.5 is half. The game uses 0.5 for its Sandbags and 0.8 for its Mechanical Chainsaw.",
+      "zh": "把完全损坏的特斯拉线圈·二级修好要用多少维修零件，按制作材料的比例算。0.5 表示一半。游戏里的沙包是 0.5，机械电锯是 0.8。",
+      "text": "Nombre de pièces de réparation nécessaires pour réparer une bobine Tesla II cassée, en proportion du coût de fabrication. 0.5 correspond à la moitié. Le jeu utilise 0.5 pour ses sacs de sable et 0.8 pour sa tronçonneuse mécanique."
+    },
+    "DefensesExpanded.config.TeslaCoil2.SiegePoints": {
+      "en": "How much each Tesla Coil II adds to the size of the next siege: the more defenses you build, the more zombies come. The game counts its Sandbags as 1 and its Mechanical Chainsaw as 6.",
+      "zh": "每个特斯拉线圈·二级让下一次围攻增加多少规模：防御设施越多，来的丧尸越多。游戏里的沙包算 1，机械电锯算 6。",
+      "text": "Ce que chaque bobine Tesla II ajoute à la taille du prochain siège : plus vous construisez de défenses, plus il vient de zombies. Le jeu compte 1 pour ses sacs de sable et 6 pour sa tronçonneuse mécanique."
+    },
+    "DefensesExpanded.config.TeslaCoil2.UnlockLevel": {
+      "en": "The Defense skill level you need before you can craft a Tesla Coil II or upgrade a defense into one. 0 needs no level. The game's Level II defenses need level 4 to 6.",
+      "zh": "需要防御技能达到几级才能制作特斯拉线圈·二级，或把防御设施升级成特斯拉线圈·二级。0 表示不需要等级。游戏里的二级防御设施需要 4 到 6 级。",
+      "text": "Niveau de la compétence Défense requis pour fabriquer une bobine Tesla II ou améliorer une défense en bobine Tesla II. À 0, aucun niveau requis. Dans le jeu, les défenses de niveau II demandent un niveau de 4 à 6."
+    },
+    "DefensesExpanded.config.TeslaCoil2.Damage": {
+      "en": "How much damage a Tesla Coil II does to each zombie it strikes. The game's Electric Trap does 2 and its Mechanical Chainsaw 12.",
+      "zh": "特斯拉线圈·二级每次对命中的每只丧尸造成多少伤害。游戏里的电网是 2，机械电锯是 12。",
+      "text": "Dégâts que la bobine Tesla II inflige à chaque zombie touché. Dans le jeu, le piège électrique inflige 2 et la tronçonneuse mécanique 12."
+    },
+    "DefensesExpanded.config.TeslaCoil2.AttackInterval": {
+      "en": "Seconds between a Tesla Coil II's strikes.",
+      "zh": "特斯拉线圈·二级两次攻击之间隔几秒。",
+      "text": "Secondes entre deux coups de la bobine Tesla II."
+    },
+    "DefensesExpanded.config.TeslaCoil2.AttackRange": {
+      "en": "How close a zombie has to be for a Tesla Coil II to strike it, in meters.",
+      "zh": "丧尸离特斯拉线圈·二级多远以内会被攻击，单位是米。",
+      "text": "Distance à laquelle la bobine Tesla II frappe un zombie, en mètres."
+    },
+    "DefensesExpanded.config.TeslaCoil2.MaxTargets": {
+      "en": "How many zombies a Tesla Coil II strikes at once.",
+      "zh": "特斯拉线圈·二级一次最多攻击几只丧尸。",
+      "text": "Nombre de zombies que la bobine Tesla II frappe à la fois."
+    },
+    "DefensesExpanded.config.TeslaCoil2.SlowPercent": {
+      "en": "How much a Tesla Coil II slows each zombie it strikes, both its walking and its attacks, in percent. 0 means no slowing. The game's Electric Trap slows walking by 30 and attacks by 50.",
+      "zh": "被特斯拉线圈·二级击中的丧尸走路和攻击都慢多少，单位是百分比。0 表示不减速。游戏里的电网让走路慢 30，攻击慢 50。",
+      "text": "Ralentissement que la bobine Tesla II inflige à chaque zombie touché, pour sa marche et ses attaques, en pourcentage. À 0, aucun ralentissement. Dans le jeu, le piège électrique ralentit la marche de 30 et les attaques de 50."
+    },
+    "DefensesExpanded.config.TeslaCoil2.SlowSeconds": {
+      "en": "How many seconds the slow from a Tesla Coil II lasts.",
+      "zh": "特斯拉线圈·二级的减速效果持续几秒。",
+      "text": "Durée du ralentissement causé par la bobine Tesla II, en secondes."
+    },
+    "DefensesExpanded.config.TeslaCoil2.PowerCost": {
+      "en": "How much power a Tesla Coil II draws. Without power it does not strike. 0 means it works with no power at all. The game's Electric Trap draws 3 and its Mechanical Chainsaw 5.",
+      "zh": "特斯拉线圈·二级的耗电量。没有电时不会攻击。0 表示完全不用电也能工作。游戏里的电网耗电 3，机械电锯耗电 5。",
+      "text": "Énergie que consomme la bobine Tesla II. Sans énergie, pas d'attaque. À 0, aucune énergie n'est nécessaire. Dans le jeu, le piège électrique consomme 3 et la tronçonneuse mécanique 5."
+    },
+    "DefensesExpanded.config.TeslaCoil2.PowerPerHit": {
+      "en": "How much extra power a Tesla Coil II uses on each strike.",
+      "zh": "特斯拉线圈·二级每次攻击额外消耗的电量。",
+      "text": "Énergie supplémentaire que la bobine Tesla II consomme à chaque coup."
+    },
+    "DefensesExpanded.config.TeslaCoil2.ShutsDownBelow": {
+      "en": "When a Tesla Coil II's health falls below this share, it stops working until you repair it. 0.5 is half its health. 0 keeps it working until it breaks. The game's Mechanical Chainsaw uses 0.5.",
+      "zh": "特斯拉线圈·二级的耐久低于这个比例时会停止工作，直到修好为止。0.5 表示一半耐久。0 表示一直工作到损坏。游戏里的机械电锯是 0.5。",
+      "text": "Quand la vie de la bobine Tesla II passe sous cette proportion, elle s'arrête jusqu'à ce que vous la répariez. 0.5 correspond à la moitié de sa vie. À 0, elle fonctionne jusqu'à ce qu'elle casse. Dans le jeu, la tronçonneuse mécanique utilise 0.5."
+    },
+    "DefensesExpanded.config.TeslaCoil2.UpgradeMaterials": {
+      "en": "What it takes to upgrade a placed Tesla Coil II into a Tesla Coil III, written as item id:count pairs separated by commas. 20210 is Electronic Components and 20380 High-Voltage Transformer. Up to 7 different items and up to 99 of each. The game takes no Repair Parts for an upgrade. A list the game cannot use (an unknown item, or Repair Parts) falls back to the default, and LogOutput.log says why.",
+      "zh": "把已摆放的特斯拉线圈·二级升级成特斯拉线圈·三级所需的材料，写成「物品id:数量」，用逗号隔开。20210 是电器元件，20380 是高压变压器。最多 7 种物品，每种最多 99 个。游戏升级不收维修零件。游戏用不了的清单（物品不存在，或含有维修零件）会改用默认值，原因写在 LogOutput.log 里。",
+      "text": "Ce qu'il faut pour faire passer une bobine Tesla II déjà posée au niveau III, écrit en paires id d'objet:nombre séparées par des virgules. 20210 correspond aux composants électroniques et 20380 au transformateur haute tension. Jusqu'à 7 objets différents, jusqu'à 99 de chaque. Le jeu n'accepte pas les pièces de réparation pour une amélioration. Une liste que le jeu ne peut pas utiliser (objet inconnu ou pièces de réparation) est remplacée par celle par défaut, et LogOutput.log dit pourquoi."
+    },
+    "DefensesExpanded.config.TeslaCoil3.Health": {
+      "en": "How much damage a Tesla Coil III takes before it breaks. The game's Sandbags have 600 and its Spike Barrier 200.",
+      "zh": "特斯拉线圈·三级被打坏前能承受多少伤害。游戏里的沙包是 600，尖刺障碍是 200。",
+      "text": "Dégâts que la bobine Tesla III encaisse avant de casser. Dans le jeu, les sacs de sable ont 600 et la barrière à pointes 200."
+    },
+    "DefensesExpanded.config.TeslaCoil3.Materials": {
+      "en": "What it takes to craft a Tesla Coil III Package, written as item id:count pairs separated by commas. 20210 is Electronic Components, 20104 Wire, 20004 Scrap Metal, 20360 Fine Sheet Metal and 20380 High-Voltage Transformer. Up to 7 different items and up to 99 of each. A list the game cannot use (an unknown item, or the same materials as another recipe) falls back to the default, and LogOutput.log says why.",
+      "zh": "制作特斯拉线圈·三级包裹所需的材料，写成「物品id:数量」，用逗号隔开。20210 是电器元件，20104 是铁丝，20004 是铁皮，20360 是精致铁皮，20380 是高压变压器。最多 7 种物品，每种最多 99 个。游戏用不了的清单（物品不存在，或和别的配方材料相同）会改用默认值，原因写在 LogOutput.log 里。",
+      "text": "Ce que demande la fabrication du colis (bobine Tesla III), écrit en paires id d'objet:nombre séparées par des virgules. 20210 correspond aux composants électroniques, 20104 au fil de fer, 20004 à la ferraille, 20360 à la tôle de qualité et 20380 au transformateur haute tension. Jusqu'à 7 objets différents, jusqu'à 99 de chaque. Une liste que le jeu ne peut pas utiliser (objet inconnu ou mêmes matériaux qu'une autre recette) est remplacée par celle par défaut, et LogOutput.log dit pourquoi."
+    },
+    "DefensesExpanded.config.TeslaCoil3.RepairPerPart": {
+      "en": "How much health one Repair Parts puts back on a Tesla Coil III. The game's Sandbags get 200 and its Spike Barrier 50.",
+      "zh": "每个维修零件能为特斯拉线圈·三级恢复多少耐久。游戏里的沙包是 200，尖刺障碍是 50。",
+      "text": "Vie rendue à la bobine Tesla III par une pièce de réparation. Dans le jeu, les sacs de sable reçoivent 200 et la barrière à pointes 50."
+    },
+    "DefensesExpanded.config.TeslaCoil3.RepairCostRatio": {
+      "en": "How many Repair Parts it takes to fix a broken Tesla Coil III, as a share of what it costs to craft. 0.5 is half. The game uses 0.5 for its Sandbags and 0.8 for its Mechanical Chainsaw.",
+      "zh": "把完全损坏的特斯拉线圈·三级修好要用多少维修零件，按制作材料的比例算。0.5 表示一半。游戏里的沙包是 0.5，机械电锯是 0.8。",
+      "text": "Nombre de pièces de réparation nécessaires pour réparer une bobine Tesla III cassée, en proportion du coût de fabrication. 0.5 correspond à la moitié. Le jeu utilise 0.5 pour ses sacs de sable et 0.8 pour sa tronçonneuse mécanique."
+    },
+    "DefensesExpanded.config.TeslaCoil3.SiegePoints": {
+      "en": "How much each Tesla Coil III adds to the size of the next siege: the more defenses you build, the more zombies come. The game counts its Sandbags as 1 and its Mechanical Chainsaw as 6.",
+      "zh": "每个特斯拉线圈·三级让下一次围攻增加多少规模：防御设施越多，来的丧尸越多。游戏里的沙包算 1，机械电锯算 6。",
+      "text": "Ce que chaque bobine Tesla III ajoute à la taille du prochain siège : plus vous construisez de défenses, plus il vient de zombies. Le jeu compte 1 pour ses sacs de sable et 6 pour sa tronçonneuse mécanique."
+    },
+    "DefensesExpanded.config.TeslaCoil3.UnlockLevel": {
+      "en": "The Defense skill level you need before you can craft a Tesla Coil III or upgrade a defense into one. 0 needs no level. The game's Level III defenses need level 6 to 8.",
+      "zh": "需要防御技能达到几级才能制作特斯拉线圈·三级，或把防御设施升级成特斯拉线圈·三级。0 表示不需要等级。游戏里的三级防御设施需要 6 到 8 级。",
+      "text": "Niveau de la compétence Défense requis pour fabriquer une bobine Tesla III ou améliorer une défense en bobine Tesla III. À 0, aucun niveau requis. Dans le jeu, les défenses de niveau III demandent un niveau de 6 à 8."
+    },
+    "DefensesExpanded.config.TeslaCoil3.Damage": {
+      "en": "How much damage a Tesla Coil III does to each zombie it strikes. The game's Electric Trap does 2 and its Mechanical Chainsaw 12.",
+      "zh": "特斯拉线圈·三级每次对命中的每只丧尸造成多少伤害。游戏里的电网是 2，机械电锯是 12。",
+      "text": "Dégâts que la bobine Tesla III inflige à chaque zombie touché. Dans le jeu, le piège électrique inflige 2 et la tronçonneuse mécanique 12."
+    },
+    "DefensesExpanded.config.TeslaCoil3.AttackInterval": {
+      "en": "Seconds between a Tesla Coil III's strikes.",
+      "zh": "特斯拉线圈·三级两次攻击之间隔几秒。",
+      "text": "Secondes entre deux coups de la bobine Tesla III."
+    },
+    "DefensesExpanded.config.TeslaCoil3.AttackRange": {
+      "en": "How close a zombie has to be for a Tesla Coil III to strike it, in meters.",
+      "zh": "丧尸离特斯拉线圈·三级多远以内会被攻击，单位是米。",
+      "text": "Distance à laquelle la bobine Tesla III frappe un zombie, en mètres."
+    },
+    "DefensesExpanded.config.TeslaCoil3.MaxTargets": {
+      "en": "How many zombies a Tesla Coil III strikes at once.",
+      "zh": "特斯拉线圈·三级一次最多攻击几只丧尸。",
+      "text": "Nombre de zombies que la bobine Tesla III frappe à la fois."
+    },
+    "DefensesExpanded.config.TeslaCoil3.SlowPercent": {
+      "en": "How much a Tesla Coil III slows each zombie it strikes, both its walking and its attacks, in percent. 0 means no slowing. The game's Electric Trap slows walking by 30 and attacks by 50.",
+      "zh": "被特斯拉线圈·三级击中的丧尸走路和攻击都慢多少，单位是百分比。0 表示不减速。游戏里的电网让走路慢 30，攻击慢 50。",
+      "text": "Ralentissement que la bobine Tesla III inflige à chaque zombie touché, pour sa marche et ses attaques, en pourcentage. À 0, aucun ralentissement. Dans le jeu, le piège électrique ralentit la marche de 30 et les attaques de 50."
+    },
+    "DefensesExpanded.config.TeslaCoil3.SlowSeconds": {
+      "en": "How many seconds the slow from a Tesla Coil III lasts.",
+      "zh": "特斯拉线圈·三级的减速效果持续几秒。",
+      "text": "Durée du ralentissement causé par la bobine Tesla III, en secondes."
+    },
+    "DefensesExpanded.config.TeslaCoil3.PowerCost": {
+      "en": "How much power a Tesla Coil III draws. Without power it does not strike. 0 means it works with no power at all. The game's Electric Trap draws 3 and its Mechanical Chainsaw 5.",
+      "zh": "特斯拉线圈·三级的耗电量。没有电时不会攻击。0 表示完全不用电也能工作。游戏里的电网耗电 3，机械电锯耗电 5。",
+      "text": "Énergie que consomme la bobine Tesla III. Sans énergie, pas d'attaque. À 0, aucune énergie n'est nécessaire. Dans le jeu, le piège électrique consomme 3 et la tronçonneuse mécanique 5."
+    },
+    "DefensesExpanded.config.TeslaCoil3.PowerPerHit": {
+      "en": "How much extra power a Tesla Coil III uses on each strike.",
+      "zh": "特斯拉线圈·三级每次攻击额外消耗的电量。",
+      "text": "Énergie supplémentaire que la bobine Tesla III consomme à chaque coup."
+    },
+    "DefensesExpanded.config.TeslaCoil3.ShutsDownBelow": {
+      "en": "When a Tesla Coil III's health falls below this share, it stops working until you repair it. 0.5 is half its health. 0 keeps it working until it breaks. The game's Mechanical Chainsaw uses 0.5.",
+      "zh": "特斯拉线圈·三级的耐久低于这个比例时会停止工作，直到修好为止。0.5 表示一半耐久。0 表示一直工作到损坏。游戏里的机械电锯是 0.5。",
+      "text": "Quand la vie de la bobine Tesla III passe sous cette proportion, elle s'arrête jusqu'à ce que vous la répariez. 0.5 correspond à la moitié de sa vie. À 0, elle fonctionne jusqu'à ce qu'elle casse. Dans le jeu, la tronçonneuse mécanique utilise 0.5."
+    },
+    "DefensesExpanded.config.Uninstall.UninstallPrep": {
+      "en": "Turn this on before you remove Defenses Expanded, then load your save. Every Concrete Barrier, Heavy Coiled Wire, Spike Plate, Nail Gun Turret and Tesla Coil Package, at every level, turns into the package of the game defense it is based on (Sandbags, Spike Barrier, Mechanical Chainsaw or Electric Trap, or the game's Level II or III defense of the same kind). That covers your bags, storage, the floor and every other place in the save. Placed defenses are always saved as those game defenses, so they need nothing. Then save the game, quit, and delete DefensesExpanded.dll. LogOutput.log lists what was changed. Turning this off again does not change the packages back.",
+      "zh": "移除防御扩展模组之前请先打开此项，然后读取存档。每个混凝土路障、重型蛇腹刺网、钉板、射钉炮塔和特斯拉线圈包裹（每个等级都算）都会变成它所仿照的游戏防御设施（沙包、尖刺障碍、机械电锯或电网，或同类的游戏二级、三级防御设施）的包裹，背包、储物、地上和存档里的其他地点都包括在内。已摆放的防御设施本来就按这些游戏防御设施保存，不用处理。然后存档、退出游戏，再删除 DefensesExpanded.dll。改了哪些东西写在 LogOutput.log 里。之后再关掉此项，包裹也不会变回来。",
+      "text": "Activez ceci avant de retirer Defenses Expanded, puis chargez votre sauvegarde. Chaque colis de barrière en béton, de gros rouleau de barbelés, de planche à pointes, de tourelle cloueuse et de bobine Tesla, quel que soit son niveau, devient le colis de la défense du jeu dont il est tiré (sacs de sable, barrière à pointes, tronçonneuse mécanique ou piège électrique, ou la défense du jeu du même type de niveau II ou III). Cela vaut pour vos sacs, vos rangements, le sol et tous les autres endroits de la sauvegarde. Les défenses posées sont toujours enregistrées comme ces défenses du jeu : rien à faire. Ensuite, enregistrez la partie, quittez et supprimez DefensesExpanded.dll. LogOutput.log liste ce qui a changé. Désactiver ceci ne rend pas les colis d'avant."
+    },
+    "DefensesExpanded.config.Upgrades.Enabled": {
+      "en": "Lets a placed Concrete Barrier, Heavy Coiled Wire, Spike Plate, Nail Gun Turret or Tesla Coil be upgraded to Level II and then Level III, the same way as the game's defenses, and lets you craft Level II and III at the workbench. When off, they can't be upgraded and only Level I can be crafted. Level II and III defenses you already have stay as they are. Like the game's upgrades, this only works in a save started on Survival Log 1.2 or later.",
+      "zh": "可以像游戏里的防御设施一样，把已摆放的混凝土路障、重型蛇腹刺网、钉板、射钉炮塔或特斯拉线圈升到二级，再升到三级，也可以在工作台直接制作二级和三级。关闭后不能升级，只能制作一级。已经有的二级、三级防御设施保持不变。和游戏的升级一样，只在 Survival Log 1.2 及以后开始的存档里有效。",
+      "text": "Permet d'améliorer une barrière en béton, un gros rouleau de barbelés, une planche à pointes, une tourelle cloueuse ou une bobine Tesla déjà posés au niveau II, puis au niveau III, comme les défenses du jeu, et de fabriquer les niveaux II et III à l'établi. Si c'est désactivé, aucune amélioration n'est possible et seul le niveau I peut être fabriqué. Vos défenses de niveau II et III restent telles quelles. Comme les améliorations du jeu, cela ne marche que dans une sauvegarde commencée sur Survival Log 1.2 ou plus récent."
+    }
+  }
+}

@@ -24,6 +24,8 @@ Upgrade a placed defense the same way you upgrade the game's: it turns into the 
 
 Like the game's upgrades, this only works in a save started on Survival Log 1.2 or later. To turn it off, set `[Upgrades] Enabled` to false: then nothing can be upgraded and only Level I can be crafted. Level II and III defenses you already have keep working.
 
+The mod comes in English, Chinese, Korean, Japanese, Russian and French. Korean, Japanese, Russian and French are machine translations and need Exiled's Toolkit 0.47.0 or later. The defenses' names and descriptions follow the game's language pack. The game has no French pack, so French covers only the mod's settings, once you pick it in Exiled's Toolkit's `Language` setting.
+
 ## Getting them
 
 The recipes show up at the workbench once you have any of the game's defense recipes of the same level. Each one unlocks at a Defense skill level: the Concrete Barrier, Heavy Coiled Wire and Spike Plate at level 2, the Nail Gun Turret at level 3 and the Tesla Coil at level 5. For comparison, the game's Electric Trap needs level 3 and its Mechanical Chainsaw level 4. The Level I recipes:
@@ -56,7 +58,7 @@ Then delete `DefensesExpanded.dll` from the `BepInEx\plugins` folder. To remove 
 
 ## Requirements
 
-- Survival Log 1.2.24510.
+- Survival Log 1.2.24806.
 - BepInEx for Survival Log.
 - [Exiled's Toolkit](https://github.com/AnExiledDev/SurvivalLog-ExiledToolkit) 0.33.0 or newer. Defenses Expanded does not load without it. It lets settings changed on the Mod Manager's Mods screen take effect without restarting the game.
 - Optional: [Mod Manager](https://www.nexusmods.com/survivallog/mods/73). With it, you can change every setting in game on its Mods screen and see what each one does, without opening the config file. Each defense's materials show as item cards with the item's picture and name: pick an item from a list and set how many, with no item ids to look up.
