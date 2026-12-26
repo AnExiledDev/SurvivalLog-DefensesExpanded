@@ -50,10 +50,6 @@ internal static class DefenseModel
     // Level II and III use the Level I model, so the five Level I defenses cover every model.
     private static readonly Look[] Looks = DefenseRows.LevelOne.Select(kind => new Look(kind.Name, kind.ResName, kind.StockPrefab, kind.ModelFile, kind.ModelYaw)).ToArray();
 
-    private const float PrewarmAfterSeconds = 3f;
-    private const float PrewarmEverySeconds = 1f;
-    private static float _prewarmAt = -1f;
-
     private static Action<string> _log = _ => { };
     private static GameObject? _holder;
 
@@ -63,6 +59,8 @@ internal static class DefenseModel
         const string ifMissed = "the defenses may look like the game defenses they are based on";
 
         _log = log;
+
+        foreach (var look in Looks) look.Build = ModelBuilds.Add("Defenses Expanded", look.Name, () => Template(look));
 
         hooks.Patch(typeof(DefenseModel), typeof(BattleResource), "LoadOfficialPrefab", new[] { typeof(string) }, prefix: nameof(GiveOurModel), consequence: ifMissed);
         hooks.Patch(typeof(DefenseModel), typeof(PreLoaderDataExtension), "AddChild", prefix: nameof(SkipPreloadingOurModel), consequence: ifMissed);
@@ -80,61 +78,9 @@ internal static class DefenseModel
     {
         if (LookAt(__0) is not { } look) return true;
 
-        try
-        {
-            __result = Template(look) ?? BattleResource.LoadPrefabWithFallback(look.StockPath);
-        }
-        catch (Exception ex)
-        {
-            if (!look.HasFailed) _log($"the {look.Name}'s model could not be built, so it has the stock look: {ex}");
-
-            look.HasFailed = true;
-            __result = BattleResource.LoadPrefabWithFallback(look.StockPath);
-        }
+        __result = look.Build?.Get() ?? BattleResource.LoadPrefabWithFallback(look.StockPath);
 
         return false;
-    }
-
-    /// <summary>
-    /// Builds one model that is not built yet, once a run has been going a few seconds, so the first placement of each
-    /// defense finds it ready. Returns at once when all are built.
-    /// </summary>
-    public static void Prewarm(float now)
-    {
-        if (_prewarmAt == float.MaxValue) return;
-
-        if (GameSingleton.Existing<BattleLogicWorld>() == null)
-        {
-            _prewarmAt = -1f;
-
-            return;
-        }
-
-        if (_prewarmAt < 0f) _prewarmAt = now + PrewarmAfterSeconds;
-
-        if (now < _prewarmAt) return;
-
-        _prewarmAt = now + PrewarmEverySeconds;
-
-        foreach (var look in Looks)
-        {
-            if (look.HasFailed || (look.Template != null && !look.Template.WasCollected)) continue;
-
-            try
-            {
-                Template(look);
-            }
-            catch (Exception ex)
-            {
-                if (!look.HasFailed) _log($"the {look.Name}'s model could not be built, so it has the stock look: {ex}");
-
-                look.HasFailed = true;
-            }
-
-            return;
-        }
-
-        _prewarmAt = float.MaxValue;
     }
 
     /// <summary>The game preloads every furniture prefab a level uses from its asset bundles, and ours are in none.</summary>
@@ -144,14 +90,11 @@ internal static class DefenseModel
     {
         if (look.Template != null && !look.Template.WasCollected) return look.Template;
 
-        if (look.HasFailed) return null;
-
         var stock = BattleResource.LoadPrefabWithFallback(look.StockPath);
 
         if (stock == null)
         {
             _log($"the prefab {look.StockPath} is missing, so the {look.Name} has no model");
-            look.HasFailed = true;
 
             return null;
         }
@@ -539,7 +482,8 @@ internal static class DefenseModel
 
         public Model? Model { get; set; }
 
-        public bool HasFailed { get; set; }
+        /// <summary>The Toolkit builds this model while a map loads.</summary>
+        public ModelBuild? Build { get; set; }
     }
 
     internal static byte[] Resource(string name)

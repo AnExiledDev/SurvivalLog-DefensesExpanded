@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.12
+
+- Fixed: the game could freeze for a moment a few times in the first seconds after your save loaded. The models are now made while your save loads, so the first load after you start the game takes a little longer.
+- Needs Exiled's Toolkit 0.50.0 or newer.
+
 ## 0.2.11
 
 - Now in Korean, Japanese, Russian and French too. These are machine translations. They need Exiled's Toolkit 0.47.0 or later.

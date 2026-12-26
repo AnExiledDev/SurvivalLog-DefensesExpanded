@@ -12,11 +12,11 @@ using HarmonyLib;
 namespace DefensesExpanded;
 
 [BepInPlugin(Guid, "Defenses Expanded", Version)]
-[BepInDependency("com.dev.survivallog.exiledtoolkit", ">=0.33.0")]
+[BepInDependency("com.dev.survivallog.exiledtoolkit", ">=0.50.0")]
 public sealed class Plugin : BasePlugin
 {
     internal const string Guid = "com.dev.survivallog.defensesexpanded";
-    private const string Version = "0.2.11";
+    private const string Version = "0.2.12";
 
     public override void Load()
     {
@@ -59,7 +59,6 @@ public sealed class Plugin : BasePlugin
 
             tables.Tick(now);
             UninstallPrep.Tick(now);
-            DefenseModel.Prewarm(now);
             TurretAim.Update(now, UnityEngine.Time.deltaTime);
         };
         AddComponent<DefenseTicker>();
