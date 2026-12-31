@@ -24,7 +24,7 @@ Upgrade a placed defense the same way you upgrade the game's: it turns into the 
 
 Like the game's upgrades, this only works in a save started on Survival Log 1.2 or later. To turn it off, set `[Upgrades] Enabled` to false: then nothing can be upgraded and only Level I can be crafted. Level II and III defenses you already have keep working.
 
-The mod comes in English, Chinese, Korean, Japanese, Russian and French. Korean, Japanese, Russian and French are machine translations and need Exiled's Toolkit 0.47.0 or later. The defenses' names and descriptions follow the game's language pack. The game has no French pack, so French covers only the mod's settings, once you pick it in Exiled's Toolkit's `Language` setting.
+The mod comes in English, Chinese, Korean, Japanese, Russian, French and Spanish. Korean, Japanese, Russian, French and Spanish are machine translations and need Exiled's Toolkit 0.47.0 or later (0.53.1 for Spanish). The defenses' names and descriptions follow the game's language pack. The game has no French pack, so French covers only the mod's settings, once you pick it in Exiled's Toolkit's `Language` setting.
 
 ## Getting them
 
