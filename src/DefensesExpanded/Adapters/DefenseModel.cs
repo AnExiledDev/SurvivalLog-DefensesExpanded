@@ -62,6 +62,8 @@ internal static class DefenseModel
 
         foreach (var look in Looks) look.Build = ModelBuilds.Add("Defenses Expanded", look.Name, () => Template(look));
 
+        foreach (var kind in DefenseRows.LevelOne) ChristmasLooks.Add("Defenses Expanded", kind.Name, kind.Ids.Furniture, kind.ResName, () => Resource(kind.ModelFile.Replace(".glb", "_Xmas.glb")));
+
         hooks.Patch(typeof(DefenseModel), typeof(BattleResource), "LoadOfficialPrefab", new[] { typeof(string) }, prefix: nameof(GiveOurModel), consequence: ifMissed);
         hooks.Patch(typeof(DefenseModel), typeof(PreLoaderDataExtension), "AddChild", prefix: nameof(SkipPreloadingOurModel), consequence: ifMissed);
     }

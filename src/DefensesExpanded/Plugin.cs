@@ -12,11 +12,11 @@ using HarmonyLib;
 namespace DefensesExpanded;
 
 [BepInPlugin(Guid, "Defenses Expanded", Version)]
-[BepInDependency("com.dev.survivallog.exiledtoolkit", ">=0.50.0")]
+[BepInDependency("com.dev.survivallog.exiledtoolkit", ">=0.55.0")]
 public sealed class Plugin : BasePlugin
 {
     internal const string Guid = "com.dev.survivallog.defensesexpanded";
-    private const string Version = "0.2.13";
+    private const string Version = "0.3.0";
 
     public override void Load()
     {

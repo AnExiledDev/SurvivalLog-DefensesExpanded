@@ -24,7 +24,9 @@ Upgrade a placed defense the same way you upgrade the game's: it turns into the 
 
 Like the game's upgrades, this only works in a save started on Survival Log 1.2 or later. To turn it off, set `[Upgrades] Enabled` to false: then nothing can be upgraded and only Level I can be crafted. Level II and III defenses you already have keep working.
 
-The mod comes in English, Chinese, Korean, Japanese, Russian, French and Spanish. Korean, Japanese, Russian, French and Spanish are machine translations and need Exiled's Toolkit 0.47.0 or later (0.53.1 for Spanish). The defenses' names and descriptions follow the game's language pack. The game has no French pack, so French covers only the mod's settings, once you pick it in Exiled's Toolkit's `Language` setting.
+All five defenses have a Christmas look. It works like the Christmas looks in the game: pick it in the Renovation tab of Planning Mode. You need the game's free Christmas DLC, Survival Log: Christmas at World's End, and to claim its Christmas Furniture Skins in your save.
+
+The mod comes in English, Chinese, Korean, Japanese, Russian, French and Spanish. Korean, Japanese, Russian, French and Spanish are machine translations. The defenses' names and descriptions follow the game's language pack. The game has no French pack, so French covers only the mod's settings, once you pick it in Exiled's Toolkit's `Language` setting.
 
 ## Getting them
 
@@ -60,7 +62,7 @@ Then delete `DefensesExpanded.dll` from the `BepInEx\plugins` folder. To remove 
 
 - Survival Log 1.2.24806.
 - BepInEx for Survival Log.
-- [Exiled's Toolkit](https://github.com/AnExiledDev/SurvivalLog-ExiledToolkit) 0.50.0 or newer. Defenses Expanded does not load without it. It lets settings changed on the Mod Manager's Mods screen take effect without restarting the game.
+- [Exiled's Toolkit](https://github.com/AnExiledDev/SurvivalLog-ExiledToolkit) 0.55.0 or newer. Defenses Expanded does not load without it. It lets settings changed on the Mod Manager's Mods screen take effect without restarting the game.
 - Optional: [Mod Manager](https://www.nexusmods.com/survivallog/mods/73). With it, you can change every setting in game on its Mods screen and see what each one does, without opening the config file. Each defense's materials show as item cards with the item's picture and name: pick an item from a list and set how many, with no item ids to look up.
 
 ## Install

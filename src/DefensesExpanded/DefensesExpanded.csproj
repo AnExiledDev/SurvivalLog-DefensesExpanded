@@ -33,14 +33,19 @@
   <!-- The defenses' models and icons travel inside the DLL, so installing the mod is still one file. -->
   <ItemGroup>
     <EmbeddedResource Include="..\..\assets\ConcreteBarrier.glb" LogicalName="ConcreteBarrier.glb" />
+    <EmbeddedResource Include="..\..\assets\ConcreteBarrier_Xmas.glb" LogicalName="ConcreteBarrier_Xmas.glb" />
     <EmbeddedResource Include="..\..\assets\UI_Item_Icon_ConcreteBarrier.png" LogicalName="UI_Item_Icon_ConcreteBarrier.png" />
     <EmbeddedResource Include="..\..\assets\BarbedWire.glb" LogicalName="BarbedWire.glb" />
+    <EmbeddedResource Include="..\..\assets\BarbedWire_Xmas.glb" LogicalName="BarbedWire_Xmas.glb" />
     <EmbeddedResource Include="..\..\assets\UI_Item_Icon_BarbedWire.png" LogicalName="UI_Item_Icon_BarbedWire.png" />
     <EmbeddedResource Include="..\..\assets\SpikePlate.glb" LogicalName="SpikePlate.glb" />
+    <EmbeddedResource Include="..\..\assets\SpikePlate_Xmas.glb" LogicalName="SpikePlate_Xmas.glb" />
     <EmbeddedResource Include="..\..\assets\UI_Item_Icon_SpikePlate.png" LogicalName="UI_Item_Icon_SpikePlate.png" />
     <EmbeddedResource Include="..\..\assets\NailGunTurret.glb" LogicalName="NailGunTurret.glb" />
+    <EmbeddedResource Include="..\..\assets\NailGunTurret_Xmas.glb" LogicalName="NailGunTurret_Xmas.glb" />
     <EmbeddedResource Include="..\..\assets\UI_Item_Icon_NailGunTurret.png" LogicalName="UI_Item_Icon_NailGunTurret.png" />
     <EmbeddedResource Include="..\..\assets\TeslaCoil.glb" LogicalName="TeslaCoil.glb" />
+    <EmbeddedResource Include="..\..\assets\TeslaCoil_Xmas.glb" LogicalName="TeslaCoil_Xmas.glb" />
     <EmbeddedResource Include="..\..\assets\UI_Item_Icon_TeslaCoil.png" LogicalName="UI_Item_Icon_TeslaCoil.png" />
     <EmbeddedResource Include="translations\*.json" LogicalName="DefensesExpanded.translations.%(Filename)%(Extension)" />
   </ItemGroup>
@@ -51,7 +56,7 @@
     <AssemblyMetadata Include="ModManager.Description" Value="Adds five new defenses to build against the siege: Concrete Barrier, Heavy Coiled Wire, Spike Plate, Nail Gun Turret and Tesla Coil.&#10;新增五种可以建造来抵御围攻的防御设施：混凝土路障、重型蛇腹刺网、钉板、射钉炮塔和特斯拉线圈。" />
     <AssemblyMetadata Include="ModManager.Author" Value="AnExiledDev" />
     <AssemblyMetadata Include="ModManager.Category" Value="Gameplay" />
-    <AssemblyMetadata Include="ModManager.GameVersion" Value="1.2.24806" />
+    <AssemblyMetadata Include="ModManager.GameVersion" Value="1.3.26018" />
     <AssemblyMetadata Include="ModManager.Settings" Value="Live" />
     <AssemblyMetadata Include="ModManager.NexusId" Value="139" />
     <AssemblyMetadata Include="ModManager.GitHub" Value="AnExiledDev/SurvivalLog-DefensesExpanded" />
