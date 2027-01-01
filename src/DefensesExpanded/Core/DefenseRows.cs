@@ -419,11 +419,20 @@ public static class DefenseRows
     /// <summary>The kind whose furniture id this is, or null.</summary>
     public static DefenseKind? ByFurniture(int furnitureId)
     {
-        foreach (var kind in All)
-            if (kind.Ids.Furniture == furnitureId) return kind;
+        // A plain loop: this runs on every strike of every defense, and a foreach over the list makes garbage.
+        for (var i = 0; i < All.Count; i++)
+            if (All[i].Ids.Furniture == furnitureId) return All[i];
 
         return null;
     }
+
+    /// <summary>
+    /// Whether a furniture save is one of the defenses, standing or packed, from its ids alone. The save hooks run for
+    /// every furniture in the game, so they check this before reading the rest of the save. It says yes to exactly the
+    /// saves <see cref="SaveTwin.ToStock"/> can change.
+    /// </summary>
+    public static bool HasDefense(int agentConfigId, bool isBagFurniture, int bagFurnitureConfigId) =>
+        ByFurniture(agentConfigId) != null || (isBagFurniture && ByFurniture(bagFurnitureConfigId) != null);
 
     /// <summary>The key the game files a recipe under: its materials, sorted.</summary>
     public static string MaterialKey(IEnumerable<int> materials) => string.Join(",", materials.OrderBy(id => id));
